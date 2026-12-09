@@ -16,4 +16,8 @@
 .inventory-slot .result-icon{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:auto;height:100px;min-height:100px;flex:0 0 100px;padding:24px 8px 6px;overflow:hidden}.inventory-slot .result-icon .item-art{width:100%;height:100%;min-width:0;min-height:0;max-width:76px;max-height:70px;object-fit:contain;margin:0}.inventory-slot .result-icon>span{font-size:38px;line-height:1}.inventory-slot .slot-quantity,.inventory-slot .slot-condition{z-index:1}.inventory-slot .result-name{min-width:0;overflow-wrap:break-word}.result .result-icon{width:100%;min-width:0;padding:2px;overflow:hidden}.result .item-art{width:100%;height:40px;max-width:44px}.detail-icon .item-art{width:160px;height:160px;max-width:100%}.itemicon{overflow:hidden}.itemicon .item-art{width:100%;height:88px;object-fit:contain}
 
 /* Approved location artwork; neutral background for other views. */
-main.location-spence { background-image: linear-gradient(rgba(12,19,24,.78),rgba(12,19,24,.88)), url('/Great-Bear-Inventory/backgrounds/old-spence.webp'); background-size: cover; background-position: center; background-attachment: fixed; }
+main.location-spence { background-image: linear-gradient(rgba(12,19,24,.24),rgba(12,19,24,.48)), url("/Great-Bear-Inventory/backgrounds/old-spence.webp"); background-size: cover; background-position: center; background-attachment: fixed; }
+main.location-spence .inventory-slot, main.location-spence .result {background:rgba(38,52,61,.82)}
+main.location-spence .stats>div {background:rgba(38,52,61,.83)}
+main.location-spence h1, main.location-spence .eyebrow, main.location-spence footer {text-shadow:0 1px 5px #000;}
+main.location-spence .eyebrow, main.location-spence footer {color:#eef2f4;}
