@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "updatedAt": "2026-12-09",
   "playthroughId": "current",
   "places": [
@@ -593,6 +593,63 @@
               "itemId": "lantern",
               "quantity": 1,
               "massKg": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lake-cabin-2",
+      "region": "Загадочное озеро",
+      "name": "Домик № 2 у дальнего берега",
+      "containers": [
+        {
+          "id": "wardrobe",
+          "name": "Шкаф",
+          "capacityKg": 20,
+          "reportedMassKg": 1.84,
+          "observations": [
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "massKg": 0.54,
+              "condition": 100
+            },
+            {
+              "itemId": "windbreaker",
+              "quantity": 1,
+              "massKg": 0.5,
+              "condition": 12
+            },
+            {
+              "itemId": "sewing",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "tomato-soup",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 82
+            },
+            {
+              "itemId": "fleece-mittens",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 78
+            },
+            {
+              "itemId": "hoodie",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 37
+            },
+            {
+              "itemId": "wool-scarf",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 76
             }
           ]
         }
