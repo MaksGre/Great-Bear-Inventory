@@ -698,5 +698,25 @@
     "icon": "💧",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "crowbar",
+    "name": "Монтировка",
+    "en": "Prybar",
+    "mass": 1,
+    "icon": "🧰",
+    "category": "Инструменты",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "can-opener",
+    "name": "Консервный нож",
+    "en": "Can Opener",
+    "mass": 0.25,
+    "icon": "🧰",
+    "category": "Инструменты",
+    "step": 1,
+    "verified": false
   }
 ]

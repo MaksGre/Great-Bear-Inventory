@@ -22,7 +22,7 @@ function validateBackup(value:unknown):Place[]{
  const ids=new Set<string>();
  return value.places.map(p=>{if(!obj(p)||!str(p.id)||!str(p.region)||!str(p.name)||ids.has(p.id)||!Array.isArray(p.containers)||!p.containers.length)throw Error('place');ids.add(p.id);const cs=new Set<string>();return {id:p.id,region:p.region,name:p.name,containers:p.containers.map(c=>{if(!obj(c)||!str(c.id)||!str(c.name)||cs.has(c.id)||!obj(c.stock))throw Error('container');cs.add(c.id);const stock:Stock={};for(const [id,n] of Object.entries(c.stock)){if(!catalog.some(i=>i.id===id)||typeof n!=='number'||!Number.isFinite(n)||n<0)throw Error('stock');stock[id]=n;}return {id:c.id,name:c.name,stock};})};});
 }
-const illustratedItems=new Set(["wood","water","bandage","scrap","antibiotics","painkillers","whetstone","hatchet","water-bottle"]);
+const illustratedItems=new Set(["wood","water","bandage","scrap","antibiotics","painkillers","whetstone","hatchet","water-bottle","knife","hacksaw","hammer","crowbar","cleaning","sewing","can-opener"]);
 function ItemIcon({id,fallback}:{id:string;fallback:string}){return illustratedItems.has(id)?<img className="item-art" src={'./icons/items/'+id+'.webp'} alt="" draggable={false}/>:<span>{fallback}</span>;}
 function Draft(){
  const [lang,setLang]=useState<'ru'|'en'>(()=>{try{return localStorage.getItem('gbi-lang')==='en'?'en':'ru'}catch{return 'ru'}});
