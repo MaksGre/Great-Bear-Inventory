@@ -50,7 +50,22 @@ type Observation={itemId:string;quantity:number;massKg:number|null;condition?:nu
 type Approved={revision:number;updatedAt:string;playthroughId:string;places:{id:string;region:string;name:string;containers:{id:string;name:string;gameDay?:number;observations:Observation[]}[]}[]};
 const baseline:Approved=published;
 const localKey='gbi-inventory-v2';
-function loadInventory():Approved{try{const v=JSON.parse(localStorage.getItem(localKey)||'null') as Approved|null;if(v&&Array.isArray(v.places)){if(v.revision<baseline.revision){const merged:Approved={...v,revision:baseline.revision,updatedAt:baseline.updatedAt,places:[...v.places,...baseline.places.filter(p=>!v.places.some(local=>local.id===p.id))]};return merged;}return v;}}catch{}return baseline;}
+const baseKey='gbi-inventory-base-v2';
+const observationKey=(o:Observation)=>JSON.stringify([o.itemId,o.condition??null,o.massKg===null?null:Math.round(o.massKg/o.quantity*1000000)]);
+function groups(obs:Observation[]){const m=new Map<string,Observation>();for(const o of obs){const k=observationKey(o),p=m.get(k);m.set(k,p?{...p,quantity:p.quantity+o.quantity,massKg:p.massKg===null||o.massKg===null?null:p.massKg+o.massKg}:o)}return m}
+function mergeObservations(old:Observation[]|undefined,local:Observation[],remote:Observation[]):Observation[]{
+ const l=groups(local),r=groups(remote),b=old?groups(old):undefined;
+ const keys=new Set([...l.keys(),...r.keys()]);
+ return Array.from(keys).flatMap(k=>{const x=l.get(k),y=r.get(k),z=b?.get(k);
+ if(!b)return x?[x]:y?[y]:[];
+ const changed=(a:Observation|undefined,c:Observation|undefined)=>JSON.stringify(a)!==JSON.stringify(c);
+ if(changed(x,z))return x?[x]:[];
+ return y?[y]:[]});
+}
+function mergeInventory(old:Approved|undefined,local:Approved,remote:Approved):Approved{
+ return {...remote,places:[...local.places.map(p=>{const q=remote.places.find(x=>x.id===p.id);if(!q)return p;const prior=old?.places.find(x=>x.id===p.id);return {...p,containers:[...p.containers.map(c=>{const d=q.containers.find(x=>x.id===c.id);if(!d)return c;return {...c,gameDay:d.gameDay??c.gameDay,observations:mergeObservations(prior?.containers.find(x=>x.id===c.id)?.observations,c.observations,d.observations)}}),...q.containers.filter(c=>!p.containers.some(x=>x.id===c.id))]}}),...remote.places.filter(p=>!local.places.some(x=>x.id===p.id))]};
+}
+function loadInventory():Approved{try{const v=JSON.parse(localStorage.getItem(localKey)||'null') as Approved|null;const old=JSON.parse(localStorage.getItem(baseKey)||'null') as Approved|null;if(v&&Array.isArray(v.places)){if(v.playthroughId!==baseline.playthroughId)return v;if(v.revision<baseline.revision||old&&JSON.stringify(old)!==JSON.stringify(baseline)){const merged=mergeInventory(old||undefined,v,baseline);localStorage.setItem('gbi-inventory-before-merge',JSON.stringify(v));localStorage.setItem(localKey,JSON.stringify(merged));localStorage.setItem(baseKey,JSON.stringify(baseline));return merged;}return v;}}catch{}return baseline;}
 function Community({lang}:{lang:'ru'|'en'}){
  useEffect(()=>{const host=document.getElementById('community-comments');if(!host)return;const script=document.createElement('script');script.src='https://giscus.app/client.js';const attrs={'repo':'MaksGre/Great-Bear-Inventory','repo-id':'R_kgDOWMVbBA','category':'General','category-id':'DIC_kwDOWMVbBM4DNBju','mapping':'specific','term':'Great Bear Inventory community','strict':'1','reactions-enabled':'1','emit-metadata':'0','input-position':'bottom','theme':'dark','lang':lang};for(const [k,v] of Object.entries(attrs))script.setAttribute('data-'+k,v);script.crossOrigin='anonymous';script.async=true;host.appendChild(script);return()=>{host.replaceChildren()};},[lang]);
  return <section><h1>{lang==='ru'?'Сообщество':'Community'}</h1><p>{lang==='ru'?'Предложения, ошибки и обсуждение. Для комментариев нужен аккаунт GitHub.':'Suggestions, bugs and discussion. A GitHub account is required to comment.'}</p><div id="community-comments"/><p><a href="https://github.com/MaksGre/Great-Bear-Inventory/discussions">{lang==='ru'?'Обсуждения на GitHub':'GitHub discussions'}</a></p></section>;
@@ -66,7 +81,7 @@ function App(){
  const [editing,setEditing]=useState(false);
  const [undo,setUndo]=useState<Approved|null>(null);
  const [saveError,setSaveError]=useState(false);
- const save=(next:Approved)=>{try{localStorage.setItem(localKey,JSON.stringify(next));setUndo(approved);setInventory(next);setSaveError(false)}catch{setSaveError(true)}};
+ const save=(next:Approved)=>{try{if(!localStorage.getItem(baseKey))localStorage.setItem(baseKey,JSON.stringify(baseline));localStorage.setItem(localKey,JSON.stringify(next));setUndo(approved);setInventory(next);setSaveError(false)}catch{setSaveError(true)}};
  const modify=(pid:string,cid:string,fn:(obs:Observation[])=>Observation[])=>save({...approved,places:approved.places.map(p=>p.id===pid?{...p,containers:p.containers.map(c=>c.id===cid?{...c,observations:fn(c.observations)}:c)}:p)});
 
  const [backupStatus,setBackupStatus]=useState('');
