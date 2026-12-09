@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "updatedAt": "2026-12-09",
   "playthroughId": "current",
   "places": [
@@ -166,7 +166,7 @@
               "condition": 100
             },
             {
-              "itemId": "bw-film",
+              "itemId": "sepia-film",
               "quantity": 12,
               "massKg": 0.2,
               "condition": 100
@@ -321,28 +321,12 @@
           ]
         },
         {
-          "id": "under-bench",
-          "name": "Под верстаком",
-          "observations": [
-            {
-              "itemId": "newspaper",
-              "quantity": 1,
-              "massKg": null
-            }
-          ]
-        },
-        {
           "id": "locker-top",
           "name": "На шкафчике",
           "observations": [
             {
               "itemId": "water-bottle",
               "quantity": 5,
-              "massKg": null
-            },
-            {
-              "itemId": "can",
-              "quantity": 1,
               "massKg": null
             },
             {
@@ -421,6 +405,133 @@
             {
               "itemId": "book",
               "quantity": 3,
+              "massKg": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "region": "Загадочное озеро",
+      "name": "Администрация турбазы",
+      "containers": [
+        {
+          "id": "filing-cabinet",
+          "name": "Шкаф для документов",
+          "capacityKg": 10,
+          "reportedMassKg": 8.04,
+          "observations": [
+            {
+              "itemId": "bw-film",
+              "quantity": 6,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "sepia-film",
+              "quantity": 6,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "massKg": 0.54,
+              "condition": 100
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "massKg": 0.54,
+              "condition": 100
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "massKg": 0.54,
+              "condition": 100
+            },
+            {
+              "itemId": "pot",
+              "quantity": 1,
+              "massKg": 1,
+              "condition": 83
+            },
+            {
+              "itemId": "cleaning",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "sewing",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "pan",
+              "quantity": 1,
+              "massKg": 1,
+              "condition": 40
+            },
+            {
+              "itemId": "fuel",
+              "quantity": 0.4,
+              "massKg": 0.42,
+              "condition": 45
+            },
+            {
+              "itemId": "fuel",
+              "quantity": 0.43,
+              "massKg": 0.45,
+              "condition": 71
+            },
+            {
+              "itemId": "whetstone",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "tackle",
+              "quantity": 1,
+              "massKg": 0.02,
+              "condition": 100
+            },
+            {
+              "itemId": "flare-ammo",
+              "quantity": 4,
+              "massKg": 0.2,
+              "condition": 94
+            },
+            {
+              "itemId": "flare",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 100
+            }
+          ]
+        },
+        {
+          "id": "bedside",
+          "name": "На полу рядом с тумбочкой",
+          "observations": [
+            {
+              "itemId": "bedroll",
+              "quantity": 1,
+              "massKg": null
+            }
+          ]
+        },
+        {
+          "id": "armchair",
+          "name": "На полу рядом с креслом",
+          "observations": [
+            {
+              "itemId": "lantern",
+              "quantity": 1,
               "massKg": null
             }
           ]
