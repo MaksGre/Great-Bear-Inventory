@@ -778,5 +778,65 @@
     "category": "Инструменты",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "sardines",
+    "name": "Сардины",
+    "en": "Sardines",
+    "mass": 0.1,
+    "step": 1,
+    "category": "Еда и вода",
+    "icon": "🍲",
+    "verified": false
+  },
+  {
+    "id": "summit",
+    "name": "Газировка Summit",
+    "en": "Summit Soda",
+    "mass": 0.25,
+    "step": 1,
+    "category": "Еда и вода",
+    "icon": "🍲",
+    "verified": false
+  },
+  {
+    "id": "potato",
+    "name": "Картофель",
+    "en": "Potato",
+    "mass": 0.2,
+    "step": 1,
+    "category": "Еда и вода",
+    "icon": "🍲",
+    "verified": false
+  },
+  {
+    "id": "cooking-oil",
+    "name": "Растительное масло",
+    "en": "Cooking Oil",
+    "mass": 1,
+    "step": 0.01,
+    "category": "Еда и вода",
+    "icon": "🍲",
+    "verified": false
+  },
+  {
+    "id": "flour",
+    "name": "Мука «Старая мельница»",
+    "en": "Old Mill Flour",
+    "mass": 1.5,
+    "step": 1,
+    "category": "Еда и вода",
+    "icon": "🍲",
+    "verified": false
+  },
+  {
+    "id": "salt",
+    "name": "Соль",
+    "en": "Salt",
+    "mass": 0.25,
+    "step": 1,
+    "category": "Еда и вода",
+    "icon": "🍲",
+    "verified": false
   }
 ]
