@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "revision": 5,
+  "schemaVersion": 2,
+  "revision": 6,
   "updatedAt": "2026-12-09",
   "playthroughId": "current",
   "places": [
@@ -25,277 +25,369 @@
               "itemId": "antibiotics",
               "quantity": 6,
               "massKg": 0.1,
-              "condition": 23
+              "condition": 23,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "antibiotics",
               "quantity": 6,
               "massKg": 0.1,
-              "condition": 79
+              "condition": 79,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "antiseptic",
               "quantity": 0.5,
               "massKg": 0.7,
-              "condition": 59
+              "condition": 59,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "filter",
               "quantity": 1,
               "massKg": 0.2,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "filter",
               "quantity": 1,
               "massKg": 0.2,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "filter",
               "quantity": 1,
               "massKg": 0.2,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "filter",
               "quantity": 1,
               "massKg": 0.2,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "painkillers",
               "quantity": 5,
               "massKg": 0.08,
-              "condition": 79
+              "condition": 79,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "purification",
               "quantity": 7,
               "massKg": 0.44,
-              "condition": 18
+              "condition": 18,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "purification",
               "quantity": 4,
               "massKg": 0.25,
-              "condition": 46
+              "condition": 46,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "stim",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "rifle-ammo",
               "quantity": 6,
               "massKg": 0.12,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "revolver-case",
               "quantity": 59,
               "massKg": 0.3,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "rifle-case",
               "quantity": 12,
               "massKg": 0.12,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "casing-lure",
               "quantity": 1,
               "massKg": 0.01,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "acorn-lure",
               "quantity": 1,
               "massKg": 0.01,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "improvised-knife",
               "quantity": 1,
               "massKg": 0.75,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "whetstone",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 11
+              "condition": 11,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "tackle",
               "quantity": 1,
               "massKg": 0.02,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "tackle",
               "quantity": 1,
               "massKg": 0.02,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "flare-ammo",
               "quantity": 3,
               "massKg": 0.15,
-              "condition": 94
+              "condition": 94,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "flare-ammo",
               "quantity": 2,
               "massKg": 0.1,
-              "condition": 98
+              "condition": 98,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "flare-ammo",
               "quantity": 2,
               "massKg": 0.1,
-              "condition": 99
+              "condition": 99,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "color-film",
               "quantity": 6,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sepia-film",
               "quantity": 12,
               "massKg": 0.2,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "paint",
               "quantity": 1,
               "massKg": 0.54,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "shaft",
               "quantity": 3,
               "massKg": 0.15,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "hook",
               "quantity": 1,
               "massKg": 0.01,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "line",
               "quantity": 1,
               "massKg": 0.01,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "carpenter-bow",
               "quantity": 1,
               "massKg": 0.75,
-              "condition": 98
+              "condition": 98,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "marine-flare",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "cleaning",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 55
+              "condition": 55,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sewing",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 21
+              "condition": 21,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "arrowhead",
               "quantity": 5,
               "massKg": 0.35,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "hacksaw",
               "quantity": 1,
               "massKg": 1,
-              "condition": 58
+              "condition": 58,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "gut",
               "quantity": 4,
               "massKg": 0.4,
-              "condition": 82
+              "condition": 82,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "gut",
               "quantity": 9,
               "massKg": 0.9,
-              "condition": 85
+              "condition": 85,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "gut",
               "quantity": 2,
               "massKg": 0.2,
-              "condition": 87
+              "condition": 87,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "gut",
               "quantity": 4,
               "massKg": 0.4,
-              "condition": 88
+              "condition": 88,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "gut",
               "quantity": 4,
               "massKg": 0.4,
-              "condition": 91
+              "condition": 91,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "feather",
               "quantity": 74,
               "massKg": 0.74,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "stump",
               "quantity": 1,
               "massKg": 0.75,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "stump",
               "quantity": 1,
               "massKg": 0.75,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sulfur",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sulfur",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sulfur",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
           ]
         },
@@ -306,17 +398,23 @@
             {
               "itemId": "carpenter-tools",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "simple-tools",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "hook",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
           ]
         },
@@ -327,12 +425,16 @@
             {
               "itemId": "water-bottle",
               "quantity": 5,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "thermos",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
           ]
         },
@@ -343,12 +445,16 @@
             {
               "itemId": "water-bottle",
               "quantity": 7,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "fuel-can",
               "quantity": 2,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
           ]
         },
@@ -359,22 +465,30 @@
             {
               "itemId": "pot",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "pan",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "firewood",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "matchbox",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
           ]
         },
@@ -385,27 +499,37 @@
             {
               "itemId": "coal",
               "quantity": 9,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "hammer",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "wood",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "fir",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "book",
               "quantity": 3,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
           ]
         }
@@ -426,153 +550,204 @@
               "itemId": "bw-film",
               "quantity": 6,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sepia-film",
               "quantity": 6,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "paint",
               "quantity": 1,
               "massKg": 0.54,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "paint",
               "quantity": 1,
               "massKg": 0.54,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "paint",
               "quantity": 1,
               "massKg": 0.54,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "pot",
               "quantity": 1,
               "massKg": 1,
-              "condition": 83
+              "condition": 83,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "cleaning",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sewing",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "pan",
               "quantity": 1,
               "massKg": 1,
-              "condition": 40
+              "condition": 40,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "fuel",
               "quantity": 0.4,
               "massKg": 0.42,
-              "condition": 45
+              "condition": 45,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "fuel",
               "quantity": 0.43,
               "massKg": 0.45,
-              "condition": 71
+              "condition": 71,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "whetstone",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "tackle",
               "quantity": 1,
               "massKg": 0.02,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "flare-ammo",
               "quantity": 4,
               "massKg": 0.2,
-              "condition": 94
+              "condition": 94,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "flare",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "antiseptic",
               "quantity": 0.5,
               "massKg": 0.7,
-              "condition": 51
+              "condition": 51,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "sardines",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 88
+              "condition": 88,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "leather",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "summit",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 66
+              "condition": 66,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "potato",
               "quantity": 1,
               "massKg": 0.2,
-              "condition": 63
+              "condition": 63,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "cooking-oil",
               "quantity": 0.75,
               "massKg": 0.75,
-              "condition": 59
+              "condition": 59,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "flour",
               "quantity": 1,
               "massKg": 1.5,
-              "condition": 77
+              "condition": 77,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "painkillers",
               "quantity": 8,
               "massKg": 0.13,
-              "condition": 35
+              "condition": 35,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "peaches",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 55
+              "condition": 55,
+              "addedDay": null,
+              "lastInventoriedDay": null
             },
             {
               "itemId": "salt",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 100
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
-          ]
+          ],
+          "storageEnvironment": "indoors"
         },
         {
           "id": "bedside",
@@ -581,9 +756,12 @@
             {
               "itemId": "bedroll",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
-          ]
+          ],
+          "storageEnvironment": "indoors"
         },
         {
           "id": "armchair",
@@ -592,9 +770,12 @@
             {
               "itemId": "lantern",
               "quantity": 1,
-              "massKg": null
+              "massKg": null,
+              "addedDay": null,
+              "lastInventoriedDay": null
             }
-          ]
+          ],
+          "storageEnvironment": "indoors"
         }
       ]
     },
@@ -613,59 +794,80 @@
               "itemId": "paint",
               "quantity": 1,
               "massKg": 0.54,
-              "condition": 100
+              "condition": 100,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "windbreaker",
               "quantity": 1,
               "massKg": 0.5,
-              "condition": 12
+              "condition": 12,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "sewing",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 100
+              "condition": 100,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "tomato-soup",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 82
+              "condition": 82,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "fleece-mittens",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 78
+              "condition": 78,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "hoodie",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 37
+              "condition": 37,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "wool-scarf",
               "quantity": 1,
               "massKg": 0.1,
-              "condition": 76
+              "condition": 76,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "old-mans-beard",
               "quantity": 1,
               "massKg": 0.01,
-              "condition": 100
+              "condition": 100,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             },
             {
               "itemId": "flare",
               "quantity": 1,
               "massKg": 0.25,
-              "condition": 100
+              "condition": 100,
+              "lastInventoriedDay": 124,
+              "addedDay": null
             }
-          ]
+          ],
+          "storageEnvironment": "indoors"
         }
       ]
     }
-  ]
+  ],
+  "currentGameDay": 124,
+  "difficulty": "Скиталец"
 }

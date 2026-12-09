@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "difficulty": "Скиталец",
+  "units": "percent-per-game-day",
+  "reference": "https://thelongdark.fandom.com/wiki/Decay",
+  "items": {
+    "wood": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "water": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "bandage": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "scrap": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "cloth": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "fir": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "stick": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "coal": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "matches": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "hatchet": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "knife": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "hammer": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "hacksaw": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "whetstone": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "sewing": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "antibiotics": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "painkillers": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "antiseptic": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "coffee": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "beans": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "peaches": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "cattail": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "leather": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "gut": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "gut-raw": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "rifle": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "revolver": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "bow": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "arrow": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "lantern": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "fuel": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "coat": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "woolhat": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "bedroll": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "rope": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "filter": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "purification": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "stim": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "rifle-ammo": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "revolver-case": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "rifle-case": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "flare-ammo": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "carpenter-bow": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "casing-lure": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "acorn-lure": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "improvised-knife": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "tackle": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "color-film": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "bw-film": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "paint": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "hook": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "line": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "marine-flare": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "cleaning": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "carpenter-tools": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "simple-tools": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "can": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "thermos": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "pot": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "pan": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "matchbox": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "shaft": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "arrowhead": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "feather": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "stump": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "sulfur": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "newspaper": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "fuel-can": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "firewood": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "book": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "water-bottle": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "crowbar": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "can-opener": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "firestriker": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "tinder": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "ptarmigan-feather": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "sepia-film": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "flare": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "sardines": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "summit": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "potato": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "cooking-oil": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "flour": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "salt": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "windbreaker": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "hoodie": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "wool-scarf": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "fleece-mittens": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "tomato-soup": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "old-mans-beard": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    }
+  }
+}
