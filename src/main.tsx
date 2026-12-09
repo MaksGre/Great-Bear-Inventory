@@ -91,7 +91,7 @@ function App(){
  const [currentGameDay,setCurrentGameDay]=useState<number>(()=>{try{const n=Number(localStorage.getItem('gbi-current-day-'+baseline.playthroughId));return validGameDay(n)?n:baseline.currentGameDay||124}catch{return baseline.currentGameDay||124}});
  const changeDay=(v:number)=>{if(!validGameDay(v))return;setCurrentGameDay(v);try{localStorage.setItem('gbi-current-day-'+baseline.playthroughId,String(v))}catch{setSaveError(true)}};
  const projected=(o:Observation,env?:StorageEnvironment)=>estimatedCondition(o,currentGameDay,env??null);
- const conditionText=(n:number|undefined|null)=>n==null?'—':Number.isInteger(n)?n+'%':n.toFixed(2).replace(/\\.?0+$/,'')+'%';
+ const conditionText=(n:number|undefined|null)=>n==null?'—':Number.isInteger(n)?n+'%':Number(n.toFixed(2))+'%';
  const [editing,setEditing]=useState(false);
  const [undo,setUndo]=useState<Approved|null>(null);
  const [saveError,setSaveError]=useState(false);
