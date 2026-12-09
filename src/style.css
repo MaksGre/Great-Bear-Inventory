@@ -38,3 +38,8 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell .inventory-slot .result-icon{height:112px;min-height:112px;flex-basis:112px;padding-top:36px}
 
 .facilities{margin-top:22px;border-top:1px solid #536c7c;padding-top:12px}.facility-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #536c7c44;font-size:13px}.facility-row small{display:block;color:#aabdc8;font-size:11px}.facility-row strong{font-size:18px;color:#aabdc8}.facility-row strong[data-present=true]{color:#a7d2a3}.facility-row strong[data-present=false]{color:#ef9a91}.facilities>small{display:block;margin-top:10px;color:#aabdc8;font-size:11px}
+
+/* Approved Camp Office scene and moderately translucent inventory cards. */
+.inventory-shell.scene-office{--scene:url("/Great-Bear-Inventory/backgrounds/camp-office.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
+.inventory-shell main.location-spence,.inventory-shell main.location-default{background:rgba(12,24,34,.40)}
+.inventory-shell main .inventory-slot,.inventory-shell main .result{background:linear-gradient(145deg,rgba(36,57,69,.76),rgba(20,35,45,.76))}
