@@ -15,7 +15,7 @@ export function withEntryIds(doc:Inventory,reference?:Inventory):Inventory{
     const used=new Set<string>();
     const observations=c.observations.map((o,i)=>{
       if(o.entryId){used.add(o.entryId);return o;}
-      let match=ref[i];
+      let match:Observation|undefined=ref[i];
       if(!(match&&match.itemId===o.itemId&&!used.has(match.entryId||autoId(p.id,c.id,i)))){
         match=ref.find(z=>z.entryId&&!used.has(z.entryId)&&resemblance(z,o));
         if(!match)match=ref.find(z=>z.entryId&&!used.has(z.entryId)&&z.itemId===o.itemId);
