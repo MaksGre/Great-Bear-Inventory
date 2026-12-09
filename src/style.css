@@ -45,3 +45,6 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell main .inventory-slot,.inventory-shell main .result{background:linear-gradient(145deg,rgba(36,57,69,.76),rgba(20,35,45,.76))}
 
 .inline-edit{display:inline-flex;gap:2px;align-items:center;margin-left:4px}.inline-edit button{padding:2px 5px;min-width:22px;line-height:1.2}.inventory-slot:has(.inline-edit) .slot-quantity{z-index:2}
+
+.inventory-shell.scene-lake-cabin{--scene:url("/Great-Bear-Inventory/backgrounds/lake-cabin-2.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
+.clothing-details{margin-top:12px;border-top:1px solid #ffffff30;padding-top:10px;text-align:left}.clothing-details>div{display:flex;justify-content:space-between;gap:12px;padding:4px 0}.detail-panel{max-height:90vh;overflow:auto}
