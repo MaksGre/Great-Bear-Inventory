@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0
+- Original SVG item illustrations
+- Собственные векторные изображения предметов
+
 ## 0.9.0
 - Validated local draft backup import and undo
 - Импорт и восстановление локального черновика
