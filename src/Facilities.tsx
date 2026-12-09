@@ -3,8 +3,8 @@ import data from './data/facilities.json';
 type Facility={present:boolean|null;cookingSlots?:number;status?:string};
 type Values=Record<string,Facility>;
 const facilities:Record<string,Values>=data;
-const types=[['indoors','Закрытое помещение','Indoor shelter'],['bed','Кровать','Bed'],['workbench','Верстак','Workbench'],['forge','Горн','Forge'],['stove','Плита','Stove'],['fireplace','Камин','Fireplace'],['campfireShelter','Укрытие для костра','Sheltered campfire spot'],['radio','Радиоприёмник','Radio'],['tower','Радиовышка','Radio tower'],['ammoBench','Верстак для патронов','Ammunition workbench'],['milling','Фрезерный станок','Milling machine']];
-const fixed:Record<string,number>={forge:1,fireplace:2,campfireShelter:2};
+const types=[['indoors','Закрытое помещение','Indoor shelter'],['bed','Кровать','Bed'],['workbench','Верстак','Workbench'],['forge','Горн','Forge'],['stove','Плита','Stove'],['potbellyStove','Буржуйка','Potbelly stove'],['fireplace','Камин','Fireplace'],['campfireShelter','Укрытие для костра','Sheltered campfire spot'],['radio','Радиоприёмник','Radio'],['tower','Радиовышка','Radio tower'],['ammoBench','Верстак для патронов','Ammunition workbench'],['milling','Фрезерный станок','Milling machine']];
+const fixed:Record<string,number>={forge:1,potbellyStove:1,fireplace:2,campfireShelter:2};
 function read(id:string):Values{try{return JSON.parse(localStorage.getItem('gbi-facilities-'+id)||'null')||facilities[id]||{}}catch{return facilities[id]||{}}}
 export default function Facilities(props:{placeId:string;lang:'ru'|'en';editable?:boolean}){return <Editor key={props.placeId} {...props}/>}
 function Editor({placeId,lang,editable}:{placeId:string;lang:'ru'|'en';editable?:boolean}){
