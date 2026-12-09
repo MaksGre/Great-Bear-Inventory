@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+- Validated local draft backup import and undo
+- Импорт и восстановление локального черновика
+
 ## 0.8.0
 - Category bar, condition colors and item details
 - Панель категорий, цвет состояния и карточка предмета
