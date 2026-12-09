@@ -240,6 +240,16 @@
     "verified": false
   },
   {
+    "id": "gut-raw",
+    "name": "Свежие кишки",
+    "en": "Fresh Gut",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🧶",
+    "step": 1,
+    "verified": false
+  },
+  {
     "id": "rifle",
     "name": "Винтовка",
     "en": "Hunting Rifle",
