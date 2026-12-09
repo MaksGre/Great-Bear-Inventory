@@ -718,5 +718,25 @@
     "category": "Инструменты",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "firestriker",
+    "name": "Огниво",
+    "en": "Firestriker",
+    "mass": 0.1,
+    "icon": "🔥",
+    "category": "Инструменты",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "tinder",
+    "name": "Трут",
+    "en": "Tinder Plug",
+    "mass": 0.05,
+    "icon": "🔥",
+    "category": "Топливо",
+    "step": 1,
+    "verified": false
   }
 ]
