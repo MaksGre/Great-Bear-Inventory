@@ -888,5 +888,15 @@
     "icon": "🥫",
     "step": 1,
     "verified": true
+  },
+  {
+    "id": "old-mans-beard",
+    "name": "Старый висящий мох",
+    "en": "Old Man's Beard Lichen",
+    "category": "Материалы",
+    "mass": 0.01,
+    "icon": "🌿",
+    "step": 1,
+    "verified": true
   }
 ]
