@@ -1,0 +1,342 @@
+[
+  {
+    "id": "wood",
+    "name": "Кедровые дрова",
+    "en": "Cedar Firewood",
+    "category": "Топливо",
+    "mass": 0.5,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "water",
+    "name": "Питьевая вода (1 л)",
+    "en": "Potable Water (1 L)",
+    "category": "Еда и вода",
+    "mass": 1,
+    "icon": "💧",
+    "step": 0.1,
+    "verified": false
+  },
+  {
+    "id": "bandage",
+    "name": "Бинт",
+    "en": "Bandage",
+    "category": "Медицина",
+    "mass": 0.1,
+    "icon": "🩹",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "scrap",
+    "name": "Металлолом",
+    "en": "Scrap Metal",
+    "category": "Материалы",
+    "mass": 0.2,
+    "icon": "⚙️",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "cloth",
+    "name": "Ткань",
+    "en": "Cloth",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🧵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "fir",
+    "name": "Еловые дрова",
+    "en": "Fir Firewood",
+    "category": "Топливо",
+    "mass": 1,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "stick",
+    "name": "Палка",
+    "en": "Stick",
+    "category": "Топливо",
+    "mass": 0.15,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "coal",
+    "name": "Уголь",
+    "en": "Coal",
+    "category": "Топливо",
+    "mass": 0.3,
+    "icon": "⬛",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "matches",
+    "name": "Спички",
+    "en": "Wood Matches",
+    "category": "Инструменты",
+    "mass": 0.01,
+    "icon": "🔥",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "hatchet",
+    "name": "Топор",
+    "en": "Hatchet",
+    "category": "Инструменты",
+    "mass": 1.5,
+    "icon": "🪓",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "knife",
+    "name": "Нож",
+    "en": "Hunting Knife",
+    "category": "Инструменты",
+    "mass": 0.5,
+    "icon": "🔪",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "hammer",
+    "name": "Тяжёлый молот",
+    "en": "Heavy Hammer",
+    "category": "Инструменты",
+    "mass": 2,
+    "icon": "🔨",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "hacksaw",
+    "name": "Ножовка",
+    "en": "Hacksaw",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🪚",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "whetstone",
+    "name": "Точильный камень",
+    "en": "Whetstone",
+    "category": "Инструменты",
+    "mass": 0.1,
+    "icon": "🪨",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "sewing",
+    "name": "Швейный набор",
+    "en": "Sewing Kit",
+    "category": "Инструменты",
+    "mass": 0.1,
+    "icon": "🪡",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "antibiotics",
+    "name": "Антибиотики",
+    "en": "Antibiotics",
+    "category": "Медицина",
+    "mass": 0.01,
+    "icon": "💊",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "painkillers",
+    "name": "Обезболивающее",
+    "en": "Painkillers",
+    "category": "Медицина",
+    "mass": 0.01,
+    "icon": "💊",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "antiseptic",
+    "name": "Антисептик",
+    "en": "Antiseptic",
+    "category": "Медицина",
+    "mass": 0.5,
+    "icon": "🧴",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "coffee",
+    "name": "Кофе",
+    "en": "Coffee",
+    "category": "Еда и вода",
+    "mass": 0.05,
+    "icon": "☕",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "beans",
+    "name": "Консервированные бобы",
+    "en": "Pork and Beans",
+    "category": "Еда и вода",
+    "mass": 0.25,
+    "icon": "🥫",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "peaches",
+    "name": "Консервированные персики",
+    "en": "Peaches",
+    "category": "Еда и вода",
+    "mass": 0.5,
+    "icon": "🥫",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "cattail",
+    "name": "Стебель рогоза",
+    "en": "Cat Tail Stalk",
+    "category": "Еда и вода",
+    "mass": 0.05,
+    "icon": "🌾",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "leather",
+    "name": "Выделанная кожа",
+    "en": "Cured Leather",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🟫",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "gut",
+    "name": "Высушенные кишки",
+    "en": "Cured Gut",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🧶",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "rifle",
+    "name": "Винтовка",
+    "en": "Hunting Rifle",
+    "category": "Оружие",
+    "mass": 4,
+    "icon": "🎯",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "revolver",
+    "name": "Револьвер",
+    "en": "Revolver",
+    "category": "Оружие",
+    "mass": 1.5,
+    "icon": "🎯",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "bow",
+    "name": "Лук",
+    "en": "Survival Bow",
+    "category": "Оружие",
+    "mass": 0.5,
+    "icon": "🏹",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "arrow",
+    "name": "Стрела",
+    "en": "Simple Arrow",
+    "category": "Оружие",
+    "mass": 0.15,
+    "icon": "🏹",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "lantern",
+    "name": "Штормовой фонарь",
+    "en": "Storm Lantern",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🏮",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "fuel",
+    "name": "Топливо для фонаря (1 л)",
+    "en": "Lantern Fuel (1 L)",
+    "category": "Топливо",
+    "mass": 1,
+    "icon": "🛢️",
+    "step": 0.1,
+    "verified": false
+  },
+  {
+    "id": "coat",
+    "name": "Зимнее пальто",
+    "en": "Winter Coat",
+    "category": "Одежда",
+    "mass": 2,
+    "icon": "🧥",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "woolhat",
+    "name": "Шерстяная шапка",
+    "en": "Wool Toque",
+    "category": "Одежда",
+    "mass": 0.25,
+    "icon": "🧢",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "bedroll",
+    "name": "Спальный мешок",
+    "en": "Bedroll",
+    "category": "Снаряжение",
+    "mass": 1,
+    "icon": "🛏️",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "rope",
+    "name": "Альпинистская верёвка",
+    "en": "Mountaineering Rope",
+    "category": "Снаряжение",
+    "mass": 5,
+    "icon": "🪢",
+    "step": 1,
+    "verified": false
+  }
+]
