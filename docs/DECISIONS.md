@@ -8,3 +8,5 @@
 - Batch 02 approved: revised antibiotics, knife, hacksaw, heavy hammer, crowbar, cleaning kit, sewing kit, original two-handle can opener. Exclude rejected fishing tackle illustration; preserve existing inventory records.
 
 - Batch 03 approved: matches, firestriker, tinder, newspaper, cloth, leather, gut, coal, feather, stick, revised painkillers. Matchbox shares matches artwork. Preserve existing inventory records.
+
+- Batch 05 approved: antiseptic, generic filter, purification tablets, stim, instant color and monochrome film, capped spray paint, white ptarmigan feather (display at 60% scale). Marine flare deferred; batch 04 food deferred until observed. Preserve approved inventory.

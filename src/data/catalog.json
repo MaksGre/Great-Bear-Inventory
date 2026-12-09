@@ -738,5 +738,15 @@
     "category": "Топливо",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "ptarmigan-feather",
+    "name": "Перо куропатки",
+    "en": "Ptarmigan Feather",
+    "category": "Материалы",
+    "mass": 0.01,
+    "icon": "🪶",
+    "step": 1,
+    "verified": false
   }
 ]
