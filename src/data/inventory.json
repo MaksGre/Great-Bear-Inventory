@@ -1,7 +1,431 @@
 {
   "schemaVersion": 1,
-  "revision": 0,
-  "updatedAt": "",
+  "revision": 1,
+  "updatedAt": "2026-12-09",
   "playthroughId": "current",
-  "places": []
+  "places": [
+    {
+      "id": "spence",
+      "region": "Одинокая топь",
+      "name": "Ферма старого Спенса",
+      "equipment": [
+        "Верстак",
+        "Кузница",
+        "Костёр",
+        "Частичная защита от ветра"
+      ],
+      "containers": [
+        {
+          "id": "locker",
+          "name": "Шкафчик",
+          "capacityKg": 30,
+          "reportedMassKg": 25.78,
+          "observations": [
+            {
+              "itemId": "antibiotics",
+              "quantity": 6,
+              "massKg": 0.1,
+              "condition": 23
+            },
+            {
+              "itemId": "antibiotics",
+              "quantity": 6,
+              "massKg": 0.1,
+              "condition": 79
+            },
+            {
+              "itemId": "antiseptic",
+              "quantity": 0.5,
+              "massKg": 0.7,
+              "condition": 59
+            },
+            {
+              "itemId": "filter",
+              "quantity": 1,
+              "massKg": 0.2,
+              "condition": 100
+            },
+            {
+              "itemId": "filter",
+              "quantity": 1,
+              "massKg": 0.2,
+              "condition": 100
+            },
+            {
+              "itemId": "filter",
+              "quantity": 1,
+              "massKg": 0.2,
+              "condition": 100
+            },
+            {
+              "itemId": "filter",
+              "quantity": 1,
+              "massKg": 0.2,
+              "condition": 100
+            },
+            {
+              "itemId": "painkillers",
+              "quantity": 5,
+              "massKg": 0.08,
+              "condition": 79
+            },
+            {
+              "itemId": "purification",
+              "quantity": 7,
+              "massKg": 0.44,
+              "condition": 18
+            },
+            {
+              "itemId": "purification",
+              "quantity": 4,
+              "massKg": 0.25,
+              "condition": 46
+            },
+            {
+              "itemId": "stim",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "rifle-ammo",
+              "quantity": 6,
+              "massKg": 0.12,
+              "condition": 100
+            },
+            {
+              "itemId": "revolver-case",
+              "quantity": 59,
+              "massKg": 0.3,
+              "condition": 100
+            },
+            {
+              "itemId": "rifle-case",
+              "quantity": 12,
+              "massKg": 0.12,
+              "condition": 100
+            },
+            {
+              "itemId": "casing-lure",
+              "quantity": 1,
+              "massKg": 0.01,
+              "condition": 100
+            },
+            {
+              "itemId": "acorn-lure",
+              "quantity": 1,
+              "massKg": 0.01,
+              "condition": 100
+            },
+            {
+              "itemId": "improvised-knife",
+              "quantity": 1,
+              "massKg": 0.75,
+              "condition": 100
+            },
+            {
+              "itemId": "whetstone",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 11
+            },
+            {
+              "itemId": "tackle",
+              "quantity": 1,
+              "massKg": 0.02,
+              "condition": 100
+            },
+            {
+              "itemId": "tackle",
+              "quantity": 1,
+              "massKg": 0.02,
+              "condition": 100
+            },
+            {
+              "itemId": "flare-ammo",
+              "quantity": 3,
+              "massKg": 0.15,
+              "condition": 94
+            },
+            {
+              "itemId": "flare-ammo",
+              "quantity": 2,
+              "massKg": 0.1,
+              "condition": 98
+            },
+            {
+              "itemId": "flare-ammo",
+              "quantity": 2,
+              "massKg": 0.1,
+              "condition": 99
+            },
+            {
+              "itemId": "color-film",
+              "quantity": 6,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "bw-film",
+              "quantity": 12,
+              "massKg": 0.2,
+              "condition": 100
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "massKg": 0.54,
+              "condition": 100
+            },
+            {
+              "itemId": "shaft",
+              "quantity": 3,
+              "massKg": 0.15,
+              "condition": 100
+            },
+            {
+              "itemId": "hook",
+              "quantity": 1,
+              "massKg": 0.01,
+              "condition": 100
+            },
+            {
+              "itemId": "line",
+              "quantity": 1,
+              "massKg": 0.01,
+              "condition": 100
+            },
+            {
+              "itemId": "carpenter-bow",
+              "quantity": 1,
+              "massKg": 0.75,
+              "condition": 98
+            },
+            {
+              "itemId": "marine-flare",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 100
+            },
+            {
+              "itemId": "cleaning",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 55
+            },
+            {
+              "itemId": "sewing",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 21
+            },
+            {
+              "itemId": "arrowhead",
+              "quantity": 5,
+              "massKg": 0.35,
+              "condition": 100
+            },
+            {
+              "itemId": "hacksaw",
+              "quantity": 1,
+              "massKg": 1,
+              "condition": 58
+            },
+            {
+              "itemId": "gut",
+              "quantity": 4,
+              "massKg": 0.4,
+              "condition": 82
+            },
+            {
+              "itemId": "gut",
+              "quantity": 9,
+              "massKg": 0.9,
+              "condition": 85
+            },
+            {
+              "itemId": "gut",
+              "quantity": 2,
+              "massKg": 0.2,
+              "condition": 87
+            },
+            {
+              "itemId": "gut",
+              "quantity": 4,
+              "massKg": 0.4,
+              "condition": 88
+            },
+            {
+              "itemId": "gut",
+              "quantity": 4,
+              "massKg": 0.4,
+              "condition": 91
+            },
+            {
+              "itemId": "feather",
+              "quantity": 74,
+              "massKg": 0.74,
+              "condition": 100
+            },
+            {
+              "itemId": "stump",
+              "quantity": 1,
+              "massKg": 0.75,
+              "condition": 100
+            },
+            {
+              "itemId": "stump",
+              "quantity": 1,
+              "massKg": 0.75,
+              "condition": 100
+            },
+            {
+              "itemId": "sulfur",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "sulfur",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "sulfur",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            }
+          ]
+        },
+        {
+          "id": "bench",
+          "name": "На верстаке",
+          "observations": [
+            {
+              "itemId": "carpenter-tools",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "simple-tools",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "hook",
+              "quantity": 1,
+              "massKg": null
+            }
+          ]
+        },
+        {
+          "id": "under-bench",
+          "name": "Под верстаком",
+          "observations": [
+            {
+              "itemId": "newspaper",
+              "quantity": 1,
+              "massKg": null
+            }
+          ]
+        },
+        {
+          "id": "locker-top",
+          "name": "На шкафчике",
+          "observations": [
+            {
+              "itemId": "water-bottle",
+              "quantity": 5,
+              "massKg": null
+            },
+            {
+              "itemId": "can",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "thermos",
+              "quantity": 1,
+              "massKg": null
+            }
+          ]
+        },
+        {
+          "id": "floor",
+          "name": "На полу",
+          "observations": [
+            {
+              "itemId": "water-bottle",
+              "quantity": 7,
+              "massKg": null
+            },
+            {
+              "itemId": "fuel-can",
+              "quantity": 2,
+              "massKg": null
+            }
+          ]
+        },
+        {
+          "id": "campfire",
+          "name": "У костра",
+          "observations": [
+            {
+              "itemId": "pot",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "pan",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "firewood",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "matchbox",
+              "quantity": 1,
+              "massKg": null
+            }
+          ]
+        },
+        {
+          "id": "forge",
+          "name": "У кузницы",
+          "observations": [
+            {
+              "itemId": "coal",
+              "quantity": 9,
+              "massKg": null
+            },
+            {
+              "itemId": "hammer",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "wood",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "fir",
+              "quantity": 1,
+              "massKg": null
+            },
+            {
+              "itemId": "book",
+              "quantity": 3,
+              "massKg": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
