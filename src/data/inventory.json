@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 6,
+  "revision": 7,
   "updatedAt": "2026-12-09",
   "playthroughId": "current",
   "places": [
@@ -435,7 +435,8 @@
               "lastInventoriedDay": null,
               "entryId": "spence/locker/0046"
             }
-          ]
+          ],
+          "storageMethod": "container"
         },
         {
           "id": "bench",
@@ -465,7 +466,8 @@
               "lastInventoriedDay": null,
               "entryId": "spence/bench/0003"
             }
-          ]
+          ],
+          "storageMethod": "surface"
         },
         {
           "id": "locker-top",
@@ -487,7 +489,8 @@
               "lastInventoriedDay": null,
               "entryId": "spence/locker-top/0002"
             }
-          ]
+          ],
+          "storageMethod": "surface"
         },
         {
           "id": "floor",
@@ -509,7 +512,8 @@
               "lastInventoriedDay": null,
               "entryId": "spence/floor/0002"
             }
-          ]
+          ],
+          "storageMethod": "surface"
         },
         {
           "id": "campfire",
@@ -547,7 +551,8 @@
               "lastInventoriedDay": null,
               "entryId": "spence/campfire/0004"
             }
-          ]
+          ],
+          "storageMethod": "surface"
         },
         {
           "id": "forge",
@@ -593,7 +598,8 @@
               "lastInventoriedDay": null,
               "entryId": "spence/forge/0005"
             }
-          ]
+          ],
+          "storageMethod": "surface"
         }
       ]
     },
@@ -834,7 +840,8 @@
               "entryId": "office/filing-cabinet/0025"
             }
           ],
-          "storageEnvironment": "indoors"
+          "storageEnvironment": "indoors",
+          "storageMethod": "container"
         },
         {
           "id": "bedside",
@@ -849,7 +856,8 @@
               "entryId": "office/bedside/0001"
             }
           ],
-          "storageEnvironment": "indoors"
+          "storageEnvironment": "indoors",
+          "storageMethod": "surface"
         },
         {
           "id": "armchair",
@@ -864,7 +872,8 @@
               "entryId": "office/armchair/0001"
             }
           ],
-          "storageEnvironment": "indoors"
+          "storageEnvironment": "indoors",
+          "storageMethod": "surface"
         }
       ]
     },
@@ -961,7 +970,8 @@
               "entryId": "lake-cabin-2/wardrobe/0009"
             }
           ],
-          "storageEnvironment": "indoors"
+          "storageEnvironment": "indoors",
+          "storageMethod": "container"
         }
       ]
     }

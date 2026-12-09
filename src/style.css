@@ -55,3 +55,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .environment-control{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
 .environment-control select{max-width:170px}
 @media(max-width:750px){.game-day-control{width:100%;justify-content:center}.inventory-shell .head-actions{flex-wrap:wrap}}
+
+.game-day-control{flex-direction:column;gap:4px;padding:5px 8px}.day-stepper{display:flex;align-items:center;gap:6px}.day-stepper button{width:42px;height:40px;padding:0;font-size:25px;line-height:1}.day-stepper input{width:70px;height:40px;box-sizing:border-box;font-size:19px}

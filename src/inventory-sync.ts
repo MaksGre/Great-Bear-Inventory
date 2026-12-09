@@ -2,7 +2,7 @@
 // Each observation has a stable entryId; legacy data is aligned by item and storage slot.
 export type Observation={entryId?:string;itemId:string;quantity:number;massKg:number|null;condition?:number;addedDay?:number|null;lastInventoriedDay?:number|null};
 export type StorageEnvironment='indoors'|'outdoors'|null;
-export type Container={id:string;name:string;gameDay?:number;storageEnvironment?:StorageEnvironment;observations:Observation[];[key:string]:unknown};
+export type Container={id:string;name:string;gameDay?:number;storageEnvironment?:StorageEnvironment;storageMethod?:'container'|'surface'|null;observations:Observation[];[key:string]:unknown};
 export type Place={id:string;region:string;name:string;containers:Container[];[key:string]:unknown};
 export type Inventory={revision:number;updatedAt:string;playthroughId:string;currentGameDay?:number;difficulty?:string;places:Place[];[key:string]:unknown};
 const autoId=(pid:string,cid:string,i:number)=>pid+'/'+cid+'/'+String(i+1).padStart(4,'0');
@@ -74,7 +74,7 @@ export function mergePublished(previous:Inventory|undefined,local:Inventory,remo
       if(!lc){if(bc){conflicts.push(pid+'/'+cid+':container-deleted');continue;}target.containers.push(rc);continue;}
       const env=bc&&(!same(lc.storageEnvironment,bc.storageEnvironment))?lc.storageEnvironment:rc.storageEnvironment??lc.storageEnvironment;
       const merged=mergeRows(bc?.observations,lc.observations,rc.observations,conflicts,pid+'/'+cid);
-      target.containers.push({...rc,...lc,name:bc&&same(lc.name,bc.name)?rc.name:lc.name,storageEnvironment:env,gameDay:rc.gameDay??lc.gameDay,observations:merged});
+      target.containers.push({...rc,...lc,name:bc&&same(lc.name,bc.name)?rc.name:lc.name,storageEnvironment:env,storageMethod:bc&&!same(lc.storageMethod,bc.storageMethod)?lc.storageMethod:rc.storageMethod??lc.storageMethod,gameDay:rc.gameDay??lc.gameDay,observations:merged});
     }
     result.places.push({...target,containers:target.containers});
   }
