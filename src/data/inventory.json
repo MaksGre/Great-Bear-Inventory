@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "updatedAt": "2026-12-09",
   "playthroughId": "current",
   "places": [
@@ -420,7 +420,7 @@
           "id": "filing-cabinet",
           "name": "Шкаф для документов",
           "capacityKg": 10,
-          "reportedMassKg": 8.04,
+          "reportedMassKg": 9.89,
           "observations": [
             {
               "itemId": "bw-film",
@@ -508,6 +508,66 @@
             },
             {
               "itemId": "flare",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 100
+            },
+            {
+              "itemId": "antiseptic",
+              "quantity": 0.5,
+              "massKg": 0.7,
+              "condition": 51
+            },
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 88
+            },
+            {
+              "itemId": "leather",
+              "quantity": 1,
+              "massKg": 0.1,
+              "condition": 100
+            },
+            {
+              "itemId": "summit",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 66
+            },
+            {
+              "itemId": "potato",
+              "quantity": 1,
+              "massKg": 0.2,
+              "condition": 63
+            },
+            {
+              "itemId": "cooking-oil",
+              "quantity": 0.75,
+              "massKg": 0.75,
+              "condition": 59
+            },
+            {
+              "itemId": "flour",
+              "quantity": 1,
+              "massKg": 1.5,
+              "condition": 77
+            },
+            {
+              "itemId": "painkillers",
+              "quantity": 8,
+              "massKg": 0.13,
+              "condition": 35
+            },
+            {
+              "itemId": "peaches",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 55
+            },
+            {
+              "itemId": "salt",
               "quantity": 1,
               "massKg": 0.25,
               "condition": 100
