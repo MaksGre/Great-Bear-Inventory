@@ -811,7 +811,7 @@
   },
   {
     "id": "cooking-oil",
-    "name": "Растительное масло",
+    "name": "Масло для жарки",
     "en": "Cooking Oil",
     "mass": 1,
     "step": 0.01,
