@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+- Category bar, condition colors and item details
+- Панель категорий, цвет состояния и карточка предмета
+
 ## 0.7.0
 - About and version history
 - О проекте и история версий
