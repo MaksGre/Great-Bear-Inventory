@@ -15,19 +15,19 @@
       "source": null
     },
     "bandage": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "scrap": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "cloth": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "fir": {
       "indoorPercentPerDay": null,
@@ -50,49 +50,49 @@
       "source": null
     },
     "hatchet": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "knife": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "hammer": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "hacksaw": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "whetstone": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "sewing": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "antibiotics": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.08,
+      "outdoorPercentPerDay": 0.08,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "painkillers": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.08,
+      "outdoorPercentPerDay": 0.08,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "antiseptic": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "coffee": {
       "indoorPercentPerDay": null,
@@ -115,39 +115,39 @@
       "source": null
     },
     "leather": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "gut": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "gut-raw": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 4,
+      "outdoorPercentPerDay": 4,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "rifle": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "revolver": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "bow": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "arrow": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "lantern": {
       "indoorPercentPerDay": null,
@@ -170,9 +170,9 @@
       "source": null
     },
     "bedroll": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.16,
+      "outdoorPercentPerDay": 0.16,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "rope": {
       "indoorPercentPerDay": null,
@@ -185,14 +185,14 @@
       "source": null
     },
     "purification": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.16,
+      "outdoorPercentPerDay": 0.16,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "stim": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "rifle-ammo": {
       "indoorPercentPerDay": null,
@@ -210,14 +210,14 @@
       "source": null
     },
     "flare-ammo": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.0536,
+      "outdoorPercentPerDay": 0.0536,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "carpenter-bow": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "casing-lure": {
       "indoorPercentPerDay": null,
@@ -230,14 +230,14 @@
       "source": null
     },
     "improvised-knife": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "tackle": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "color-film": {
       "indoorPercentPerDay": null,
@@ -270,9 +270,9 @@
       "source": null
     },
     "cleaning": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "carpenter-tools": {
       "indoorPercentPerDay": null,
@@ -280,9 +280,9 @@
       "source": null
     },
     "simple-tools": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "can": {
       "indoorPercentPerDay": null,
@@ -290,9 +290,9 @@
       "source": null
     },
     "thermos": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.008,
+      "outdoorPercentPerDay": 0.008,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "pot": {
       "indoorPercentPerDay": null,
@@ -310,19 +310,19 @@
       "source": null
     },
     "shaft": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "arrowhead": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "feather": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "stump": {
       "indoorPercentPerDay": null,
@@ -330,9 +330,9 @@
       "source": null
     },
     "sulfur": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "newspaper": {
       "indoorPercentPerDay": null,
@@ -360,9 +360,9 @@
       "source": null
     },
     "crowbar": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "can-opener": {
       "indoorPercentPerDay": null,
@@ -370,9 +370,9 @@
       "source": null
     },
     "firestriker": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "tinder": {
       "indoorPercentPerDay": null,
@@ -380,9 +380,9 @@
       "source": null
     },
     "ptarmigan-feather": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "sepia-film": {
       "indoorPercentPerDay": null,
@@ -405,54 +405,56 @@
       "source": null
     },
     "potato": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.4,
+      "outdoorPercentPerDay": 0.4,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "cooking-oil": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "flour": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.1,
+      "outdoorPercentPerDay": 0.1,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "salt": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "windbreaker": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.2664,
+      "outdoorPercentPerDay": 0.2664,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "hoodie": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.08,
+      "outdoorPercentPerDay": 0.08,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "wool-scarf": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.08,
+      "outdoorPercentPerDay": 0.08,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "fleece-mittens": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.2664,
+      "outdoorPercentPerDay": 0.2664,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "tomato-soup": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0.16,
+      "outdoorPercentPerDay": 0.04,
+      "source": "https://thelongdark.fandom.com/wiki/Tomato_Soup"
     },
     "old-mans-beard": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     }
-  }
+  },
+  "baseDifficulty": "Stalker",
+  "difficultyMultiplier": 0.8
 }
