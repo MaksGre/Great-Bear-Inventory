@@ -6,3 +6,5 @@ Approved artwork: eight textured, painterly survival item illustrations on trans
 - Default island artwork: public/backgrounds/island-default.webp. Artwork viewer displays entire image using contain, no overlay; Escape/return closes it, optional browser fullscreen. Spence remains the temporary Muskeg fallback.
 
 - Continuous location artwork spans header, sidebar and main inventory; translucent navigation preserves legibility. Approved item artwork remains unchanged pending individual approval.
+
+- 0.11.0: independent inventory, statistics and guide tabs; location buttons retained. Statistics use approved observations only; condition counts storage entries. Guide awaits approved source text and dedicated art.
