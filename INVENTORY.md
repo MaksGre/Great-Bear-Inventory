@@ -1,3 +1,15 @@
-# Approved inventory
+# Approved inventory — правила публикации
 
-Update src/data/inventory.json only after owner approval. Increment revision, set updatedAt (ISO date), preserve stable IDs. Each container has observations in screenshot order: itemId, quantity, massKg (observed total slot mass), optional condition, optional gameDay on container. Replace a container only after confirming screenshot coverage. Git history retains previous revisions. Local draft is independent and can be exported; it is not synchronized or merged automatically.
+- GitHub JSON: `src/data/inventory.json`. Текущая ревизия 6. Сложность — Скиталец, текущий игровой день 124 при первой загрузке.
+- Вносить изменения из скриншотов только после таблицы в игровом порядке и согласования владельца.
+- Предмет имеет неизменяемый `entryId`, `addedDay` и `lastInventoriedDay`. Неизвестные даты — `null`.
+- При повторной инвентаризации сохранять `entryId` и `addedDay`, обновлять `condition`, `lastInventoriedDay`, при необходимости `quantity` и `massKg`.
+- Для новых предметов ставить фактический день добавления и инвентаризации, если он известен.
+- `massKg` — **общая масса слота с изображения**, не масса единицы.
+- `storageEnvironment` контейнера: `indoors`, `outdoors` или `null`, без предположений.
+- Износ: `src/data/decay-rates.json`, ставки в процентных пунктах за игровые сутки для Скитальца, `null` если неизвестно, 0 только при подтверждённом отсутствии износа; документировать источник.
+- При расчёте `max(0, measuredCondition - rate * (currentDay - lastInventoriedDay))`; 0% **никогда не удаляет запись**.
+- При публикации новой версии инвентаря увеличивать `revision`, обновлять `updatedAt`, не переиспользовать `entryId` для другого предмета.
+- Браузерные изменения хранятся отдельно, объединяются с опубликованными через three-way merge. Сохраняется `gbi-inventory-before-merge`; при одновременных изменениях полей локальные значения приоритетны.
+- Использовать названия, согласованные с владельцем: удочка (не «рыболовная снасть»), фальшфайер (не «сигнальный огонь»); пропускать газеты, обычные бумаги и пустые консервные банки.
+- Каждая инвентаризация: сверить `public/icons/items/` с предметами из каталога, показать отсутствующие изображения владельцу.
