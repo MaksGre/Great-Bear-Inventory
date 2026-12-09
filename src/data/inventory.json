@@ -27,7 +27,8 @@
               "massKg": 0.1,
               "condition": 23,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0001"
             },
             {
               "itemId": "antibiotics",
@@ -35,7 +36,8 @@
               "massKg": 0.1,
               "condition": 79,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0002"
             },
             {
               "itemId": "antiseptic",
@@ -43,7 +45,8 @@
               "massKg": 0.7,
               "condition": 59,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0003"
             },
             {
               "itemId": "filter",
@@ -51,7 +54,8 @@
               "massKg": 0.2,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0004"
             },
             {
               "itemId": "filter",
@@ -59,7 +63,8 @@
               "massKg": 0.2,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0005"
             },
             {
               "itemId": "filter",
@@ -67,7 +72,8 @@
               "massKg": 0.2,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0006"
             },
             {
               "itemId": "filter",
@@ -75,7 +81,8 @@
               "massKg": 0.2,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0007"
             },
             {
               "itemId": "painkillers",
@@ -83,7 +90,8 @@
               "massKg": 0.08,
               "condition": 79,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0008"
             },
             {
               "itemId": "purification",
@@ -91,7 +99,8 @@
               "massKg": 0.44,
               "condition": 18,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0009"
             },
             {
               "itemId": "purification",
@@ -99,7 +108,8 @@
               "massKg": 0.25,
               "condition": 46,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0010"
             },
             {
               "itemId": "stim",
@@ -107,7 +117,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0011"
             },
             {
               "itemId": "rifle-ammo",
@@ -115,7 +126,8 @@
               "massKg": 0.12,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0012"
             },
             {
               "itemId": "revolver-case",
@@ -123,7 +135,8 @@
               "massKg": 0.3,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0013"
             },
             {
               "itemId": "rifle-case",
@@ -131,7 +144,8 @@
               "massKg": 0.12,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0014"
             },
             {
               "itemId": "casing-lure",
@@ -139,7 +153,8 @@
               "massKg": 0.01,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0015"
             },
             {
               "itemId": "acorn-lure",
@@ -147,7 +162,8 @@
               "massKg": 0.01,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0016"
             },
             {
               "itemId": "improvised-knife",
@@ -155,7 +171,8 @@
               "massKg": 0.75,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0017"
             },
             {
               "itemId": "whetstone",
@@ -163,7 +180,8 @@
               "massKg": 0.1,
               "condition": 11,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0018"
             },
             {
               "itemId": "tackle",
@@ -171,7 +189,8 @@
               "massKg": 0.02,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0019"
             },
             {
               "itemId": "tackle",
@@ -179,7 +198,8 @@
               "massKg": 0.02,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0020"
             },
             {
               "itemId": "flare-ammo",
@@ -187,7 +207,8 @@
               "massKg": 0.15,
               "condition": 94,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0021"
             },
             {
               "itemId": "flare-ammo",
@@ -195,7 +216,8 @@
               "massKg": 0.1,
               "condition": 98,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0022"
             },
             {
               "itemId": "flare-ammo",
@@ -203,7 +225,8 @@
               "massKg": 0.1,
               "condition": 99,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0023"
             },
             {
               "itemId": "color-film",
@@ -211,7 +234,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0024"
             },
             {
               "itemId": "sepia-film",
@@ -219,7 +243,8 @@
               "massKg": 0.2,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0025"
             },
             {
               "itemId": "paint",
@@ -227,7 +252,8 @@
               "massKg": 0.54,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0026"
             },
             {
               "itemId": "shaft",
@@ -235,7 +261,8 @@
               "massKg": 0.15,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0027"
             },
             {
               "itemId": "hook",
@@ -243,7 +270,8 @@
               "massKg": 0.01,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0028"
             },
             {
               "itemId": "line",
@@ -251,7 +279,8 @@
               "massKg": 0.01,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0029"
             },
             {
               "itemId": "carpenter-bow",
@@ -259,7 +288,8 @@
               "massKg": 0.75,
               "condition": 98,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0030"
             },
             {
               "itemId": "marine-flare",
@@ -267,7 +297,8 @@
               "massKg": 0.25,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0031"
             },
             {
               "itemId": "cleaning",
@@ -275,7 +306,8 @@
               "massKg": 0.1,
               "condition": 55,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0032"
             },
             {
               "itemId": "sewing",
@@ -283,7 +315,8 @@
               "massKg": 0.1,
               "condition": 21,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0033"
             },
             {
               "itemId": "arrowhead",
@@ -291,7 +324,8 @@
               "massKg": 0.35,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0034"
             },
             {
               "itemId": "hacksaw",
@@ -299,7 +333,8 @@
               "massKg": 1,
               "condition": 58,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0035"
             },
             {
               "itemId": "gut",
@@ -307,7 +342,8 @@
               "massKg": 0.4,
               "condition": 82,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0036"
             },
             {
               "itemId": "gut",
@@ -315,7 +351,8 @@
               "massKg": 0.9,
               "condition": 85,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0037"
             },
             {
               "itemId": "gut",
@@ -323,7 +360,8 @@
               "massKg": 0.2,
               "condition": 87,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0038"
             },
             {
               "itemId": "gut",
@@ -331,7 +369,8 @@
               "massKg": 0.4,
               "condition": 88,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0039"
             },
             {
               "itemId": "gut",
@@ -339,7 +378,8 @@
               "massKg": 0.4,
               "condition": 91,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0040"
             },
             {
               "itemId": "feather",
@@ -347,7 +387,8 @@
               "massKg": 0.74,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0041"
             },
             {
               "itemId": "stump",
@@ -355,7 +396,8 @@
               "massKg": 0.75,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0042"
             },
             {
               "itemId": "stump",
@@ -363,7 +405,8 @@
               "massKg": 0.75,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0043"
             },
             {
               "itemId": "sulfur",
@@ -371,7 +414,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0044"
             },
             {
               "itemId": "sulfur",
@@ -379,7 +423,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0045"
             },
             {
               "itemId": "sulfur",
@@ -387,7 +432,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker/0046"
             }
           ]
         },
@@ -400,21 +446,24 @@
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/bench/0001"
             },
             {
               "itemId": "simple-tools",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/bench/0002"
             },
             {
               "itemId": "hook",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/bench/0003"
             }
           ]
         },
@@ -427,14 +476,16 @@
               "quantity": 5,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker-top/0001"
             },
             {
               "itemId": "thermos",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/locker-top/0002"
             }
           ]
         },
@@ -447,14 +498,16 @@
               "quantity": 7,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/floor/0001"
             },
             {
               "itemId": "fuel-can",
               "quantity": 2,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/floor/0002"
             }
           ]
         },
@@ -467,28 +520,32 @@
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/campfire/0001"
             },
             {
               "itemId": "pan",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/campfire/0002"
             },
             {
               "itemId": "firewood",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/campfire/0003"
             },
             {
               "itemId": "matchbox",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/campfire/0004"
             }
           ]
         },
@@ -501,35 +558,40 @@
               "quantity": 9,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/forge/0001"
             },
             {
               "itemId": "hammer",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/forge/0002"
             },
             {
               "itemId": "wood",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/forge/0003"
             },
             {
               "itemId": "fir",
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/forge/0004"
             },
             {
               "itemId": "book",
               "quantity": 3,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "spence/forge/0005"
             }
           ]
         }
@@ -552,7 +614,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0001"
             },
             {
               "itemId": "sepia-film",
@@ -560,7 +623,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0002"
             },
             {
               "itemId": "paint",
@@ -568,7 +632,8 @@
               "massKg": 0.54,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0003"
             },
             {
               "itemId": "paint",
@@ -576,7 +641,8 @@
               "massKg": 0.54,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0004"
             },
             {
               "itemId": "paint",
@@ -584,7 +650,8 @@
               "massKg": 0.54,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0005"
             },
             {
               "itemId": "pot",
@@ -592,7 +659,8 @@
               "massKg": 1,
               "condition": 83,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0006"
             },
             {
               "itemId": "cleaning",
@@ -600,7 +668,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0007"
             },
             {
               "itemId": "sewing",
@@ -608,7 +677,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0008"
             },
             {
               "itemId": "pan",
@@ -616,7 +686,8 @@
               "massKg": 1,
               "condition": 40,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0009"
             },
             {
               "itemId": "fuel",
@@ -624,7 +695,8 @@
               "massKg": 0.42,
               "condition": 45,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0010"
             },
             {
               "itemId": "fuel",
@@ -632,7 +704,8 @@
               "massKg": 0.45,
               "condition": 71,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0011"
             },
             {
               "itemId": "whetstone",
@@ -640,7 +713,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0012"
             },
             {
               "itemId": "tackle",
@@ -648,7 +722,8 @@
               "massKg": 0.02,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0013"
             },
             {
               "itemId": "flare-ammo",
@@ -656,7 +731,8 @@
               "massKg": 0.2,
               "condition": 94,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0014"
             },
             {
               "itemId": "flare",
@@ -664,7 +740,8 @@
               "massKg": 0.25,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0015"
             },
             {
               "itemId": "antiseptic",
@@ -672,7 +749,8 @@
               "massKg": 0.7,
               "condition": 51,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0016"
             },
             {
               "itemId": "sardines",
@@ -680,7 +758,8 @@
               "massKg": 0.1,
               "condition": 88,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0017"
             },
             {
               "itemId": "leather",
@@ -688,7 +767,8 @@
               "massKg": 0.1,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0018"
             },
             {
               "itemId": "summit",
@@ -696,7 +776,8 @@
               "massKg": 0.25,
               "condition": 66,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0019"
             },
             {
               "itemId": "potato",
@@ -704,7 +785,8 @@
               "massKg": 0.2,
               "condition": 63,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0020"
             },
             {
               "itemId": "cooking-oil",
@@ -712,7 +794,8 @@
               "massKg": 0.75,
               "condition": 59,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0021"
             },
             {
               "itemId": "flour",
@@ -720,7 +803,8 @@
               "massKg": 1.5,
               "condition": 77,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0022"
             },
             {
               "itemId": "painkillers",
@@ -728,7 +812,8 @@
               "massKg": 0.13,
               "condition": 35,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0023"
             },
             {
               "itemId": "peaches",
@@ -736,7 +821,8 @@
               "massKg": 0.25,
               "condition": 55,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0024"
             },
             {
               "itemId": "salt",
@@ -744,7 +830,8 @@
               "massKg": 0.25,
               "condition": 100,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/filing-cabinet/0025"
             }
           ],
           "storageEnvironment": "indoors"
@@ -758,7 +845,8 @@
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/bedside/0001"
             }
           ],
           "storageEnvironment": "indoors"
@@ -772,7 +860,8 @@
               "quantity": 1,
               "massKg": null,
               "addedDay": null,
-              "lastInventoriedDay": null
+              "lastInventoriedDay": null,
+              "entryId": "office/armchair/0001"
             }
           ],
           "storageEnvironment": "indoors"
@@ -796,7 +885,8 @@
               "massKg": 0.54,
               "condition": 100,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0001"
             },
             {
               "itemId": "windbreaker",
@@ -804,7 +894,8 @@
               "massKg": 0.5,
               "condition": 12,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0002"
             },
             {
               "itemId": "sewing",
@@ -812,7 +903,8 @@
               "massKg": 0.1,
               "condition": 100,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0003"
             },
             {
               "itemId": "tomato-soup",
@@ -820,7 +912,8 @@
               "massKg": 0.25,
               "condition": 82,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0004"
             },
             {
               "itemId": "fleece-mittens",
@@ -828,7 +921,8 @@
               "massKg": 0.1,
               "condition": 78,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0005"
             },
             {
               "itemId": "hoodie",
@@ -836,7 +930,8 @@
               "massKg": 0.25,
               "condition": 37,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0006"
             },
             {
               "itemId": "wool-scarf",
@@ -844,7 +939,8 @@
               "massKg": 0.1,
               "condition": 76,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0007"
             },
             {
               "itemId": "old-mans-beard",
@@ -852,7 +948,8 @@
               "massKg": 0.01,
               "condition": 100,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0008"
             },
             {
               "itemId": "flare",
@@ -860,7 +957,8 @@
               "massKg": 0.25,
               "condition": 100,
               "lastInventoriedDay": 124,
-              "addedDay": null
+              "addedDay": null,
+              "entryId": "lake-cabin-2/wardrobe/0009"
             }
           ],
           "storageEnvironment": "indoors"
