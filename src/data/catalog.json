@@ -11,8 +11,8 @@
   },
   {
     "id": "water",
-    "name": "Питьевая вода (1 л)",
-    "en": "Potable Water (1 L)",
+    "name": "Питьевая вода",
+    "en": "Potable Water",
     "category": "Еда и вода",
     "mass": 1,
     "icon": "💧",
@@ -301,8 +301,8 @@
   },
   {
     "id": "fuel",
-    "name": "Топливо для фонаря (1 л)",
-    "en": "Lantern Fuel (1 L)",
+    "name": "Топливо для фонаря",
+    "en": "Lantern Fuel",
     "category": "Топливо",
     "mass": 1,
     "icon": "🛢️",
@@ -786,7 +786,7 @@
     "mass": 0.1,
     "step": 1,
     "category": "Еда и вода",
-    "icon": "🍲",
+    "icon": "🥫",
     "verified": false
   },
   {
@@ -796,7 +796,7 @@
     "mass": 0.25,
     "step": 1,
     "category": "Еда и вода",
-    "icon": "🍲",
+    "icon": "🥤",
     "verified": false
   },
   {
@@ -806,7 +806,7 @@
     "mass": 0.2,
     "step": 1,
     "category": "Еда и вода",
-    "icon": "🍲",
+    "icon": "🥔",
     "verified": false
   },
   {
@@ -816,7 +816,7 @@
     "mass": 1,
     "step": 0.01,
     "category": "Еда и вода",
-    "icon": "🍲",
+    "icon": "🫗",
     "verified": false
   },
   {
@@ -826,7 +826,7 @@
     "mass": 1.5,
     "step": 1,
     "category": "Еда и вода",
-    "icon": "🍲",
+    "icon": "🌾",
     "verified": false
   },
   {
@@ -836,7 +836,7 @@
     "mass": 0.25,
     "step": 1,
     "category": "Еда и вода",
-    "icon": "🍲",
+    "icon": "🧂",
     "verified": false
   }
 ]
