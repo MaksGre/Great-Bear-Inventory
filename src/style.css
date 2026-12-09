@@ -43,3 +43,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell.scene-office{--scene:url("/Great-Bear-Inventory/backgrounds/camp-office.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
 .inventory-shell main.location-spence,.inventory-shell main.location-default{background:rgba(12,24,34,.40)}
 .inventory-shell main .inventory-slot,.inventory-shell main .result{background:linear-gradient(145deg,rgba(36,57,69,.76),rgba(20,35,45,.76))}
+
+.inline-edit{display:inline-flex;gap:2px;align-items:center;margin-left:4px}.inline-edit button{padding:2px 5px;min-width:22px;line-height:1.2}.inventory-slot:has(.inline-edit) .slot-quantity{z-index:2}
