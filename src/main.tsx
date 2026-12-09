@@ -74,7 +74,8 @@ function App(){
  useEffect(()=>{if(excluded||!location.hostname.endsWith('github.io'))return;const script=document.createElement('script');script.src='https://gc.zgo.at/count.js';script.setAttribute('data-goatcounter','https://maksgreb.goatcounter.com/count');script.async=true;document.head.appendChild(script);return()=>script.remove();},[]);
  const [view,setView]=useState<'grid'|'list'>(()=>{try{return localStorage.getItem('gbi-view')==='list'?'list':'grid'}catch{return 'grid'}});
  useEffect(()=>{try{localStorage.setItem('gbi-view',view)}catch{}},[view]);
- const [draft,setDraft]=useState(false),[query,setQuery]=useState(''),[region,setRegion]=useState(''),[category,setCategory]=useState(''),[placeId,setPlaceId]=useState(''),[storageId,setStorageId]=useState('');
+ const [draft,setDraft]=useState(false),[query,setQuery]=useState(''),[region,setRegion]=useState(()=>{try{const p=localStorage.getItem('gbi-place')||'';return approved.places.find(x=>x.id===p)?.region||localStorage.getItem('gbi-region')||''}catch{return ''}}),[category,setCategory]=useState(''),[placeId,setPlaceId]=useState(()=>{try{const p=localStorage.getItem('gbi-place')||'';return approved.places.some(x=>x.id===p)?p:''}catch{return ''}}),[storageId,setStorageId]=useState('');
+ useEffect(()=>{try{localStorage.setItem('gbi-place',placeId);localStorage.setItem('gbi-region',region)}catch{}},[placeId,region]);
  const [lang,setLang]=useState<'ru'|'en'>(()=>{try{return localStorage.getItem('gbi-lang')==='en'?'en':'ru'}catch{return 'ru'}});
  const t=(ru:string,en:string)=>lang==='ru'?ru:en;
  const label=(v:string)=>lang==='en'?(translations[v]||v):v;
