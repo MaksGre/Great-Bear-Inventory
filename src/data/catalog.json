@@ -451,7 +451,7 @@
   },
   {
     "id": "tackle",
-    "name": "Рыболовная снасть",
+    "name": "Удочка",
     "en": "Fishing Tackle",
     "category": "Инструменты",
     "mass": 0.02,
@@ -461,8 +461,8 @@
   },
   {
     "id": "color-film",
-    "name": "Цветная фотоплёнка",
-    "en": "Color Film",
+    "name": "FastFilm-500",
+    "en": "FastFilm-500",
     "category": "Инструменты",
     "mass": 0.016666666666666666,
     "icon": "🧰",
@@ -471,8 +471,8 @@
   },
   {
     "id": "bw-film",
-    "name": "Чёрно-белая фотоплёнка",
-    "en": "Black and White Film",
+    "name": "FastFilm-500BW",
+    "en": "FastFilm-500BW",
     "category": "Инструменты",
     "mass": 0.016666666666666666,
     "icon": "🧰",
@@ -511,7 +511,7 @@
   },
   {
     "id": "marine-flare",
-    "name": "Морской сигнальный огонь",
+    "name": "Морской фальшфайер",
     "en": "Marine Flare",
     "category": "Инструменты",
     "mass": 0.25,
@@ -746,6 +746,26 @@
     "category": "Материалы",
     "mass": 0.01,
     "icon": "🪶",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "sepia-film",
+    "name": "FastFilm-500SPA",
+    "en": "FastFilm-500SPA",
+    "mass": 0.016666666666666666,
+    "icon": "📷",
+    "category": "Инструменты",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "flare",
+    "name": "Фальшфайер",
+    "en": "Flare",
+    "mass": 0.25,
+    "icon": "🔥",
+    "category": "Инструменты",
     "step": 1,
     "verified": false
   }
