@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "updatedAt": "2026-12-09",
   "playthroughId": "current",
   "places": [
@@ -607,7 +607,7 @@
           "id": "wardrobe",
           "name": "Шкаф",
           "capacityKg": 20,
-          "reportedMassKg": 1.84,
+          "reportedMassKg": 2.1,
           "observations": [
             {
               "itemId": "paint",
@@ -650,6 +650,18 @@
               "quantity": 1,
               "massKg": 0.1,
               "condition": 76
+            },
+            {
+              "itemId": "old-mans-beard",
+              "quantity": 1,
+              "massKg": 0.01,
+              "condition": 100
+            },
+            {
+              "itemId": "flare",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 100
             }
           ]
         }
