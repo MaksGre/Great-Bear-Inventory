@@ -29,9 +29,9 @@ export function withEntryIds(doc:Inventory,reference?:Inventory):Inventory{
 }
 const fields=['itemId','quantity','massKg','condition','addedDay','lastInventoriedDay'] as const;
 function mergeObservation(base:Observation|undefined,left:Observation|undefined,right:Observation|undefined,conflicts:string[],id:string):Observation|undefined{
-  if(!base){if(left&&right){if(!same(left,right))conflicts.push(id);return {...right,...left};}return left||right;}
+  if(!base){if(left&&right){if(!same(left,right))conflicts.push(id);const combined={...right,...left};if(combined.addedDay==null)combined.addedDay=right.addedDay;if(combined.lastInventoriedDay==null&&same(left.condition,right.condition))combined.lastInventoriedDay=right.lastInventoriedDay;return combined;}return left||right;}
   if(!left){if(right&&!same(right,base))conflicts.push(id);return undefined;} // user deleted it
-  if(!right){if(!same(left,base))conflicts.push(id);return left;} // upstream deleted it
+  if(!right){if(!same(left,base)){conflicts.push(id+':upstream-deleted');return left;}return undefined;} // accept published deletion unless user changed it
   const result={...right,entryId:id} as Observation;
   for(const key of fields){
     const was=(base as unknown as Record<string,unknown>)[key];
@@ -41,6 +41,10 @@ function mergeObservation(base:Observation|undefined,left:Observation|undefined,
       if(!same(rr,was)&&!same(l,rr))conflicts.push(id+':'+key);
       (result as unknown as Record<string,unknown>)[key]=l;
     }
+  }
+  if(!same(left.condition,base.condition)&&!same(right.lastInventoriedDay,base.lastInventoriedDay)&&same(left.lastInventoriedDay,base.lastInventoriedDay)){
+    result.lastInventoriedDay=left.lastInventoriedDay??null;
+    conflicts.push(id+':observation-day');
   }
   return result;
 }
@@ -62,7 +66,7 @@ export function mergePublished(previous:Inventory|undefined,local:Inventory,remo
     const p=fresh.places.find(x=>x.id===pid),l=mine.places.find(x=>x.id===pid),b=old?.places.find(x=>x.id===pid);
     if(!p){if(l)result.places.push(l);continue}
     if(!l){if(b){conflicts.push(pid+':shelter-deleted');continue;}result.places.push(p);continue}
-    const target:Place={...p,...l,containers:[]};
+    const target:Place={...p,...l,region:b&&same(l.region,b.region)?p.region:l.region,name:b&&same(l.name,b.name)?p.name:l.name,containers:[]};
     const cIds=new Set([...p.containers.map(c=>c.id),...l.containers.map(c=>c.id)]);
     for(const cid of cIds){
       const rc=p.containers.find(x=>x.id===cid),lc=l.containers.find(x=>x.id===cid),bc=b?.containers.find(x=>x.id===cid);
@@ -70,7 +74,7 @@ export function mergePublished(previous:Inventory|undefined,local:Inventory,remo
       if(!lc){if(bc){conflicts.push(pid+'/'+cid+':container-deleted');continue;}target.containers.push(rc);continue;}
       const env=bc&&(!same(lc.storageEnvironment,bc.storageEnvironment))?lc.storageEnvironment:rc.storageEnvironment??lc.storageEnvironment;
       const merged=mergeRows(bc?.observations,lc.observations,rc.observations,conflicts,pid+'/'+cid);
-      target.containers.push({...rc,...lc,storageEnvironment:env,gameDay:rc.gameDay??lc.gameDay,observations:merged});
+      target.containers.push({...rc,...lc,name:bc&&same(lc.name,bc.name)?rc.name:lc.name,storageEnvironment:env,gameDay:rc.gameDay??lc.gameDay,observations:merged});
     }
     result.places.push({...target,containers:target.containers});
   }
