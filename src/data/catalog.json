@@ -838,5 +838,55 @@
     "category": "Еда и вода",
     "icon": "🧂",
     "verified": false
+  },
+  {
+    "id": "windbreaker",
+    "name": "Ветровка",
+    "en": "Windbreaker",
+    "mass": 0.5,
+    "category": "Одежда",
+    "icon": "🧥",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "hoodie",
+    "name": "Худи",
+    "en": "Hoodie",
+    "mass": 0.25,
+    "category": "Одежда",
+    "icon": "👕",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "wool-scarf",
+    "name": "Шерстяной шарф",
+    "en": "Wool Scarf",
+    "mass": 0.1,
+    "category": "Одежда",
+    "icon": "🧣",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "fleece-mittens",
+    "name": "Флисовые варежки",
+    "en": "Fleece Mittens",
+    "mass": 0.1,
+    "category": "Одежда",
+    "icon": "🧤",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "tomato-soup",
+    "name": "Томатный суп",
+    "en": "Tomato Soup",
+    "mass": 0.25,
+    "category": "Еда и вода",
+    "icon": "🥫",
+    "step": 1,
+    "verified": true
   }
 ]
