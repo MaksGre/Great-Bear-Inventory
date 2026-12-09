@@ -1,0 +1,19 @@
+{
+  "spence": {
+    "workbench": {
+      "present": true
+    },
+    "forge": {
+      "present": true
+    },
+    "bed": {
+      "present": true
+    },
+    "campfireShelter": {
+      "present": true
+    },
+    "indoors": {
+      "present": false
+    }
+  }
+}
