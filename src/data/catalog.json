@@ -141,7 +141,7 @@
   },
   {
     "id": "sewing",
-    "name": "Швейный набор",
+    "name": "Набор для шитья",
     "en": "Sewing Kit",
     "category": "Инструменты",
     "mass": 0.1,
@@ -174,9 +174,9 @@
     "name": "Антисептик",
     "en": "Antiseptic",
     "category": "Медицина",
-    "mass": 0.5,
+    "mass": 1.4,
     "icon": "🧴",
-    "step": 1,
+    "step": 0.1,
     "verified": false
   },
   {
@@ -336,6 +336,366 @@
     "category": "Снаряжение",
     "mass": 5,
     "icon": "🪢",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "filter",
+    "name": "Фильтр респиратора",
+    "en": "Respirator Filter",
+    "category": "Медицина",
+    "mass": 0.2,
+    "icon": "💊",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "purification",
+    "name": "Таблетки для очистки воды",
+    "en": "Water Purification Tablets",
+    "category": "Медицина",
+    "mass": 0.0625,
+    "icon": "💊",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "stim",
+    "name": "Стимулятор",
+    "en": "Emergency Stim",
+    "category": "Медицина",
+    "mass": 0.1,
+    "icon": "💊",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "rifle-ammo",
+    "name": "Патроны для винтовки",
+    "en": "Rifle Ammunition",
+    "category": "Оружие",
+    "mass": 0.02,
+    "icon": "🎯",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "revolver-case",
+    "name": "Гильзы револьверных патронов",
+    "en": "Revolver Cartridge Case",
+    "category": "Оружие",
+    "mass": 0.005,
+    "icon": "🎯",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "rifle-case",
+    "name": "Гильзы винтовочных патронов",
+    "en": "Rifle Cartridge Case",
+    "category": "Оружие",
+    "mass": 0.01,
+    "icon": "🎯",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "flare-ammo",
+    "name": "Патроны для сигнального пистолета",
+    "en": "Distress Pistol Shell",
+    "category": "Оружие",
+    "mass": 0.05,
+    "icon": "🎯",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "carpenter-bow",
+    "name": "Лук плотника",
+    "en": "Woodwright's Bow",
+    "category": "Оружие",
+    "mass": 0.75,
+    "icon": "🎯",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "casing-lure",
+    "name": "Рыболовная приманка из гильзы",
+    "en": "Cartridge Lure",
+    "category": "Инструменты",
+    "mass": 0.01,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "acorn-lure",
+    "name": "Рыболовная приманка из жёлудя",
+    "en": "Acorn Lure",
+    "category": "Инструменты",
+    "mass": 0.01,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "improvised-knife",
+    "name": "Самодельный нож",
+    "en": "Improvised Knife",
+    "category": "Инструменты",
+    "mass": 0.75,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "tackle",
+    "name": "Рыболовная снасть",
+    "en": "Fishing Tackle",
+    "category": "Инструменты",
+    "mass": 0.02,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "color-film",
+    "name": "Цветная фотоплёнка",
+    "en": "Color Film",
+    "category": "Инструменты",
+    "mass": 0.016666666666666666,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "bw-film",
+    "name": "Чёрно-белая фотоплёнка",
+    "en": "Black and White Film",
+    "category": "Инструменты",
+    "mass": 0.016666666666666666,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "paint",
+    "name": "Аэрозольная краска",
+    "en": "Spray Paint",
+    "category": "Инструменты",
+    "mass": 0.54,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "hook",
+    "name": "Рыболовный крючок",
+    "en": "Fishing Hook",
+    "category": "Инструменты",
+    "mass": 0.01,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "line",
+    "name": "Леска",
+    "en": "Fishing Line",
+    "category": "Инструменты",
+    "mass": 0.01,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "marine-flare",
+    "name": "Морской сигнальный огонь",
+    "en": "Marine Flare",
+    "category": "Инструменты",
+    "mass": 0.25,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "cleaning",
+    "name": "Набор для чистки оружия",
+    "en": "Firearm Cleaning Kit",
+    "category": "Инструменты",
+    "mass": 0.1,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "carpenter-tools",
+    "name": "Инструменты столяра",
+    "en": "Woodworking Tools",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "simple-tools",
+    "name": "Простые инструменты",
+    "en": "Simple Tools",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "can",
+    "name": "Консервная банка",
+    "en": "Recycled Can",
+    "category": "Инструменты",
+    "mass": 0.15,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "thermos",
+    "name": "Термос",
+    "en": "Insulated Flask",
+    "category": "Инструменты",
+    "mass": 0.3,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "pot",
+    "name": "Кастрюля",
+    "en": "Cooking Pot",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "pan",
+    "name": "Сковорода",
+    "en": "Skillet",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "matchbox",
+    "name": "Коробка спичек",
+    "en": "Box of Matches",
+    "category": "Инструменты",
+    "mass": 0.1,
+    "icon": "🧰",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "shaft",
+    "name": "Древко стрелы",
+    "en": "Arrow Shaft",
+    "category": "Материалы",
+    "mass": 0.05,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "arrowhead",
+    "name": "Наконечник стрелы",
+    "en": "Arrowhead",
+    "category": "Материалы",
+    "mass": 0.07,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "feather",
+    "name": "Воронье перо",
+    "en": "Crow Feather",
+    "category": "Материалы",
+    "mass": 0.01,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "stump",
+    "name": "Средство для удаления пней",
+    "en": "Stump Remover",
+    "category": "Материалы",
+    "mass": 0.75,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "sulfur",
+    "name": "Серный порошок",
+    "en": "Sulfur Powder",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "newspaper",
+    "name": "Газета",
+    "en": "Newspaper",
+    "category": "Топливо",
+    "mass": 0.1,
+    "icon": "🔥",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "fuel-can",
+    "name": "Канистра с топливом",
+    "en": "Fuel Jerry Can",
+    "category": "Топливо",
+    "mass": 1,
+    "icon": "🔥",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "firewood",
+    "name": "Дрова",
+    "en": "Firewood",
+    "category": "Топливо",
+    "mass": 0.5,
+    "icon": "🔥",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "book",
+    "name": "Книга",
+    "en": "Book",
+    "category": "Топливо",
+    "mass": 0.5,
+    "icon": "🔥",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "water-bottle",
+    "name": "Питьевая вода (бутылка)",
+    "en": "Potable Water (bottle)",
+    "category": "Еда и вода",
+    "mass": 1,
+    "icon": "💧",
     "step": 1,
     "verified": false
   }
