@@ -63,3 +63,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .clear-search{display:flex;align-items:center;position:relative;flex:1;min-width:180px}.clear-search input{width:100%;padding-right:40px}.clear-search button{position:absolute;right:4px;padding:4px 10px;font-size:20px;line-height:1;background:transparent;border:0}
 
 .inventory-shell.scene-hydro-trailer{--scene:url("/Great-Bear-Inventory/backgrounds/hydro-trailer-2.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
+
+.inventory-shell.scene-ravine-cave{--scene:url("/Great-Bear-Inventory/backgrounds/ravine-lake-cave.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
