@@ -154,10 +154,10 @@
     "name": "Антибиотики",
     "en": "Antibiotics",
     "category": "Медицина",
-    "mass": 0.01,
+    "mass": 0.016666666666666666,
     "icon": "💊",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "painkillers",
