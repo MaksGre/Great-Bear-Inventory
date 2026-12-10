@@ -247,7 +247,7 @@
     "mass": 0.1,
     "icon": "🧶",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "rifle",
@@ -341,13 +341,13 @@
   },
   {
     "id": "rope",
-    "name": "Альпинистская верёвка",
+    "name": "Альпинистский трос",
     "en": "Mountaineering Rope",
     "category": "Снаряжение",
     "mass": 5,
     "icon": "🪢",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "filter",
@@ -1036,6 +1036,16 @@
     "category": "Еда и вода",
     "mass": 0.1,
     "icon": "🍫",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "deer-hide-raw",
+    "name": "Свежая оленья шкура",
+    "en": "Fresh Deer Hide",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "🦌",
     "step": 1,
     "verified": true
   }
