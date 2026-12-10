@@ -21,13 +21,13 @@
   },
   {
     "id": "bandage",
-    "name": "Бинт",
+    "name": "Повязка",
     "en": "Bandage",
     "category": "Медицина",
     "mass": 0.1,
     "icon": "🩹",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "scrap",
@@ -47,7 +47,7 @@
     "mass": 0.1,
     "icon": "🧵",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "fir",
@@ -491,7 +491,7 @@
   },
   {
     "id": "paint",
-    "name": "Аэрозольная краска",
+    "name": "Баллончик с краской",
     "en": "Spray Paint",
     "category": "Инструменты",
     "mass": 0.54,
@@ -517,17 +517,17 @@
     "mass": 0.01,
     "icon": "🧰",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "marine-flare",
-    "name": "Морской фальшфайер",
+    "name": "Морской фальшфейер",
     "en": "Marine Flare",
     "category": "Инструменты",
     "mass": 0.25,
     "icon": "🧰",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "cleaning",
@@ -771,13 +771,13 @@
   },
   {
     "id": "flare",
-    "name": "Фальшфайер",
+    "name": "Фальшфейер",
     "en": "Flare",
     "mass": 0.25,
     "icon": "🔥",
     "category": "Инструменты",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "sardines",
@@ -791,13 +791,13 @@
   },
   {
     "id": "summit",
-    "name": "Газировка Summit",
+    "name": "Газировка «Саммит»",
     "en": "Summit Soda",
     "mass": 0.25,
     "step": 1,
     "category": "Еда и вода",
     "icon": "🥤",
-    "verified": false
+    "verified": true
   },
   {
     "id": "potato",
