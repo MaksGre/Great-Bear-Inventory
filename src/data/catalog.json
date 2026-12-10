@@ -101,13 +101,13 @@
   },
   {
     "id": "knife",
-    "name": "Нож",
+    "name": "Охотничий нож",
     "en": "Hunting Knife",
     "category": "Инструменты",
     "mass": 0.5,
     "icon": "🔪",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "hammer",
