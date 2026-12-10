@@ -221,6 +221,92 @@
         "condition": 100,
         "massKg": 0.1
       }
+    },
+    {
+      "itemId": "flare",
+      "name": "Фальшфейер",
+      "description": "Хороший фальшфейер. Может отпугнуть диких животных.",
+      "observed": {
+        "condition": 100,
+        "massKg": 0.25
+      }
+    },
+    {
+      "itemId": "fuel",
+      "name": "Топливо для фонаря",
+      "description": "Маленькая бутылка масла для ламп.",
+      "observed": {
+        "condition": 28,
+        "massKg": 0.3,
+        "volumeL": 0.25
+      }
+    },
+    {
+      "itemId": "cloth",
+      "name": "Ткань",
+      "description": "Ткань пригодится для починки, повязок и других бытовых нужд.",
+      "observed": {
+        "condition": 100,
+        "massKg": 0.8,
+        "quantity": 8
+      }
+    },
+    {
+      "itemId": "bandage",
+      "name": "Повязка",
+      "description": "Повязка для остановки кровотечения или фиксации травмированных частей тела.",
+      "observed": {
+        "condition": 100,
+        "massKg": 0.6,
+        "quantity": 6
+      }
+    },
+    {
+      "itemId": "marine-flare",
+      "name": "Морской фальшфейер",
+      "description": "Морские фальшфейеры очень яркие и громкие. Они могут отпугнуть даже лесных волков.",
+      "observed": {
+        "condition": 100,
+        "massKg": 0.25
+      }
+    },
+    {
+      "itemId": "line",
+      "name": "Леска",
+      "description": "Леска для рыбалки.",
+      "observed": {
+        "condition": 100,
+        "massKg": 0.01
+      }
+    },
+    {
+      "itemId": "summit",
+      "name": "Газировка «Саммит»",
+      "description": "Сладкий газированный напиток с кукурузной патокой и фруктозой.",
+      "observed": {
+        "condition": 78,
+        "massKg": 0.25,
+        "calories": 250
+      }
+    },
+    {
+      "itemId": "paint",
+      "name": "Баллончик с краской",
+      "description": "Обычный баллончик с краской. С его помощью можно оставлять знаки и метки.",
+      "observed": {
+        "condition": 90,
+        "massKg": 0.51
+      }
+    },
+    {
+      "itemId": "antiseptic",
+      "name": "Антисептик",
+      "description": "Флакон с перекисью водорода. Для промывания ран.",
+      "observed": {
+        "condition": 28,
+        "massKg": 0.42,
+        "volumeL": 0.3
+      }
     }
   ]
 }
