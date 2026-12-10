@@ -4,3 +4,6 @@
 - Read docs/DESIGN.md, docs/DECISIONS.md and ROADMAP.md before changes.
 - Review GitHub Actions results after each change; do not start a new release until the build succeeds.
 - Inventory screenshots: present a table in reading order, only the storage side, preserve displayed mass, flag ambiguous items and obtain approval before publishing.
+
+## Правило обработки предметов
+Анализировать только предметы, предоставленные пользователем на игровых скриншотах. Проверять наличие в актуальном каталоге, иконках, справочнике характеристик и таблице износа; выявлять дубликаты и недостающие данные. Не придумывать разновидности, названия, характеристики или изображения отсутствующих на скриншотах предметов. До получения референса сохранять стандартные иконки. Не менять запасы по скриншоту деталей без указания инвентаризации.
