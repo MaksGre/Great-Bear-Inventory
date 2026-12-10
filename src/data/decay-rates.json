@@ -453,6 +453,36 @@
       "indoorPercentPerDay": 0,
       "outdoorPercentPerDay": 0,
       "source": "https://thelongdark.fandom.com/wiki/Decay"
+    },
+    "flare-gun": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "travois": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "herbal-tea": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "mre": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "venison-cooked": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
+    },
+    "down-bedroll": {
+      "indoorPercentPerDay": null,
+      "outdoorPercentPerDay": null,
+      "source": null
     }
   },
   "baseDifficulty": "Stalker",

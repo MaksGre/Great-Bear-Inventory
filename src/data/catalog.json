@@ -181,7 +181,7 @@
   },
   {
     "id": "coffee",
-    "name": "Кофе",
+    "name": "Банка кофе",
     "en": "Coffee",
     "category": "Еда и вода",
     "mass": 0.05,
@@ -191,7 +191,7 @@
   },
   {
     "id": "beans",
-    "name": "Консервированные бобы",
+    "name": "Свинина с фасолью",
     "en": "Pork and Beans",
     "category": "Еда и вода",
     "mass": 0.25,
@@ -251,7 +251,7 @@
   },
   {
     "id": "rifle",
-    "name": "Винтовка",
+    "name": "Ружьё",
     "en": "Hunting Rifle",
     "category": "Оружие",
     "mass": 4,
@@ -411,7 +411,7 @@
   },
   {
     "id": "flare-ammo",
-    "name": "Патроны для сигнального пистолета",
+    "name": "Факельная ракета",
     "en": "Distress Pistol Shell",
     "category": "Оружие",
     "mass": 0.05,
@@ -898,5 +898,65 @@
     "icon": "🌿",
     "step": 1,
     "verified": true
+  },
+  {
+    "id": "flare-gun",
+    "name": "Сигнальный пистолет",
+    "en": "Distress Pistol",
+    "category": "Оружие",
+    "mass": 0.4,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "travois",
+    "name": "Волока",
+    "en": "Travois",
+    "category": "Снаряжение",
+    "mass": 1,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "herbal-tea",
+    "name": "Травяной чай",
+    "en": "Herbal Tea",
+    "category": "Еда и вода",
+    "mass": 0.05,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "mre",
+    "name": "Армейский ИРП",
+    "en": "MRE",
+    "category": "Еда и вода",
+    "mass": 0.5,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "venison-cooked",
+    "name": "Оленина (приготовленная)",
+    "en": "Cooked Venison",
+    "category": "Еда и вода",
+    "mass": 0.02,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "down-bedroll",
+    "name": "Улучшенный пуховый спальный мешок",
+    "en": "Improved Down Bedroll",
+    "category": "Снаряжение",
+    "mass": 1.1,
+    "icon": "📦",
+    "step": 1,
+    "verified": false
   }
 ]
