@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 10,
-  "updatedAt": "2026-12-10T11:29:13.071Z",
+  "revision": 11,
+  "updatedAt": "2026-12-10T11:48:07.548Z",
   "playthroughId": "current",
   "places": [
     {
@@ -1269,7 +1269,7 @@
           "id": "drawer",
           "name": "Выдвижной ящик",
           "capacityKg": 10,
-          "reportedMassKg": 3.36,
+          "reportedMassKg": 3.86,
           "storageEnvironment": "indoors",
           "storageMethod": "container",
           "observations": [
@@ -1353,6 +1353,15 @@
               "addedDay": 125,
               "lastInventoriedDay": 125,
               "entryId": "bleak-philosophers-house/drawer/0009"
+            },
+            {
+              "itemId": "knife",
+              "quantity": 1,
+              "condition": 76,
+              "massKg": 0.5,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0010"
             }
           ]
         }
