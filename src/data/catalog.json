@@ -1048,5 +1048,16 @@
     "icon": "🦌",
     "step": 1,
     "verified": true
+  },
+  {
+    "id": "energy-bar",
+    "name": "Энергетический батончик",
+    "en": "Energy Bar",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "calories": 500,
+    "icon": "🍫",
+    "step": 1,
+    "verified": true
   }
 ]
