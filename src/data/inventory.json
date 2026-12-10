@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 9,
-  "updatedAt": "2026-12-10T10:34:00Z",
+  "revision": 10,
+  "updatedAt": "2026-12-10T11:29:13.071Z",
   "playthroughId": "current",
   "places": [
     {
@@ -1255,6 +1255,104 @@
               "addedDay": 125,
               "lastInventoriedDay": 125,
               "entryId": "ravine-lake-cave/floor/0003"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bleak-philosophers-house",
+      "region": "Бледная бухта",
+      "name": "Дом философа",
+      "containers": [
+        {
+          "id": "drawer",
+          "name": "Выдвижной ящик",
+          "capacityKg": 10,
+          "reportedMassKg": 3.36,
+          "storageEnvironment": "indoors",
+          "storageMethod": "container",
+          "observations": [
+            {
+              "itemId": "sepia-film",
+              "quantity": 6,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0001"
+            },
+            {
+              "itemId": "bw-film",
+              "quantity": 6,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0002"
+            },
+            {
+              "itemId": "orange-soda",
+              "quantity": 1,
+              "condition": 93,
+              "massKg": 0.25,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0003"
+            },
+            {
+              "itemId": "matches",
+              "quantity": 12,
+              "condition": 77,
+              "massKg": 0.1,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0004"
+            },
+            {
+              "itemId": "pot",
+              "quantity": 1,
+              "condition": 78,
+              "massKg": 1,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0005"
+            },
+            {
+              "itemId": "line",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.01,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0006"
+            },
+            {
+              "itemId": "scrap",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0007"
+            },
+            {
+              "itemId": "flour",
+              "quantity": 1,
+              "condition": 83,
+              "massKg": 1.5,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0008"
+            },
+            {
+              "itemId": "energy-bar",
+              "quantity": 1,
+              "condition": 60,
+              "massKg": 0.1,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "bleak-philosophers-house/drawer/0009"
             }
           ]
         }
