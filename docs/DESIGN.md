@@ -18,3 +18,6 @@ Approved artwork: eight textured, painterly survival item illustrations on trans
 - Highlight selected shelter in orange; use consistent map symbols across maps and code-rendered legend.
 - No baked legend, labels, compass rose or scale. No spoilers.
 - Standalone WebP in public/backgrounds/<placeId>-map.webp; user approval before publication. Compare against source screenshot before approval.
+
+### Карты: туман войны и выходы
+В тумане войны использовать приглушённые декоративные силуэты характерных для The Long Dark животных и предметов, не раскрывая реальное расположение объектов на неисследованной территории. Все видимые на исходном игровом скриншоте выходы и переходы сохранять на исходных местах и с исходной ориентацией стрелок. Не добавлять вымышленные выходы.
