@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 7,
-  "updatedAt": "2026-12-09",
+  "revision": 8,
+  "updatedAt": "2026-12-10",
   "playthroughId": "current",
   "places": [
     {
@@ -972,6 +972,248 @@
           ],
           "storageEnvironment": "indoors",
           "storageMethod": "container"
+        }
+      ]
+    },
+    {
+      "id": "hydro-trailer-2",
+      "region": "Загадочное озеро",
+      "name": "Второй вагончик у ГЭС",
+      "containers": [
+        {
+          "id": "locker",
+          "name": "Шкафчик",
+          "capacityKg": 30,
+          "reportedMassKg": 10.72,
+          "storageEnvironment": "indoors",
+          "storageMethod": "container",
+          "observations": [
+            {
+              "itemId": "antiseptic",
+              "quantity": 0.5,
+              "condition": 48,
+              "massKg": 0.7,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0001"
+            },
+            {
+              "itemId": "orange-soda",
+              "quantity": 1,
+              "condition": 82,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0002"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 80,
+              "massKg": 0.47,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0003"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.54,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0004"
+            },
+            {
+              "itemId": "grape-soda",
+              "quantity": 1,
+              "condition": 67,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0005"
+            },
+            {
+              "itemId": "leather",
+              "quantity": 2,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0006"
+            },
+            {
+              "itemId": "summit",
+              "quantity": 1,
+              "condition": 78,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0007"
+            },
+            {
+              "itemId": "accelerant",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0008"
+            },
+            {
+              "itemId": "animal-fat",
+              "quantity": 1,
+              "condition": 62,
+              "massKg": 0.49,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0009"
+            },
+            {
+              "itemId": "line",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.01,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0010"
+            },
+            {
+              "itemId": "marine-flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0011"
+            },
+            {
+              "itemId": "wolf-cooked",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 1,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0012"
+            },
+            {
+              "itemId": "venison-cooked",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.02,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0013"
+            },
+            {
+              "itemId": "peaches",
+              "quantity": 1,
+              "condition": 68,
+              "massKg": 0.5,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0014"
+            },
+            {
+              "itemId": "bandage",
+              "quantity": 4,
+              "condition": 100,
+              "massKg": 0.4,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0015"
+            },
+            {
+              "itemId": "work-boots",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 1.5,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0016"
+            },
+            {
+              "itemId": "revolver",
+              "quantity": 1,
+              "condition": 74,
+              "massKg": 1.5,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0017"
+            },
+            {
+              "itemId": "beans",
+              "quantity": 1,
+              "condition": 74,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0018"
+            },
+            {
+              "itemId": "cloth",
+              "quantity": 9,
+              "condition": 100,
+              "massKg": 0.9,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0019"
+            },
+            {
+              "itemId": "fuel",
+              "quantity": 0.1,
+              "condition": 72,
+              "massKg": 0.19,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0020"
+            },
+            {
+              "itemId": "flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0021"
+            },
+            {
+              "itemId": "flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0022"
+            },
+            {
+              "itemId": "wool-ear-wrap",
+              "quantity": 1,
+              "condition": 46,
+              "massKg": 0.25,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0023"
+            },
+            {
+              "itemId": "chocolate-bar",
+              "quantity": 1,
+              "condition": 55,
+              "massKg": 0.1,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0024"
+            },
+            {
+              "itemId": "chocolate-bar",
+              "quantity": 1,
+              "condition": 58,
+              "massKg": 0.1,
+              "addedDay": 124,
+              "lastInventoriedDay": 124,
+              "entryId": "hydro-trailer-2/locker/0025"
+            }
+          ]
         }
       ]
     }
