@@ -221,7 +221,7 @@
   },
   {
     "id": "leather",
-    "name": "Выделанная кожа",
+    "name": "Высушенная кожа",
     "en": "Cured Leather",
     "category": "Материалы",
     "mass": 0.1,
@@ -958,5 +958,85 @@
     "icon": "📦",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "orange-soda",
+    "name": "Апельсиновая содовая вода",
+    "en": "Orange Pop",
+    "category": "Еда и вода",
+    "mass": 0.25,
+    "icon": "🥤",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "grape-soda",
+    "name": "Виноградный лимонад",
+    "en": "Grape Soda",
+    "category": "Еда и вода",
+    "mass": 0.25,
+    "icon": "🥤",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "accelerant",
+    "name": "Горючее",
+    "en": "Accelerant",
+    "category": "Топливо",
+    "mass": 0.1,
+    "icon": "🔥",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "animal-fat",
+    "name": "Животный жир",
+    "en": "Animal Fat",
+    "category": "Еда и вода",
+    "mass": 0.49,
+    "icon": "📦",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "wolf-cooked",
+    "name": "Волчатина (приготовленная)",
+    "en": "Cooked Wolf Meat",
+    "category": "Еда и вода",
+    "mass": 1,
+    "icon": "🥩",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "work-boots",
+    "name": "Рабочие ботинки",
+    "en": "Work Boots",
+    "category": "Одежда",
+    "mass": 1.5,
+    "icon": "🥾",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "wool-ear-wrap",
+    "name": "Шерстяная повязка",
+    "en": "Wool Ear Wrap",
+    "category": "Одежда",
+    "mass": 0.25,
+    "icon": "🧣",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "chocolate-bar",
+    "name": "Шоколадная плитка",
+    "en": "Chocolate Bar",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🍫",
+    "step": 1,
+    "verified": true
   }
 ]
