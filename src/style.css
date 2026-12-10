@@ -57,3 +57,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 @media(max-width:750px){.game-day-control{width:100%;justify-content:center}.inventory-shell .head-actions{flex-wrap:wrap}}
 
 .game-day-control{flex-direction:column;gap:4px;padding:5px 8px}.day-stepper{display:flex;align-items:center;gap:6px}.day-stepper button{width:42px;height:40px;padding:0;font-size:25px;line-height:1}.day-stepper input{width:70px;height:40px;box-sizing:border-box;font-size:19px}
+
+.brand-mark{width:42px;height:42px;vertical-align:middle;margin-right:8px}.decay-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px}.decay-card{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:145px;padding:8px;background:#172b39;border:1px solid #536c7c;border-radius:8px;color:#e1edf5}.decay-art{height:82px;width:100%;display:flex;align-items:center;justify-content:center}.decay-art img{max-width:100%;max-height:82px;object-fit:contain}.decay-card span{font-size:12px}
