@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 8,
-  "updatedAt": "2026-12-10",
+  "revision": 9,
+  "updatedAt": "2026-12-10T10:34:00Z",
   "playthroughId": "current",
   "places": [
     {
@@ -1216,8 +1216,51 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ravine-lake-cave",
+      "region": "Ущелье",
+      "name": "Пещера у прохода к Загадочному озеру",
+      "containers": [
+        {
+          "id": "floor",
+          "name": "На полу",
+          "reportedMassKg": 5.7,
+          "storageEnvironment": "indoors",
+          "storageMethod": "ground",
+          "observations": [
+            {
+              "itemId": "rope",
+              "quantity": 1,
+              "massKg": 5,
+              "condition": 100,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "ravine-lake-cave/floor/0001"
+            },
+            {
+              "itemId": "gut-raw",
+              "quantity": 2,
+              "massKg": 0.2,
+              "condition": 100,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "ravine-lake-cave/floor/0002"
+            },
+            {
+              "itemId": "deer-hide-raw",
+              "quantity": 1,
+              "massKg": 0.5,
+              "condition": 100,
+              "addedDay": 125,
+              "lastInventoriedDay": 125,
+              "entryId": "ravine-lake-cave/floor/0003"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "currentGameDay": 124,
+  "currentGameDay": 125,
   "difficulty": "Скиталец"
 }
