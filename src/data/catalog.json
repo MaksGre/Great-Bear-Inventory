@@ -1132,5 +1132,15 @@
     "icon": "🐺",
     "step": 1,
     "verified": true
+  },
+  {
+    "id": "fire-hardened-arrow",
+    "name": "Закалённая в огне стрела",
+    "en": "Fire Hardened Arrow",
+    "category": "Оружие",
+    "mass": 0.1,
+    "icon": "🏹",
+    "step": 1,
+    "verified": true
   }
 ]
