@@ -70,3 +70,22 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell.scene-ravine-cave{--scene:url("/Great-Bear-Inventory/backgrounds/ravine-lake-cave.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
 
 .inventory-shell.scene-philosophers-house{--scene:url("/Great-Bear-Inventory/backgrounds/philosophers-house.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
+
+/* Item detail layout and shared condition palette */
+.detail-backdrop .detail-panel{grid-template-columns:minmax(0,1fr);overflow:auto}
+.detail-backdrop .detail-panel>button:first-child{justify-self:end}
+.detail-backdrop .detail-panel>h2{grid-column:1/-1;grid-row:2;text-align:center;margin:4px 0}
+.detail-backdrop .detail-icon{grid-column:1/-1;grid-row:3;justify-self:center;padding:0}
+.detail-backdrop .detail-icon .item-art,.detail-panel .detail-icon .item-art{width:clamp(180px,30vw,256px);height:clamp(180px,30vw,256px);max-width:100%;max-height:256px}
+.detail-panel>h2{text-align:center}
+.detail-panel>button:first-child{display:block;margin-left:auto}
+.detail-panel a,.detail-panel a:visited{color:#a5becb;text-decoration-color:#758e9c}
+.detail-panel a:hover{color:#d8e6ee}
+[data-condition=good]{color:#a7d2a3}
+[data-condition=fair]{color:#e6d37b}
+[data-condition=poor]{color:#e9a363}
+[data-condition=critical]{color:#ef8179}
+[data-condition=ruined]{color:#e35e58}
+[data-condition=unknown]{color:inherit}
+.slot-condition[data-condition=poor]{color:#e9a363}
+.slot-condition[data-condition=fair]{color:#e6d37b}
