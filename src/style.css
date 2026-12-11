@@ -65,3 +65,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell.scene-hydro-trailer{--scene:url("/Great-Bear-Inventory/backgrounds/hydro-trailer-2.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
 
 .inventory-shell.scene-ravine-cave{--scene:url("/Great-Bear-Inventory/backgrounds/ravine-lake-cave.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
+
+.inventory-shell.scene-philosophers-house{--scene:url("/Great-Bear-Inventory/backgrounds/philosophers-house.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
