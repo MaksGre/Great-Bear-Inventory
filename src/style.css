@@ -47,7 +47,7 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inline-edit{display:inline-flex;gap:2px;align-items:center;margin-left:4px}.inline-edit button{padding:2px 5px;min-width:22px;line-height:1.2}.inventory-slot:has(.inline-edit) .slot-quantity{z-index:2}
 
 .inventory-shell.scene-lake-cabin{--scene:url("/Great-Bear-Inventory/backgrounds/lake-cabin-2.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
-.clothing-details{margin-top:12px;text-align:left}.clothing-details>div{display:flex;justify-content:space-between;gap:12px;padding:4px 0}.detail-panel{max-height:90vh;overflow:auto}.detail-group{margin-top:18px;border-top:1px solid #ffffff30;padding-top:14px}.detail-group h3{margin:0 0 12px}.detail-actions{margin-top:20px;padding-top:16px;border-top:1px solid #ffffff30}.detail-actions button{flex:1}
+.item-description{margin:8px 0 2px;color:#dbe5ea}.detail-panel{max-height:90vh;overflow:auto}.detail-group{margin-top:18px;border-top:1px solid #ffffff30;padding-top:14px}.detail-group h3{margin:0 0 12px}.detail-actions{margin-top:20px;padding-top:16px;border-top:1px solid #ffffff30}.detail-actions button{flex:1}
 
 /* Survival day is saved per playthrough in this browser. */
 .game-day-control{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:12px;color:#d6e1ea;border:1px solid #536c7c75;border-radius:8px;padding:4px 8px;background:rgba(13,28,40,.75)}
