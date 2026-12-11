@@ -944,10 +944,11 @@
     "name": "Оленина (приготовленная)",
     "en": "Cooked Venison",
     "category": "Еда и вода",
-    "mass": 0.02,
+    "mass": 1,
     "icon": "📦",
     "step": 1,
-    "verified": false
+    "verified": true,
+    "calories": 1000
   },
   {
     "id": "down-bedroll",
@@ -1057,6 +1058,78 @@
     "mass": 0.1,
     "calories": 500,
     "icon": "🍫",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "foresters-revolver",
+    "name": "Револьвер лесника",
+    "en": "Forester's Revolver",
+    "category": "Оружие",
+    "mass": 1.5,
+    "icon": "🎯",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "dog-food",
+    "name": "Банка корма для собак",
+    "en": "Dog Food",
+    "category": "Еда и вода",
+    "mass": 0.3,
+    "icon": "🥫",
+    "step": 1,
+    "verified": true,
+    "calories": 500
+  },
+  {
+    "id": "magnifying-lens",
+    "name": "Увеличительное стекло",
+    "en": "Magnifying Lens",
+    "category": "Инструменты",
+    "mass": 0.1,
+    "icon": "🔍",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "birch-cured",
+    "name": "Сухая молодая береза",
+    "en": "Cured Birch Sapling",
+    "category": "Материалы",
+    "mass": 0.2,
+    "icon": "🪵",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "rabbit-hide-cured",
+    "name": "Высушенная шкура кролика",
+    "en": "Cured Rabbit Pelt",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🐇",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "beef-jerky",
+    "name": "Вяленая говядина",
+    "en": "Beef Jerky",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🥩",
+    "step": 1,
+    "verified": true,
+    "calories": 350
+  },
+  {
+    "id": "wolf-hide-raw",
+    "name": "Свежая волчья шкура",
+    "en": "Fresh Wolf Pelt",
+    "category": "Материалы",
+    "mass": 0.75,
+    "icon": "🐺",
     "step": 1,
     "verified": true
   }
