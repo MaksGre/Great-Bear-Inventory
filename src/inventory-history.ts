@@ -6,8 +6,8 @@ export function inventoryChanges(before:Inventory,after:Inventory):StockChange[]
  const a=index(before),b=index(after),out:StockChange[]=[];
  for(const key of new Set([...a.keys(),...b.keys()])){
   const x=a.get(key),y=b.get(key),z=y??x!;
-  const fields=['itemId','quantity','massKg','condition','addedDay','lastInventoriedDay'] as const;
-  if(x&&y&&fields.every(k=>(x.row[k]??null)===(y.row[k]??null)))continue;
+  const fields=['itemId','quantity','massKg','condition','addedDay','lastInventoriedDay','observedCharacteristics'] as const;
+  if(x&&y&&fields.every(k=>JSON.stringify(x.row[k]??null)===JSON.stringify(y.row[k]??null)))continue;
   out.push({placeId:z.placeId,containerId:z.containerId,entryId:z.entryId,itemId:z.row.itemId,kind:!x?'added':!y?'removed':'updated',before:x?{...x.row}:null,after:y?{...y.row}:null});
  }
  return out;
