@@ -1694,5 +1694,45 @@
       "ru": "Самодельная взрывчатка. Пригодится для отпугивания хищников, но может нанести травму, если взорвется слишком близко.",
       "en": "An improvised explosive used to scare predators. Can cause injury if it explodes too close."
     }
+  },
+  {
+    "id": "granola-bar",
+    "name": "Батончик мюсли",
+    "en": "Granola Bar",
+    "mass": 0.1,
+    "category": "Еда и вода",
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "cooking-oil",
+    "name": "Растительное масло",
+    "en": "Cooking Oil",
+    "mass": 0.75,
+    "category": "Еда и вода",
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "improvised-hatchet",
+    "name": "Самодельный топор",
+    "en": "Improvised Hatchet",
+    "mass": 1.75,
+    "category": "Инструменты",
+    "icon": "📦",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "energy-drink",
+    "name": "Энергетический напиток",
+    "en": "Energy Drink",
+    "mass": 0.25,
+    "category": "Еда и вода",
+    "icon": "📦",
+    "step": 1,
+    "verified": false
   }
 ]
