@@ -1,6 +1,7 @@
+import type {ItemObservation} from './item-characteristics';
 // Three-way merge for published inventory and browser edits.
 // Each observation has a stable entryId; legacy data is aligned by item and storage slot.
-export type Observation={entryId?:string;itemId:string;quantity:number;massKg:number|null;condition?:number;addedDay?:number|null;lastInventoriedDay?:number|null};
+export type Observation={entryId?:string;itemId:string;quantity:number;massKg:number|null;condition?:number;addedDay?:number|null;lastInventoriedDay?:number|null;observedCharacteristics?:ItemObservation};
 export type StorageEnvironment='indoors'|'outdoors'|null;
 export type Container={id:string;name:string;gameDay?:number;storageEnvironment?:StorageEnvironment;storageMethod?:'container'|'surface'|null;observations:Observation[];[key:string]:unknown};
 export type Place={id:string;region:string;name:string;containers:Container[];[key:string]:unknown};
@@ -11,9 +12,10 @@ const unit=(o:Observation)=>o.massKg===null?null:Math.round(o.massKg/o.quantity*
 const resemblance=(a:Observation,b:Observation)=>a.itemId===b.itemId&&(a.condition??null)===(b.condition??null)&&unit(a)===unit(b);
 export function withEntryIds(doc:Inventory,reference?:Inventory):Inventory{
   return {...doc,places:doc.places.map(p=>{const refP=reference?.places.find(z=>z.id===p.id);return {...p,containers:p.containers.map(c=>{
-    const ref=refP?.containers.find(z=>z.id===c.id)?.observations||[];
+    const ref=(refP?.containers.find(z=>z.id===c.id)?.observations||[]).map(o=>o.itemId==='cooking-oil'?{...o,itemId:'animal-fat'}:o.itemId==='water-bottle'?{...o,itemId:'water'}:o);
     const used=new Set<string>();
-    const observations=c.observations.map((o,i)=>{
+    const observations=c.observations.map((raw,i)=>{
+      const o=raw.itemId==='cooking-oil'?{...raw,itemId:'animal-fat'}:raw.itemId==='water-bottle'?{...raw,itemId:'water'}:raw;
       if(o.entryId){used.add(o.entryId);return o;}
       let match:Observation|undefined=ref[i];
       if(!(match&&match.itemId===o.itemId&&!used.has(match.entryId||autoId(p.id,c.id,i)))){
@@ -27,12 +29,12 @@ export function withEntryIds(doc:Inventory,reference?:Inventory):Inventory{
     return {...c,observations};
   })}})};
 }
-const fields=['itemId','quantity','massKg','condition','addedDay','lastInventoriedDay'] as const;
+const fields=['itemId','quantity','massKg','condition','addedDay','lastInventoriedDay','observedCharacteristics'] as const;
 function mergeObservation(base:Observation|undefined,left:Observation|undefined,right:Observation|undefined,conflicts:string[],id:string):Observation|undefined{
   if(!base){if(left&&right){if(!same(left,right))conflicts.push(id);const combined={...right,...left};if(combined.addedDay==null)combined.addedDay=right.addedDay;if(combined.lastInventoriedDay==null&&same(left.condition,right.condition))combined.lastInventoriedDay=right.lastInventoriedDay;return combined;}return left||right;}
   if(!left){if(right&&!same(right,base))conflicts.push(id);return undefined;} // user deleted it
   if(!right){if(!same(left,base)){conflicts.push(id+':upstream-deleted');return left;}return undefined;} // accept published deletion unless user changed it
-  const result={...right,entryId:id} as Observation;
+  const result={...right,entryId:right.entryId} as Observation;
   for(const key of fields){
     const was=(base as unknown as Record<string,unknown>)[key];
     const l=(left as unknown as Record<string,unknown>)[key];

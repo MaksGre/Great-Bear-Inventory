@@ -70,3 +70,76 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell.scene-ravine-cave{--scene:url("/Great-Bear-Inventory/backgrounds/ravine-lake-cave.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
 
 .inventory-shell.scene-philosophers-house{--scene:url("/Great-Bear-Inventory/backgrounds/philosophers-house.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
+
+/* Item detail layout and shared condition palette */
+.detail-backdrop .detail-panel{display:grid;grid-template-columns:minmax(0,1fr);overflow:auto;box-sizing:border-box;row-gap:4px;padding:16px 24px}
+.detail-backdrop .detail-panel>.item-description{grid-column:1/-1;grid-row:4;text-align:left;margin:8px 0 0;min-width:0}
+.detail-backdrop .detail-panel>button:first-child{grid-row:1}
+@media(max-width:479px){.detail-backdrop .detail-panel{padding:12px 16px}.detail-backdrop .detail-current,.detail-backdrop .item-base{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.detail-backdrop .detail-current h3,.detail-backdrop .detail-current>p:first-of-type,.detail-backdrop .item-base h3{grid-column:1/-1}.detail-backdrop .detail-current p,.detail-backdrop .item-base p{overflow-wrap:anywhere;margin:2px 0}}
+.detail-backdrop .detail-panel>button:first-child{justify-self:end}
+.detail-backdrop .detail-panel>h2{grid-column:1/-1;grid-row:2;text-align:center;margin:4px 0}
+.detail-backdrop .detail-icon{grid-column:1/-1;grid-row:3;justify-self:center;padding:0}
+.detail-backdrop .detail-icon .item-art,.detail-panel .detail-icon .item-art{width:clamp(180px,30vw,256px);height:clamp(180px,30vw,256px);max-width:100%;max-height:256px}
+.detail-panel>h2{text-align:center}
+.detail-panel>button:first-child{display:block;margin-left:auto}
+.detail-panel a,.detail-panel a:visited{color:#a5becb;text-decoration-color:#758e9c}
+.detail-panel a:hover{color:#d8e6ee}
+[data-condition=good]{color:#a7d2a3}
+[data-condition=fair]{color:#e6d37b}
+[data-condition=poor]{color:#e9a363}
+[data-condition=critical]{color:#ef8179}
+[data-condition=ruined]{color:#e35e58}
+[data-condition=unknown]{color:inherit}
+.slot-condition[data-condition=poor]{color:#e9a363}
+.slot-condition[data-condition=fair]{color:#e6d37b}
+
+/* Explicit single-column item dialog: prevent implicit grid tracks. */
+.detail-backdrop .detail-panel{display:flex;flex-direction:column;align-items:stretch;gap:4px;width:min(820px,100%);min-width:0}
+.detail-backdrop .detail-panel>button:first-child{order:0;align-self:flex-end}
+.detail-backdrop .detail-panel>h2{order:1;text-align:center}
+.detail-backdrop .detail-panel>.detail-icon{order:2;align-self:center}
+.detail-backdrop .detail-panel>.item-description{order:3;text-align:left;width:100%;box-sizing:border-box}
+.detail-backdrop .detail-panel>.detail-current{order:4}
+.detail-backdrop .detail-panel>.item-base{order:5}
+.detail-backdrop .detail-panel>.detail-actions{order:6}
+.detail-backdrop .detail-panel>*{min-width:0;flex-shrink:0}
+
+.picker-backdrop{position:fixed;inset:0;z-index:1500;background:#080f16bb;display:flex;align-items:center;justify-content:center;padding:12px}
+.picker-panel{width:min(440px,100%);max-height:85vh;display:flex;flex-direction:column;gap:10px;padding:16px;background:#172b39;color:#e1edf5;border:1px solid #536c7c;border-radius:12px;box-sizing:border-box}
+.picker-head{display:flex;align-items:center;justify-content:space-between}.picker-panel input{width:100%;box-sizing:border-box}.picker-list{overflow:auto;min-height:0;display:flex;flex-direction:column;gap:4px}.picker-list button{display:flex;align-items:center;gap:12px;text-align:left;min-height:48px;width:100%;background:#223b4a;color:#e1edf5;border:1px solid #536c7c66;border-radius:6px;padding:4px 10px}.picker-list button:hover{background:#365568}.picker-art{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex-shrink:0}.picker-art img{width:44px;height:44px;object-fit:contain}
+.inventory-shell .inventory-slot .inline-edit{position:absolute;top:25px;left:0;display:flex;flex-direction:column;gap:3px;margin:0}.inventory-shell .inventory-slot .inline-edit button{width:24px;height:22px;min-width:0;min-height:0;padding:0;border-radius:4px;font-size:13px;line-height:1;background:#172b39b0;box-sizing:border-box}.inventory-shell .inventory-slot:has(.inline-edit) .result-icon{padding-left:30px;box-sizing:border-box}.inventory-shell .inventory-slot .slot-quantity{white-space:nowrap}
+
+.inventory-shell .inventory-slot .slot-delete{position:absolute;top:8px;right:8px;width:24px;height:24px;min-width:0;padding:0;line-height:1;font-size:18px;border-radius:4px;z-index:3;background:#172b39b0}.inventory-shell .inventory-slot:has(.slot-delete) .slot-condition{right:36px}.result .slot-delete{align-self:center}
+
+.inventory-shell .slot-quantity-input{width:64px;max-width:100%;height:26px;box-sizing:border-box;padding:2px 4px;font-size:16px;font-weight:700;text-align:left;border:1px solid #536c7c;border-radius:4px;background:#172b39b0;color:#e1edf5}.inventory-shell .inventory-slot:has(.slot-quantity-input) .inline-edit{top:32px}
+
+.inventory-shell .inventory-slot:has(.slot-quantity-input) .slot-quantity{top:12px;left:12px;padding:0;width:38px;display:flex;flex-direction:column;align-items:stretch;gap:4px}.inventory-shell .inventory-slot .slot-quantity-input{width:38px;height:24px;padding:1px 2px;text-align:center;font-size:13px}.inventory-shell .inventory-slot:has(.slot-quantity-input) .inline-edit{position:static;width:100%;gap:4px;align-items:stretch}.inventory-shell .inventory-slot:has(.slot-quantity-input) .inline-edit button{width:100%;height:22px}.inventory-shell .inventory-slot:has(.slot-delete) .slot-condition{top:12px;right:36px;padding:2px 3px}.inventory-shell .inventory-slot:has(.slot-quantity-input) .result-icon{padding-left:38px}
+
+.inventory-shell .inventory-slot:has(.slot-quantity-input) .result-icon{padding-left:50px;padding-right:4px;box-sizing:border-box}
+
+.inventory-search-toolbar{justify-content:space-between;align-items:center}.inventory-search-toolbar .clear-search{flex:0 1 320px;min-width:0;max-width:100%}.inventory-search-toolbar .clear-search input{min-width:0;box-sizing:border-box}.inventory-search-toolbar .view-switch{margin-left:auto}@media(max-width:520px){.inventory-search-toolbar .clear-search{flex:1 1 100%}.inventory-search-toolbar .view-switch{margin-left:auto}}
+
+.cloud-status-fixed{flex:0 0 112px;width:112px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sandbox-settings-panel{height:min(640px,90vh);overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable}.head-actions .primary-nav{flex-shrink:0}@media(max-width:600px){.cloud-status-fixed{flex-basis:100px;width:100px}.head-actions .primary-nav{flex-shrink:1}.sandbox-settings-panel{height:90vh}}
+
+.sandbox-header-stack{display:flex;flex-direction:column;align-items:flex-start;gap:4px;flex:0 0 190px;width:190px;min-width:0}.sandbox-header-stack .cloud-status-fixed{flex:none;width:100%;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.2;min-height:2.4em;font-size:11px}.sandbox-header-stack>button{max-width:100%}
+
+.inventory-search-toolbar{justify-content:flex-start;gap:8px;margin-bottom:10px}.inventory-search-toolbar .view-switch{margin-left:0}@media(max-width:520px){.inventory-search-toolbar .view-switch{margin-left:0}}
+
+.sandbox-cards{display:grid;gap:12px}.sandbox-card{display:grid;gap:6px;border:1px solid #61737e;border-radius:8px;padding:12px}.sandbox-card-title,.sandbox-card-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sandbox-card-title small{margin-left:auto;color:#a9d6ad}.sandbox-card-actions{margin-top:6px}.sandbox-edit{display:grid;gap:8px}.sandbox-edit label{display:grid;gap:4px}.sandbox-edit input,.sandbox-edit select{width:100%;box-sizing:border-box}.sandbox-header-stack>small{font-size:11px}
+
+.characteristics-table{width:100%;border-collapse:collapse;font-size:.85rem}.characteristics-table th,.characteristics-table td{padding:6px 4px;border-bottom:1px solid #61737e;text-align:right}.characteristics-table th:first-child,.characteristics-table td:first-child{text-align:left}.characteristics-table th{white-space:normal}
+
+/* Wide inventory item card: compact two-column desktop layout. */
+@media (min-width: 760px){
+.detail-backdrop .detail-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:8px 20px;width:min(1080px,calc(100vw - 32px));padding:16px 24px;align-items:start;overflow:auto}
+.detail-backdrop .detail-panel>button:first-child{grid-column:2;grid-row:1;justify-self:end;align-self:start}
+.detail-backdrop .detail-panel>h2{grid-column:1;grid-row:1;text-align:left;align-self:center;margin:0}
+.detail-backdrop .detail-panel>.detail-icon{grid-column:1;grid-row:2;justify-self:center;align-self:center}
+.detail-backdrop .detail-panel>.detail-icon .item-art{width:128px;height:128px}
+.detail-backdrop .detail-panel>.item-description{grid-column:2;grid-row:2;align-self:center;margin:0}
+.detail-backdrop .detail-panel>.detail-current{grid-column:1;grid-row:3}
+.detail-backdrop .detail-panel>.item-base{grid-column:2;grid-row:3}
+.detail-backdrop .detail-panel>.detail-actions{grid-column:1/-1;grid-row:4}
+.detail-backdrop .detail-panel .detail-group p{margin:4px 0;line-height:1.35}
+.detail-backdrop .detail-panel .detail-group h3{margin:4px 0 8px}
+}

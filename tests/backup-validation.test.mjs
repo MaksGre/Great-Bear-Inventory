@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateDraftBackup} from '../src/backup-validation.ts';
+const ids=new Set(['water','animal-fat']);
+const backup=stock=>({schemaVersion:1,places:[{id:'p',region:'r',name:'p',containers:[{id:'c',name:'c',stock}]}]});
+const validate=b=>validateDraftBackup(b,ids);
+test('legacy stock merges without losing quantities',()=>assert.deepEqual(validate(backup({water:2,'water-bottle':5,'animal-fat':1,'cooking-oil':.75}))[0].containers[0].stock,{water:7,'animal-fat':1.75}));
+test('invalid stock rejected',()=>{for(const n of [-1,Infinity,NaN,'2'])assert.throws(()=>validate(backup({water:n})));});
+test('unknown item rejected',()=>assert.throws(()=>validate(backup({unknown:1}))));
+test('duplicate storage rejected',()=>{const b=backup({water:1});b.places[0].containers.push(b.places[0].containers[0]);assert.throws(()=>validate(b));});
+test('invalid schema rejected',()=>assert.throws(()=>validate({schemaVersion:2,places:[]})));

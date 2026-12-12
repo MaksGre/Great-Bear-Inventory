@@ -354,11 +354,6 @@
       "outdoorPercentPerDay": null,
       "source": null
     },
-    "water-bottle": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
-    },
     "crowbar": {
       "indoorPercentPerDay": 0,
       "outdoorPercentPerDay": 0,
@@ -407,11 +402,6 @@
     "potato": {
       "indoorPercentPerDay": 0.4,
       "outdoorPercentPerDay": 0.4,
-      "source": "https://thelongdark.fandom.com/wiki/Decay"
-    },
-    "cooking-oil": {
-      "indoorPercentPerDay": 0,
-      "outdoorPercentPerDay": 0,
       "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
     "flour": {
@@ -483,6 +473,11 @@
       "indoorPercentPerDay": null,
       "outdoorPercentPerDay": null,
       "source": null
+    },
+    "animal-fat": {
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     }
   },
   "baseDifficulty": "Stalker",

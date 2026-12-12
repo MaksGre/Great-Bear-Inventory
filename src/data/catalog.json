@@ -700,16 +700,6 @@
     "verified": false
   },
   {
-    "id": "water-bottle",
-    "name": "Питьевая вода (бутылка)",
-    "en": "Potable Water (bottle)",
-    "category": "Еда и вода",
-    "mass": 1,
-    "icon": "💧",
-    "step": 1,
-    "verified": false
-  },
-  {
     "id": "crowbar",
     "name": "Монтировка",
     "en": "Prybar",
@@ -810,16 +800,6 @@
     "verified": false
   },
   {
-    "id": "cooking-oil",
-    "name": "Масло для жарки",
-    "en": "Cooking Oil",
-    "mass": 1,
-    "step": 0.01,
-    "category": "Еда и вода",
-    "icon": "🫗",
-    "verified": false
-  },
-  {
     "id": "flour",
     "name": "Мука «Старая мельница»",
     "en": "Old Mill Flour",
@@ -831,8 +811,18 @@
   },
   {
     "id": "salt",
-    "name": "Соль",
-    "en": "Salt",
+    "name": "Соль (банка)",
+    "en": "Salt (Jar)",
+    "mass": 0.25,
+    "step": 1,
+    "category": "Еда и вода",
+    "icon": "🧂",
+    "verified": false
+  },
+  {
+    "id": "salt-bag",
+    "name": "Соль (пакет)",
+    "en": "Salt (Bag)",
     "mass": 0.25,
     "step": 1,
     "category": "Еда и вода",
@@ -944,10 +934,11 @@
     "name": "Оленина (приготовленная)",
     "en": "Cooked Venison",
     "category": "Еда и вода",
-    "mass": 0.02,
+    "mass": 1,
     "icon": "📦",
     "step": 1,
-    "verified": false
+    "verified": true,
+    "calories": 1000
   },
   {
     "id": "down-bedroll",
@@ -1017,7 +1008,22 @@
     "mass": 1.5,
     "icon": "🥾",
     "step": 1,
-    "verified": true
+    "verified": true,
+    "description": {
+      "ru": "Рабочие ботинки со стальными носами. Такие носят на стройках. Крепкие, но не слишком теплые.",
+      "en": "Steel-toed work boots of the kind worn on construction sites. Durable, but not very warm."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "feet",
+        "layer": "outer",
+        "warmthC": 2,
+        "windproofC": 1,
+        "waterproofPct": 5,
+        "protectionPct": 7,
+        "sprintPenaltyPct": 10
+      }
+    }
   },
   {
     "id": "wool-ear-wrap",
@@ -1050,6 +1056,16 @@
     "verified": true
   },
   {
+    "id": "deer-hide-cured",
+    "name": "Высушенная оленья шкура",
+    "en": "Cured Deer Hide",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "🦌",
+    "step": 1,
+    "verified": false
+  },
+  {
     "id": "energy-bar",
     "name": "Энергетический батончик",
     "en": "Energy Bar",
@@ -1059,5 +1075,301 @@
     "icon": "🍫",
     "step": 1,
     "verified": true
+  },
+  {
+    "id": "foresters-revolver",
+    "name": "Револьвер лесника",
+    "en": "Forester's Revolver",
+    "category": "Оружие",
+    "mass": 1.5,
+    "icon": "🎯",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "dog-food",
+    "name": "Банка корма для собак",
+    "en": "Dog Food",
+    "category": "Еда и вода",
+    "mass": 0.3,
+    "icon": "🥫",
+    "step": 1,
+    "verified": true,
+    "calories": 500
+  },
+  {
+    "id": "magnifying-lens",
+    "name": "Увеличительное стекло",
+    "en": "Magnifying Lens",
+    "category": "Инструменты",
+    "mass": 0.1,
+    "icon": "🔍",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "birch-cured",
+    "name": "Сухая молодая береза",
+    "en": "Cured Birch Sapling",
+    "category": "Материалы",
+    "mass": 0.2,
+    "icon": "🪵",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "rabbit-hide-cured",
+    "name": "Высушенная шкура кролика",
+    "en": "Cured Rabbit Pelt",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🐇",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "beef-jerky",
+    "name": "Вяленая говядина",
+    "en": "Beef Jerky",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🥩",
+    "step": 1,
+    "verified": true,
+    "calories": 350
+  },
+  {
+    "id": "wolf-hide-raw",
+    "name": "Свежая волчья шкура",
+    "en": "Fresh Wolf Pelt",
+    "category": "Материалы",
+    "mass": 0.75,
+    "icon": "🐺",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "fire-hardened-arrow",
+    "name": "Закалённая в огне стрела",
+    "en": "Fire Hardened Arrow",
+    "category": "Оружие",
+    "mass": 0.1,
+    "icon": "🏹",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "birch-green",
+    "name": "Свежая молодая береза",
+    "en": "Green Birch Sapling",
+    "category": "Материалы",
+    "mass": 0.2,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "maple-sapling-green",
+    "name": "Свежий молодой клён",
+    "en": "Green Maple Sapling",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "maple-sapling-cured",
+    "name": "Сухой молодой клён",
+    "en": "Cured Maple Sapling",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "rabbit-hide-raw",
+    "name": "Свежая шкура кролика",
+    "en": "Fresh Rabbit Pelt",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🐇",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "wolf-hide-cured",
+    "name": "Высушенная волчья шкура",
+    "en": "Cured Wolf Pelt",
+    "category": "Материалы",
+    "mass": 0.75,
+    "icon": "🐺",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "balaclava",
+    "name": "Балаклава",
+    "en": "Balaclava",
+    "category": "Одежда",
+    "mass": 0.25,
+    "icon": "🧢",
+    "step": 1,
+    "verified": true,
+    "characteristics": {
+      "clothing": {
+        "slot": "head",
+        "layer": "inner"
+      }
+    }
+  },
+  {
+    "id": "pilot-jacket",
+    "name": "Куртка лётчика",
+    "en": "Flight Jacket",
+    "category": "Одежда",
+    "mass": 2.5,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "outer"
+      }
+    }
+  },
+  {
+    "id": "work-gloves",
+    "name": "Рабочие перчатки",
+    "en": "Work Gloves",
+    "category": "Одежда",
+    "mass": 0.25,
+    "icon": "🧤",
+    "step": 1,
+    "verified": true,
+    "characteristics": {
+      "clothing": {
+        "slot": "hands",
+        "layer": "inner"
+      }
+    }
+  },
+  {
+    "id": "wool-longjohns",
+    "name": "Шерстяные кальсоны",
+    "en": "Wool Longjohns",
+    "category": "Одежда",
+    "mass": 0.5,
+    "icon": "👖",
+    "step": 1,
+    "verified": true,
+    "characteristics": {
+      "clothing": {
+        "slot": "legs",
+        "layer": "inner"
+      }
+    }
+  },
+  {
+    "id": "military-coat",
+    "name": "Шинель",
+    "en": "Military Coat",
+    "category": "Одежда",
+    "mass": 2,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "outer"
+      }
+    }
+  },
+  {
+    "id": "potato-cooked",
+    "name": "Приготовленный картофель",
+    "en": "Cooked Potato",
+    "category": "Еда и вода",
+    "mass": 0.15,
+    "icon": "🥔",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "rainbow-trout-cooked",
+    "name": "Радужная форель (приготовленная)",
+    "en": "Cooked Rainbow Trout",
+    "category": "Еда и вода",
+    "mass": 1.45,
+    "icon": "🐟",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "crackers",
+    "name": "Солёный крекер",
+    "en": "Salty Crackers",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🍪",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "chips",
+    "name": "Чипсы",
+    "en": "Chips",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🍟",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "flashlight",
+    "name": "Фонарик",
+    "en": "Flashlight",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🔦",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "fuse",
+    "name": "Сменный предохранитель",
+    "en": "Replacement Fuse",
+    "category": "Материалы",
+    "mass": 0.15,
+    "icon": "⚙️",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "wires",
+    "name": "Провода",
+    "en": "Wires",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🔌",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "gunpowder",
+    "name": "Банка с порохом",
+    "en": "Gunpowder",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "📦",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Взрывчатое вещество. Ценный ингредиент для изготовления патронов. Также сгодится в качестве горючего.",
+      "en": "Explosive substance. A valuable ingredient for crafting ammunition. Can also be used as fuel."
+    }
   }
 ]

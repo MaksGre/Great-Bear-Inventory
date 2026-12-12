@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 11,
-  "updatedAt": "2026-12-10T11:48:07.548Z",
+  "revision": 18,
+  "updatedAt": "2026-12-12T12:38:38.878Z",
   "playthroughId": "current",
   "places": [
     {
@@ -474,7 +474,7 @@
           "name": "На шкафчике",
           "observations": [
             {
-              "itemId": "water-bottle",
+              "itemId": "water",
               "quantity": 5,
               "massKg": null,
               "addedDay": null,
@@ -497,7 +497,7 @@
           "name": "На полу",
           "observations": [
             {
-              "itemId": "water-bottle",
+              "itemId": "water",
               "quantity": 7,
               "massKg": null,
               "addedDay": null,
@@ -795,7 +795,7 @@
               "entryId": "office/filing-cabinet/0020"
             },
             {
-              "itemId": "cooking-oil",
+              "itemId": "animal-fat",
               "quantity": 0.75,
               "massKg": 0.75,
               "condition": 59,
@@ -1266,108 +1266,891 @@
       "name": "Дом философа",
       "containers": [
         {
-          "id": "drawer",
-          "name": "Выдвижной ящик",
-          "capacityKg": 10,
-          "reportedMassKg": 3.86,
+          "id": "wardrobe",
+          "name": "Дверь шкафа",
+          "capacityKg": 40,
+          "reportedMassKg": 15.73,
           "storageEnvironment": "indoors",
           "storageMethod": "container",
           "observations": [
             {
-              "itemId": "sepia-film",
-              "quantity": 6,
+              "itemId": "scrap",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0001"
+            },
+            {
+              "itemId": "stump",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.75,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0002"
+            },
+            {
+              "itemId": "sulfur",
+              "quantity": 1,
               "condition": 100,
               "massKg": 0.1,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0001"
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0003"
+            },
+            {
+              "itemId": "birch-cured",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0004"
+            },
+            {
+              "itemId": "color-film",
+              "quantity": 12,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0005"
             },
             {
               "itemId": "bw-film",
-              "quantity": 6,
+              "quantity": 18,
               "condition": 100,
-              "massKg": 0.1,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0002"
+              "massKg": 0.3,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0006"
             },
             {
-              "itemId": "orange-soda",
-              "quantity": 1,
-              "condition": 93,
-              "massKg": 0.25,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0003"
-            },
-            {
-              "itemId": "matches",
+              "itemId": "sepia-film",
               "quantity": 12,
-              "condition": 77,
-              "massKg": 0.1,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0004"
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0007"
             },
             {
-              "itemId": "pot",
+              "itemId": "can-opener",
               "quantity": 1,
-              "condition": 78,
-              "massKg": 1,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0005"
+              "condition": 88,
+              "massKg": 0.25,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0008"
             },
             {
               "itemId": "line",
               "quantity": 1,
               "condition": 100,
               "massKg": 0.01,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0006"
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0009"
+            },
+            {
+              "itemId": "sewing",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0010"
+            },
+            {
+              "itemId": "revolver",
+              "quantity": 1,
+              "condition": 47,
+              "massKg": 1.5,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0011"
+            },
+            {
+              "itemId": "foresters-revolver",
+              "quantity": 1,
+              "condition": 48,
+              "massKg": 1.5,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0012"
+            },
+            {
+              "itemId": "accelerant",
+              "quantity": 0.25,
+              "condition": 28,
+              "massKg": 0.3,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0013"
+            },
+            {
+              "itemId": "flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0014"
+            },
+            {
+              "itemId": "flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0015"
+            },
+            {
+              "itemId": "venison-cooked",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0016"
+            },
+            {
+              "itemId": "venison-cooked",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0017"
+            },
+            {
+              "itemId": "beans",
+              "quantity": 1,
+              "condition": 56,
+              "massKg": 0.25,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0018"
+            },
+            {
+              "itemId": "herbal-tea",
+              "quantity": 5,
+              "condition": 85,
+              "massKg": 0.05,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0019"
+            },
+            {
+              "itemId": "energy-bar",
+              "quantity": 1,
+              "condition": 59,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0020"
+            },
+            {
+              "itemId": "energy-bar",
+              "quantity": 1,
+              "condition": 73,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0021"
+            },
+            {
+              "itemId": "orange-soda",
+              "quantity": 1,
+              "condition": 90,
+              "massKg": 0.25,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0022"
+            },
+            {
+              "itemId": "beef-jerky",
+              "quantity": 1,
+              "condition": 81,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0023"
+            },
+            {
+              "itemId": "summit",
+              "quantity": 1,
+              "condition": 59,
+              "massKg": 0.25,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0024"
+            },
+            {
+              "itemId": "animal-fat",
+              "quantity": 1,
+              "condition": 53,
+              "massKg": 0.21,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0025"
+            },
+            {
+              "itemId": "animal-fat",
+              "quantity": 1,
+              "condition": 54,
+              "massKg": 0.45,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0026"
+            },
+            {
+              "itemId": "animal-fat",
+              "quantity": 1,
+              "condition": 57,
+              "massKg": 0.58,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0027"
+            },
+            {
+              "itemId": "animal-fat",
+              "quantity": 1,
+              "condition": 81,
+              "massKg": 0.78,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0028"
+            },
+            {
+              "itemId": "chocolate-bar",
+              "quantity": 1,
+              "condition": 94,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0029"
+            },
+            {
+              "itemId": "dog-food",
+              "quantity": 1,
+              "condition": 97,
+              "massKg": 0.3,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0030"
+            },
+            {
+              "itemId": "flour",
+              "quantity": 1,
+              "condition": 82,
+              "massKg": 1.5,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0031"
+            },
+            {
+              "itemId": "venison-cooked",
+              "quantity": 1,
+              "condition": 99,
+              "massKg": 1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0032"
+            },
+            {
+              "itemId": "venison-cooked",
+              "quantity": 1,
+              "condition": 99,
+              "massKg": 0.9,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0033"
+            },
+            {
+              "itemId": "wool-scarf",
+              "quantity": 1,
+              "condition": 33,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0034"
+            },
+            {
+              "itemId": "bandage",
+              "quantity": 2,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0035"
+            },
+            {
+              "itemId": "stim",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0036"
+            },
+            {
+              "itemId": "matches",
+              "quantity": 12,
+              "condition": 77,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0037"
+            },
+            {
+              "itemId": "firestriker",
+              "quantity": 1,
+              "condition": 38,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0038"
+            },
+            {
+              "itemId": "magnifying-lens",
+              "quantity": 1,
+              "condition": 86,
+              "massKg": 0.1,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/wardrobe/0039"
+            }
+          ]
+        },
+        {
+          "id": "floor",
+          "name": "На полу",
+          "storageEnvironment": "indoors",
+          "storageMethod": "surface",
+          "observations": [
+            {
+              "itemId": "wolf-hide-raw",
+              "quantity": 1,
+              "condition": 82,
+              "massKg": 0.75,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0001",
+              "curingPercent": 67
+            },
+            {
+              "itemId": "wolf-hide-raw",
+              "quantity": 1,
+              "condition": 82,
+              "massKg": 0.75,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0002"
+            },
+            {
+              "itemId": "deer-hide-raw",
+              "quantity": 1,
+              "condition": 88,
+              "massKg": 0.5,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0003"
+            },
+            {
+              "itemId": "deer-hide-raw",
+              "quantity": 1,
+              "condition": 93,
+              "massKg": 0.5,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0004",
+              "curingPercent": 57
+            },
+            {
+              "itemId": "gut-raw",
+              "quantity": 2,
+              "condition": 82,
+              "massKg": 0.2,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0005",
+              "curingPercent": 93
+            },
+            {
+              "itemId": "gut-raw",
+              "quantity": 4,
+              "condition": 82,
+              "massKg": 0.4,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0006"
+            },
+            {
+              "itemId": "gut-raw",
+              "quantity": 4,
+              "condition": 87,
+              "massKg": 0.4,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0007"
+            },
+            {
+              "itemId": "gut-raw",
+              "quantity": 2,
+              "condition": 89,
+              "massKg": 0.2,
+              "addedDay": 131,
+              "lastInventoriedDay": 131,
+              "entryId": "bleak-philosophers-house/floor/0008"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bleak-workshop",
+      "region": "Бледная бухта",
+      "name": "Мастерская",
+      "containers": [
+        {
+          "id": "locker-1",
+          "name": "Шкафчик № 1",
+          "capacityKg": 30,
+          "reportedMassKg": 2.56,
+          "observations": [
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 45,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0001"
+            },
+            {
+              "itemId": "chips",
+              "quantity": 1,
+              "condition": 48,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0002"
+            },
+            {
+              "itemId": "chips",
+              "quantity": 1,
+              "condition": 48,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0003"
+            },
+            {
+              "itemId": "crackers",
+              "quantity": 1,
+              "condition": 50,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0004",
+              "observedCharacteristics": {
+                "calories": 600
+              }
+            },
+            {
+              "itemId": "herbal-tea",
+              "quantity": 1,
+              "condition": 52,
+              "massKg": 0.01,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0005"
+            },
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 58,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0006"
+            },
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 64,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0007"
+            },
+            {
+              "itemId": "orange-soda",
+              "quantity": 1,
+              "condition": 67,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0008"
+            },
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 70,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0009"
+            },
+            {
+              "itemId": "potato-cooked",
+              "quantity": 1,
+              "condition": 76,
+              "massKg": 0.15,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0010",
+              "observedCharacteristics": {
+                "calories": 313
+              }
+            },
+            {
+              "itemId": "rainbow-trout-cooked",
+              "quantity": 1,
+              "condition": 88,
+              "massKg": 1.45,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0011",
+              "observedCharacteristics": {
+                "calories": 694
+              }
+            }
+          ]
+        },
+        {
+          "id": "locker-2",
+          "name": "Шкафчик № 2",
+          "capacityKg": 30,
+          "reportedMassKg": 7,
+          "observations": [
+            {
+              "itemId": "balaclava",
+              "quantity": 1,
+              "condition": 55,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0001",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 1.1,
+                  "windproofC": 0.8,
+                  "waterproofPct": 30,
+                  "protectionPct": 3,
+                  "sprintPenaltyPct": 0
+                }
+              }
+            },
+            {
+              "itemId": "pilot-jacket",
+              "quantity": 1,
+              "condition": 73,
+              "massKg": 2.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0002",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 2.2,
+                  "windproofC": 3.6,
+                  "waterproofPct": 50,
+                  "protectionPct": 10,
+                  "sprintPenaltyPct": 5
+                }
+              }
+            },
+            {
+              "itemId": "work-boots",
+              "quantity": 1,
+              "condition": 42,
+              "massKg": 1.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0003",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.8,
+                  "windproofC": 0.4,
+                  "waterproofPct": 5,
+                  "protectionPct": 7,
+                  "sprintPenaltyPct": 10
+                }
+              }
+            },
+            {
+              "itemId": "work-gloves",
+              "quantity": 1,
+              "condition": 61,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0004",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.6,
+                  "windproofC": 0.3,
+                  "waterproofPct": 0,
+                  "protectionPct": 4,
+                  "sprintPenaltyPct": 2
+                }
+              }
+            },
+            {
+              "itemId": "wool-longjohns",
+              "quantity": 1,
+              "condition": 51,
+              "massKg": 0.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0005",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 1,
+                  "windproofC": 0,
+                  "waterproofPct": 35,
+                  "protectionPct": 1,
+                  "sprintPenaltyPct": 0
+                }
+              }
+            },
+            {
+              "itemId": "military-coat",
+              "quantity": 1,
+              "condition": 15,
+              "massKg": 2,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0006",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.4,
+                  "windproofC": 0.4,
+                  "waterproofPct": 40,
+                  "protectionPct": 8,
+                  "sprintPenaltyPct": 5
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "locker-3",
+          "name": "Шкафчик № 3",
+          "capacityKg": 30,
+          "reportedMassKg": 14.25,
+          "observations": [
+            {
+              "itemId": "bw-film",
+              "quantity": 6,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0001"
+            },
+            {
+              "itemId": "rope",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0002"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.54,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0003"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.54,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0004"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.54,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0005"
             },
             {
               "itemId": "scrap",
               "quantity": 1,
               "condition": 100,
               "massKg": 0.2,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0007"
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0006"
             },
             {
-              "itemId": "flour",
+              "itemId": "marine-flare",
               "quantity": 1,
-              "condition": 83,
-              "massKg": 1.5,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0008"
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0007"
             },
             {
-              "itemId": "energy-bar",
+              "itemId": "marine-flare",
               "quantity": 1,
-              "condition": 60,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0008"
+            },
+            {
+              "itemId": "marine-flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0009"
+            },
+            {
+              "itemId": "sewing",
+              "quantity": 1,
+              "condition": 100,
               "massKg": 0.1,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0009"
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0010"
+            },
+            {
+              "itemId": "hacksaw",
+              "quantity": 1,
+              "condition": 88,
+              "massKg": 1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0011"
             },
             {
               "itemId": "knife",
               "quantity": 1,
-              "condition": 76,
+              "condition": 84,
               "massKg": 0.5,
-              "addedDay": 125,
-              "lastInventoriedDay": 125,
-              "entryId": "bleak-philosophers-house/drawer/0010"
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0012"
+            },
+            {
+              "itemId": "revolver",
+              "quantity": 1,
+              "condition": 68,
+              "massKg": 1.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0013"
+            },
+            {
+              "itemId": "revolver-case",
+              "quantity": 12,
+              "condition": 100,
+              "massKg": 0.06,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0014"
+            },
+            {
+              "itemId": "rifle-case",
+              "quantity": 2,
+              "condition": 100,
+              "massKg": 0.02,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0015"
+            },
+            {
+              "itemId": "fuse",
+              "quantity": 4,
+              "condition": 100,
+              "massKg": 0.6,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0016"
+            },
+            {
+              "itemId": "flare-ammo",
+              "quantity": 2,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0017"
+            },
+            {
+              "itemId": "flashlight",
+              "quantity": 1,
+              "condition": 31,
+              "massKg": 1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0018"
+            },
+            {
+              "itemId": "flashlight",
+              "quantity": 1,
+              "condition": 52,
+              "massKg": 1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0019"
+            },
+            {
+              "itemId": "gunpowder",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0020"
+            },
+            {
+              "itemId": "scrap",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0021"
             }
           ]
         }
+      ],
+      "equipment": [
+        "Бочка с грилем (2 места)"
       ]
     }
   ],
-  "currentGameDay": 125,
+  "currentGameDay": 133,
   "difficulty": "Скиталец"
 }
