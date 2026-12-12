@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 12,
-  "updatedAt": "2026-12-11T05:22:25.982Z",
+  "revision": 13,
+  "updatedAt": "2026-12-12T06:19:37.757Z",
   "playthroughId": "current",
   "places": [
     {
@@ -795,7 +795,7 @@
               "entryId": "office/filing-cabinet/0020"
             },
             {
-              "itemId": "cooking-oil",
+              "itemId": "animal-fat",
               "quantity": 0.75,
               "massKg": 0.75,
               "condition": 59,
