@@ -128,3 +128,18 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .sandbox-cards{display:grid;gap:12px}.sandbox-card{display:grid;gap:6px;border:1px solid #61737e;border-radius:8px;padding:12px}.sandbox-card-title,.sandbox-card-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sandbox-card-title small{margin-left:auto;color:#a9d6ad}.sandbox-card-actions{margin-top:6px}.sandbox-edit{display:grid;gap:8px}.sandbox-edit label{display:grid;gap:4px}.sandbox-edit input,.sandbox-edit select{width:100%;box-sizing:border-box}.sandbox-header-stack>small{font-size:11px}
 
 .characteristics-table{width:100%;border-collapse:collapse;font-size:.85rem}.characteristics-table th,.characteristics-table td{padding:6px 4px;border-bottom:1px solid #61737e;text-align:right}.characteristics-table th:first-child,.characteristics-table td:first-child{text-align:left}.characteristics-table th{white-space:normal}
+
+/* Wide inventory item card: compact two-column desktop layout. */
+@media (min-width: 760px){
+.detail-backdrop .detail-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:8px 20px;width:min(1080px,calc(100vw - 32px));padding:16px 24px;align-items:start;overflow:auto}
+.detail-backdrop .detail-panel>button:first-child{grid-column:2;grid-row:1;justify-self:end;align-self:start}
+.detail-backdrop .detail-panel>h2{grid-column:1;grid-row:1;text-align:left;align-self:center;margin:0}
+.detail-backdrop .detail-panel>.detail-icon{grid-column:1;grid-row:2;justify-self:center;align-self:center}
+.detail-backdrop .detail-panel>.detail-icon .item-art{width:128px;height:128px}
+.detail-backdrop .detail-panel>.item-description{grid-column:2;grid-row:2;align-self:center;margin:0}
+.detail-backdrop .detail-panel>.detail-current{grid-column:1;grid-row:3}
+.detail-backdrop .detail-panel>.item-base{grid-column:2;grid-row:3}
+.detail-backdrop .detail-panel>.detail-actions{grid-column:1/-1;grid-row:4}
+.detail-backdrop .detail-panel .detail-group p{margin:4px 0;line-height:1.35}
+.detail-backdrop .detail-panel .detail-group h3{margin:4px 0 8px}
+}
