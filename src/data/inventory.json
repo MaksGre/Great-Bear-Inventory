@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 22,
-  "updatedAt": "2026-12-12T14:34:01.052Z",
+  "revision": 23,
+  "updatedAt": "2026-12-12T14:38:05.588Z",
   "playthroughId": "current",
   "places": [
     {
@@ -3148,6 +3148,42 @@
               "addedDay": null,
               "lastInventoriedDay": null,
               "entryId": "bleak-inlet-kitchen/default/deer-hide-raw"
+            },
+            {
+              "itemId": "sweatshirt",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 53,
+              "addedDay": null,
+              "lastInventoriedDay": null,
+              "entryId": "bleak-inlet-kitchen/default/sweatshirt",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.3,
+                  "windproofC": 0.5,
+                  "waterproofPct": 10,
+                  "protectionPct": 2,
+                  "sprintPenaltyPct": 0
+                }
+              }
+            },
+            {
+              "itemId": "jeans",
+              "quantity": 1,
+              "massKg": 0.5,
+              "condition": 83,
+              "addedDay": null,
+              "lastInventoriedDay": null,
+              "entryId": "bleak-inlet-kitchen/default/jeans",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.8,
+                  "windproofC": 0,
+                  "waterproofPct": 0,
+                  "protectionPct": 2,
+                  "sprintPenaltyPct": 1
+                }
+              }
             }
           ]
         }
