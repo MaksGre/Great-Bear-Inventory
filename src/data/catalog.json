@@ -810,16 +810,6 @@
     "verified": false
   },
   {
-    "id": "cooking-oil",
-    "name": "Масло для жарки",
-    "en": "Cooking Oil",
-    "mass": 1,
-    "step": 0.01,
-    "category": "Еда и вода",
-    "icon": "🫗",
-    "verified": false
-  },
-  {
     "id": "flour",
     "name": "Мука «Старая мельница»",
     "en": "Old Mill Flour",
