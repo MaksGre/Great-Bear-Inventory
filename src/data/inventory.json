@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 15,
-  "updatedAt": "2026-12-12T12:19:41.681Z",
+  "revision": 16,
+  "updatedAt": "2026-12-12T12:22:48.235Z",
   "playthroughId": "current",
   "places": [
     {
@@ -2064,6 +2064,9 @@
             }
           ]
         }
+      ],
+      "equipment": [
+        "Бочка с грилем (2 места)"
       ]
     }
   ],
