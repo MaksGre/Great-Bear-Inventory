@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 20,
-  "updatedAt": "2026-12-12T14:00:14.873Z",
+  "revision": 21,
+  "updatedAt": "2026-12-12T14:32:16.832Z",
   "playthroughId": "current",
   "places": [
     {
@@ -2161,7 +2161,35 @@
         {
           "id": "default",
           "name": "Общие запасы",
-          "observations": []
+          "observations": [
+            {
+              "itemId": "noisemaker",
+              "quantity": 3,
+              "massKg": 0.6,
+              "condition": 100,
+              "addedDay": null,
+              "lastInventoriedDay": null,
+              "entryId": "bleak-inlet-kitchen/default/noisemaker"
+            },
+            {
+              "itemId": "can-opener",
+              "quantity": 1,
+              "massKg": 0.25,
+              "condition": 76,
+              "addedDay": null,
+              "lastInventoriedDay": null,
+              "entryId": "bleak-inlet-kitchen/default/can-opener"
+            },
+            {
+              "itemId": "deer-hide-raw",
+              "quantity": 1,
+              "massKg": 0.5,
+              "condition": 99,
+              "addedDay": null,
+              "lastInventoriedDay": null,
+              "entryId": "bleak-inlet-kitchen/default/deer-hide-raw"
+            }
+          ]
         }
       ]
     }
