@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 17,
-  "updatedAt": "2026-12-12T12:31:46.629Z",
+  "revision": 18,
+  "updatedAt": "2026-12-12T12:38:38.878Z",
   "playthroughId": "current",
   "places": [
     {
@@ -1952,7 +1952,7 @@
           "id": "locker-3",
           "name": "Шкафчик № 3",
           "capacityKg": 30,
-          "reportedMassKg": 13.55,
+          "reportedMassKg": 14.25,
           "observations": [
             {
               "itemId": "bw-film",
@@ -2124,6 +2124,24 @@
               "addedDay": 133,
               "lastInventoriedDay": 133,
               "entryId": "bleak-workshop/locker-3/0019"
+            },
+            {
+              "itemId": "gunpowder",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0020"
+            },
+            {
+              "itemId": "scrap",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0021"
             }
           ]
         }
