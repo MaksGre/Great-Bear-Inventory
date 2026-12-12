@@ -173,24 +173,14 @@ function App({sandbox,onSwitch,cloudStatus}:{sandbox:Sandbox;onSwitch:()=>void;c
  const rows=approved.places.flatMap(p=>p.containers.flatMap(c=>c.observations.map((o,index)=>({p,c,o,index,item:catalog.find(i=>i.id===o.itemId)}))));
  const groupedRows=Array.from(rows.reduce((acc,r)=>{const k=JSON.stringify([r.p.id,r.c.id,r.o.itemId,r.o.condition??null,r.o.massKg===null?null:Math.round(r.o.massKg/r.o.quantity*1000000),r.o.addedDay??null,r.o.lastInventoriedDay??null,r.o.observedCharacteristics??null,r.o.observedCharacteristics? r.o.entryId:null]);const prev=acc.get(k);if(prev){acc.set(k,{...prev,o:{...prev.o,quantity:Math.round((prev.o.quantity+r.o.quantity)*1000000)/1000000,massKg:prev.o.massKg===null||r.o.massKg===null?null:Math.round((prev.o.massKg+r.o.massKg)*1000000)/1000000}})}else acc.set(k,r);return acc},new Map<string,(typeof rows)[number]>()).values());
  const groupKey=(o:Observation)=>JSON.stringify([o.itemId,o.condition??null,o.massKg===null?null:Math.round(o.massKg/o.quantity*1000000),o.addedDay??null,o.lastInventoriedDay??null,o.observedCharacteristics??null,o.observedCharacteristics?o.entryId:null]);
- const adjust=(pid:string,cid:string,o:Observation,delta:number|null)=>{
-    modify(pid,cid,obs=>{
-      if(delta===null)return obs.filter(x=>groupKey(x)!==groupKey(o));
-      const i=obs.findIndex(x=>groupKey(x)===groupKey(o));
-      if(i<0)return obs;
-      const target=obs[i];
-      const qty=Math.round((target.quantity+delta)*1000000)/1000000;
-      const result=[...obs];
-      if(qty<=0)result.splice(i,1);
-      else result[i]={...target,quantity:qty,massKg:target.massKg===null?null:Math.round((target.massKg+target.massKg/target.quantity*delta)*1000000)/1000000};
-      return result;
-    });
-    setDetail(null);
+ const resizeGroup=(obs:Observation[],o:Observation,qty:number)=>{
+ const key=groupKey(o),matches=obs.filter(x=>groupKey(x)===key);
+ const total=matches.reduce((n,x)=>n+x.quantity,0);if(!matches.length||total===qty)return obs;
+ let delta=Math.round((qty-total)*1000000)/1000000;
+ return obs.flatMap(x=>{if(groupKey(x)!==key||delta===0)return [x];const change=delta>0?delta:Math.max(delta,-x.quantity);delta=Math.round((delta-change)*1000000)/1000000;const quantity=Math.round((x.quantity+change)*1000000)/1000000;if(quantity<=0)return [];const observedCharacteristics=x.observedCharacteristics?{...x.observedCharacteristics,calories:undefined,hydrationPct:undefined}:undefined;return [{...x,quantity,massKg:x.massKg===null?null:Math.round(x.massKg/x.quantity*quantity*1000000)/1000000,observedCharacteristics}];});
  };
- const setQuantity=(pid:string,cid:string,o:Observation,qty:number)=>{
- modify(pid,cid,obs=>{const matches=obs.filter(x=>groupKey(x)===groupKey(o));if(!matches.length)return obs;const total=matches.reduce((n,x)=>n+x.quantity,0);if(total<=0)return obs;const first=matches[0];return obs.flatMap(x=>groupKey(x)!==groupKey(o)?[x]:x===first?[{...x,quantity:qty,massKg:o.massKg===null?null:Math.round(o.massKg/total*qty*1000000)/1000000}]:[]);});
- setDetail(null);
- };
+ const adjust=(pid:string,cid:string,o:Observation,delta:number|null)=>{modify(pid,cid,obs=>resizeGroup(obs,o,delta===null?0:Math.max(0,o.quantity+delta)));setDetail(null)};
+ const setQuantity=(pid:string,cid:string,o:Observation,qty:number)=>{modify(pid,cid,obs=>resizeGroup(obs,o,qty));setDetail(null)};
  const updateObserved=(pid:string,cid:string,o:Observation)=>{
     const entered=window.prompt(t('Фактическое состояние, % (0–100)','Observed condition, % (0–100)'),o.condition===undefined?'':String(o.condition));
     if(entered===null)return;
@@ -200,7 +190,7 @@ function App({sandbox,onSwitch,cloudStatus}:{sandbox:Sandbox;onSwitch:()=>void;c
     if(answer===null)return;
     const day=Number(answer);
     if(!validGameDay(day)||day>currentGameDay){window.alert(t('Неверный игровой день','Invalid game day'));return}
-    modify(pid,cid,obs=>obs.map(x=>groupKey(x)===groupKey(o)?{...x,condition:value,lastInventoriedDay:day}:x));
+    modify(pid,cid,obs=>obs.map(x=>groupKey(x)===groupKey(o)?{...x,condition:value,lastInventoriedDay:day,observedCharacteristics:x.observedCharacteristics?{...x.observedCharacteristics,clothing:undefined}:undefined}:x));
     setDetail(null);
  };
  const setStorageMethod=(pid:string,cid:string,method:'container'|'surface'|null)=>save({...approved,places:approved.places.map(p=>p.id===pid?{...p,containers:p.containers.map(c=>c.id===cid?{...c,storageMethod:method}:c)}:p)});
