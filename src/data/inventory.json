@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 14,
-  "updatedAt": "2026-12-12T06:21:20.063Z",
+  "revision": 15,
+  "updatedAt": "2026-12-12T12:19:41.681Z",
   "playthroughId": "current",
   "places": [
     {
@@ -1710,8 +1710,363 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bleak-workshop",
+      "region": "Бледная бухта",
+      "name": "Мастерская",
+      "containers": [
+        {
+          "id": "locker-1",
+          "name": "Шкафчик № 1",
+          "capacityKg": 30,
+          "reportedMassKg": 2.56,
+          "observations": [
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 45,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0001"
+            },
+            {
+              "itemId": "chips",
+              "quantity": 1,
+              "condition": 48,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0002"
+            },
+            {
+              "itemId": "chips",
+              "quantity": 1,
+              "condition": 48,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0003"
+            },
+            {
+              "itemId": "crackers",
+              "quantity": 1,
+              "condition": 50,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0004"
+            },
+            {
+              "itemId": "herbal-tea",
+              "quantity": 1,
+              "condition": 52,
+              "massKg": 0.01,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0005"
+            },
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 58,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0006"
+            },
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 64,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0007"
+            },
+            {
+              "itemId": "orange-soda",
+              "quantity": 1,
+              "condition": 67,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0008"
+            },
+            {
+              "itemId": "sardines",
+              "quantity": 1,
+              "condition": 70,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0009"
+            },
+            {
+              "itemId": "potato-cooked",
+              "quantity": 1,
+              "condition": 76,
+              "massKg": 0.15,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0010"
+            },
+            {
+              "itemId": "rainbow-trout-cooked",
+              "quantity": 1,
+              "condition": 88,
+              "massKg": 1.45,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-1/0011"
+            }
+          ]
+        },
+        {
+          "id": "locker-2",
+          "name": "Шкафчик № 2",
+          "capacityKg": 30,
+          "reportedMassKg": 7,
+          "observations": [
+            {
+              "itemId": "balaclava",
+              "quantity": 1,
+              "condition": 55,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0001"
+            },
+            {
+              "itemId": "pilot-jacket",
+              "quantity": 1,
+              "condition": 73,
+              "massKg": 2.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0002"
+            },
+            {
+              "itemId": "work-boots",
+              "quantity": 1,
+              "condition": 42,
+              "massKg": 1.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0003"
+            },
+            {
+              "itemId": "work-gloves",
+              "quantity": 1,
+              "condition": 61,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0004"
+            },
+            {
+              "itemId": "wool-longjohns",
+              "quantity": 1,
+              "condition": 51,
+              "massKg": 0.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0005"
+            },
+            {
+              "itemId": "military-coat",
+              "quantity": 1,
+              "condition": 15,
+              "massKg": 2,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-2/0006"
+            }
+          ]
+        },
+        {
+          "id": "locker-3",
+          "name": "Шкафчик № 3",
+          "capacityKg": 30,
+          "reportedMassKg": 13.55,
+          "observations": [
+            {
+              "itemId": "bw-film",
+              "quantity": 6,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0001"
+            },
+            {
+              "itemId": "rope",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0002"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.54,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0003"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.54,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0004"
+            },
+            {
+              "itemId": "paint",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.54,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0005"
+            },
+            {
+              "itemId": "scrap",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.2,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0006"
+            },
+            {
+              "itemId": "marine-flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0007"
+            },
+            {
+              "itemId": "marine-flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0008"
+            },
+            {
+              "itemId": "marine-flare",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.25,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0009"
+            },
+            {
+              "itemId": "sewing",
+              "quantity": 1,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0010"
+            },
+            {
+              "itemId": "hacksaw",
+              "quantity": 1,
+              "condition": 88,
+              "massKg": 1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0011"
+            },
+            {
+              "itemId": "knife",
+              "quantity": 1,
+              "condition": 84,
+              "massKg": 0.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0012"
+            },
+            {
+              "itemId": "revolver",
+              "quantity": 1,
+              "condition": 68,
+              "massKg": 1.5,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0013"
+            },
+            {
+              "itemId": "revolver-case",
+              "quantity": 12,
+              "condition": 100,
+              "massKg": 0.06,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0014"
+            },
+            {
+              "itemId": "rifle-case",
+              "quantity": 2,
+              "condition": 100,
+              "massKg": 0.02,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0015"
+            },
+            {
+              "itemId": "fuse",
+              "quantity": 4,
+              "condition": 100,
+              "massKg": 0.6,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0016"
+            },
+            {
+              "itemId": "flare-ammo",
+              "quantity": 2,
+              "condition": 100,
+              "massKg": 0.1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0017"
+            },
+            {
+              "itemId": "flashlight",
+              "quantity": 1,
+              "condition": 31,
+              "massKg": 1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0018"
+            },
+            {
+              "itemId": "flashlight",
+              "quantity": 1,
+              "condition": 52,
+              "massKg": 1,
+              "addedDay": 133,
+              "lastInventoriedDay": 133,
+              "entryId": "bleak-workshop/locker-3/0019"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "currentGameDay": 131,
+  "currentGameDay": 133,
   "difficulty": "Скиталец"
 }
