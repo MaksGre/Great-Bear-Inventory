@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 25,
-  "updatedAt": "2026-12-12T16:02:24.962Z",
+  "revision": 26,
+  "updatedAt": "2026-12-12T16:05:35.877Z",
   "playthroughId": "current",
   "places": [
     {
@@ -2162,12 +2162,12 @@
           "id": "locker-1",
           "name": "Шкафчик № 1",
           "capacityKg": 30,
-          "reportedMassKg": 18.96,
+          "reportedMassKg": 24.6,
           "observations": [
             {
               "itemId": "orange-soda",
               "quantity": 1,
-              "condition": 98,
+              "condition": 97,
               "massKg": 0.25,
               "addedDay": null,
               "lastInventoriedDay": 135,
@@ -2256,6 +2256,15 @@
               "addedDay": null,
               "lastInventoriedDay": 135,
               "entryId": "bleak-inlet-kitchen/locker-1/d135-10"
+            },
+            {
+              "itemId": "canned-corn",
+              "condition": 48,
+              "massKg": 0.3,
+              "quantity": 1,
+              "addedDay": 135,
+              "lastInventoriedDay": 135,
+              "entryId": "bleak-inlet-kitchen/locker-1/d135-53"
             },
             {
               "itemId": "dog-food",
@@ -2385,6 +2394,15 @@
             },
             {
               "itemId": "wolf-cooked",
+              "condition": 93,
+              "massKg": 1,
+              "quantity": 1,
+              "addedDay": null,
+              "lastInventoriedDay": 135,
+              "entryId": "bleak-inlet-kitchen/locker-1/d135-51"
+            },
+            {
+              "itemId": "wolf-cooked",
               "condition": 96,
               "massKg": 1,
               "quantity": 1,
@@ -2481,6 +2499,15 @@
               "addedDay": null,
               "lastInventoriedDay": 135,
               "entryId": "bleak-inlet-kitchen/locker-1/d135-35"
+            },
+            {
+              "itemId": "potato-cooked",
+              "condition": 67,
+              "massKg": 0.15,
+              "quantity": 1,
+              "addedDay": null,
+              "lastInventoriedDay": 135,
+              "entryId": "bleak-inlet-kitchen/locker-1/d135-52"
             },
             {
               "itemId": "potato-cooked",
