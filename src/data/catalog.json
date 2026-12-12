@@ -1172,5 +1172,25 @@
     "icon": "🪵",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "rabbit-hide-raw",
+    "name": "Свежая шкура кролика",
+    "en": "Fresh Rabbit Pelt",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🐇",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "wolf-hide-cured",
+    "name": "Высушенная волчья шкура",
+    "en": "Cured Wolf Pelt",
+    "category": "Материалы",
+    "mass": 0.75,
+    "icon": "🐺",
+    "step": 1,
+    "verified": false
   }
 ]
