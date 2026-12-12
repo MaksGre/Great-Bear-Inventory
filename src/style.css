@@ -118,3 +118,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell .inventory-slot:has(.slot-quantity-input) .result-icon{padding-left:50px;padding-right:4px;box-sizing:border-box}
 
 .inventory-search-toolbar{justify-content:space-between;align-items:center}.inventory-search-toolbar .clear-search{flex:0 1 320px;min-width:0;max-width:100%}.inventory-search-toolbar .clear-search input{min-width:0;box-sizing:border-box}.inventory-search-toolbar .view-switch{margin-left:auto}@media(max-width:520px){.inventory-search-toolbar .clear-search{flex:1 1 100%}.inventory-search-toolbar .view-switch{margin-left:auto}}
+
+.cloud-status-fixed{flex:0 0 112px;width:112px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sandbox-settings-panel{height:min(640px,90vh);overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable}.head-actions .primary-nav{flex-shrink:0}@media(max-width:600px){.cloud-status-fixed{flex-basis:100px;width:100px}.head-actions .primary-nav{flex-shrink:1}.sandbox-settings-panel{height:90vh}}
