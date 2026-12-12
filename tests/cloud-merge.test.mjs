@@ -10,3 +10,6 @@ test('same-field conflict stops automatic merge',()=>assert.equal(merge(doc(),do
 test('distinct additions survive',()=>assert.deepEqual(rows(merge(doc(),doc([row,{...row,entryId:'b'}]),doc([row,{...row,entryId:'c'}]))).map(x=>x.entryId).sort(),['a','b','c']));
 test('deletion versus edit stops automatic merge',()=>assert.equal(merge(doc(),doc([]),doc([{...row,quantity:4}])),null));
 test('malformed JSON stops automatic merge',()=>assert.equal(mergeCloudInventory('{','{}','{}'),null));
+
+test('explicit field resolution retains independent edits',()=>{const conflicts=[];const result=mergeCloudInventory(JSON.stringify(doc()),JSON.stringify(doc([{...row,quantity:3}])),JSON.stringify(doc([{...row,quantity:4,condition:70}])),c=>{conflicts.push(c);return 5});assert.deepEqual(rows(JSON.parse(result)),[{...row,quantity:5,condition:70}]);assert.deepEqual(conflicts,[{path:'.places[p].containers[c].observations[a].quantity',base:2,local:3,remote:4}])});
+test('explicit deletion resolution retains chosen remote row',()=>{const result=mergeCloudInventory(JSON.stringify(doc()),JSON.stringify(doc([])),JSON.stringify(doc([{...row,quantity:4}])),c=>c.remote);assert.deepEqual(rows(JSON.parse(result)),[{...row,quantity:4}])});
