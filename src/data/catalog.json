@@ -1192,5 +1192,125 @@
     "icon": "🐺",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "balaclava",
+    "name": "Балаклава",
+    "en": "Balaclava",
+    "category": "Одежда",
+    "mass": 0.25,
+    "icon": "🧢",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "pilot-jacket",
+    "name": "Куртка лётчика",
+    "en": "Flight Jacket",
+    "category": "Одежда",
+    "mass": 2.5,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "work-gloves",
+    "name": "Рабочие перчатки",
+    "en": "Work Gloves",
+    "category": "Одежда",
+    "mass": 0.25,
+    "icon": "🧤",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "wool-longjohns",
+    "name": "Шерстяные кальсоны",
+    "en": "Wool Longjohns",
+    "category": "Одежда",
+    "mass": 0.5,
+    "icon": "👖",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "military-coat",
+    "name": "Шинель",
+    "en": "Military Coat",
+    "category": "Одежда",
+    "mass": 2,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "potato-cooked",
+    "name": "Приготовленный картофель",
+    "en": "Cooked Potato",
+    "category": "Еда и вода",
+    "mass": 0.15,
+    "icon": "🥔",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "rainbow-trout-cooked",
+    "name": "Радужная форель (приготовленная)",
+    "en": "Cooked Rainbow Trout",
+    "category": "Еда и вода",
+    "mass": 1.45,
+    "icon": "🐟",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "crackers",
+    "name": "Солёный крекер",
+    "en": "Salty Crackers",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🍪",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "chips",
+    "name": "Чипсы",
+    "en": "Chips",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🍟",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "flashlight",
+    "name": "Фонарик",
+    "en": "Flashlight",
+    "category": "Инструменты",
+    "mass": 1,
+    "icon": "🔦",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "fuse",
+    "name": "Сменный предохранитель",
+    "en": "Replacement Fuse",
+    "category": "Материалы",
+    "mass": 0.15,
+    "icon": "⚙️",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "wires",
+    "name": "Провода",
+    "en": "Wires",
+    "category": "Материалы",
+    "mass": 0.1,
+    "icon": "🔌",
+    "step": 1,
+    "verified": true
   }
 ]
