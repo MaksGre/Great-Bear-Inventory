@@ -72,7 +72,10 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .inventory-shell.scene-philosophers-house{--scene:url("/Great-Bear-Inventory/backgrounds/philosophers-house.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
 
 /* Item detail layout and shared condition palette */
-.detail-backdrop .detail-panel{grid-template-columns:minmax(0,1fr);overflow:auto}
+.detail-backdrop .detail-panel{display:grid;grid-template-columns:minmax(0,1fr);overflow:auto;box-sizing:border-box;row-gap:4px;padding:16px 24px}
+.detail-backdrop .detail-panel>.item-description{grid-column:1/-1;grid-row:4;text-align:left;margin:8px 0 0;min-width:0}
+.detail-backdrop .detail-panel>button:first-child{grid-row:1}
+@media(max-width:479px){.detail-backdrop .detail-panel{padding:12px 16px}.detail-backdrop .detail-current,.detail-backdrop .item-base{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.detail-backdrop .detail-current h3,.detail-backdrop .detail-current>p:first-of-type,.detail-backdrop .item-base h3{grid-column:1/-1}.detail-backdrop .detail-current p,.detail-backdrop .item-base p{overflow-wrap:anywhere;margin:2px 0}}
 .detail-backdrop .detail-panel>button:first-child{justify-self:end}
 .detail-backdrop .detail-panel>h2{grid-column:1/-1;grid-row:2;text-align:center;margin:4px 0}
 .detail-backdrop .detail-icon{grid-column:1/-1;grid-row:3;justify-self:center;padding:0}
