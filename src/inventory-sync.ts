@@ -1,6 +1,7 @@
+import type {ItemObservation} from './item-characteristics';
 // Three-way merge for published inventory and browser edits.
 // Each observation has a stable entryId; legacy data is aligned by item and storage slot.
-export type Observation={entryId?:string;itemId:string;quantity:number;massKg:number|null;condition?:number;addedDay?:number|null;lastInventoriedDay?:number|null};
+export type Observation={entryId?:string;itemId:string;quantity:number;massKg:number|null;condition?:number;addedDay?:number|null;lastInventoriedDay?:number|null;observedCharacteristics?:ItemObservation};
 export type StorageEnvironment='indoors'|'outdoors'|null;
 export type Container={id:string;name:string;gameDay?:number;storageEnvironment?:StorageEnvironment;storageMethod?:'container'|'surface'|null;observations:Observation[];[key:string]:unknown};
 export type Place={id:string;region:string;name:string;containers:Container[];[key:string]:unknown};
