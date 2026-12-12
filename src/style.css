@@ -145,3 +145,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 }
 
 .inventory-shell.scene-workshop{--scene:url("/Great-Bear-Inventory/backgrounds/workshop.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
+
+.inventory-shell.scene-kitchen{--scene:url("/Great-Bear-Inventory/backgrounds/bleak-inlet-kitchen.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
