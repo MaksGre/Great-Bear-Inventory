@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mergeCloudInventory} from '../src/cloud-merge.ts';
+const row={entryId:'a',itemId:'water',quantity:2,condition:80};
+const doc=(rows=[row])=>({revision:1,places:[{id:'p',containers:[{id:'c',observations:rows}]}]});
+const merge=(b,l,r)=>{const v=mergeCloudInventory(...[b,l,r].map(x=>JSON.stringify(x)));return v===null?null:JSON.parse(v)};
+const rows=d=>d.places[0].containers[0].observations;
+test('independent edits combine',()=>assert.deepEqual(rows(merge(doc(),doc([{...row,quantity:3}]),doc([{...row,condition:70}]))),[{...row,quantity:3,condition:70}]));
+test('same-field conflict stops automatic merge',()=>assert.equal(merge(doc(),doc([{...row,quantity:3}]),doc([{...row,quantity:4}])),null));
+test('distinct additions survive',()=>assert.deepEqual(rows(merge(doc(),doc([row,{...row,entryId:'b'}]),doc([row,{...row,entryId:'c'}]))).map(x=>x.entryId).sort(),['a','b','c']));
+test('deletion versus edit stops automatic merge',()=>assert.equal(merge(doc(),doc([]),doc([{...row,quantity:4}])),null));
+test('malformed JSON stops automatic merge',()=>assert.equal(mergeCloudInventory('{','{}','{}'),null));
