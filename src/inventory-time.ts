@@ -11,8 +11,10 @@ export function decayRate(itemId:string,environment:StorageEnvironment):number|n
 }
 export function decaySource(itemId:string):string|null{return entries[itemId]?.source??null;}
 export function estimatedCondition(o:DatedObservation,currentDay:number,environment:StorageEnvironment):number|null{
+  if(o.lastInventoriedDay==null||o.condition===undefined||!Number.isFinite(o.condition)||currentDay<o.lastInventoriedDay)return null;
+  if(currentDay===o.lastInventoriedDay)return o.condition;
   const rate=decayRate(o.itemId,environment);
-  if(rate===null||o.lastInventoriedDay==null||o.condition===undefined||!Number.isFinite(o.condition)||currentDay<o.lastInventoriedDay)return null;
+  if(rate===null)return null;
   const value=Math.max(0,Math.min(100,o.condition-(currentDay-o.lastInventoriedDay)*rate));
   return Math.round(value*100)/100;
 }
