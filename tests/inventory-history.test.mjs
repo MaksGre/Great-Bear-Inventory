@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {inventoryChanges} from '../src/inventory-history.ts';
+const row={entryId:'a',itemId:'water',quantity:2,massKg:2,condition:80};
+const doc=(rows=[row],id='test')=>({playthroughId:id,revision:1,places:[{id:'p',containers:[{id:'c',observations:rows}]}]});
+test('unchanged stock produces no history',()=>assert.deepEqual(inventoryChanges(doc(),doc()),[]));
+test('quantity change retains before and after',()=>{const [c]=inventoryChanges(doc(),doc([{...row,quantity:3}]));assert.equal(c.kind,'updated');assert.equal(c.before.quantity,2);assert.equal(c.after.quantity,3);});
+test('added and removed entries are detected',()=>{const c=inventoryChanges(doc(),doc([{...row,entryId:'b'}]));assert.deepEqual(c.map(x=>x.kind),['removed','added']);});
+test('different playthroughs are not compared',()=>assert.deepEqual(inventoryChanges(doc(),doc([],'other')),[]));
+test('condition change is detected',()=>assert.equal(inventoryChanges(doc(),doc([{...row,condition:70}]))[0].after.condition,70));
