@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 19,
-  "updatedAt": "2026-12-12T13:58:30.436Z",
+  "revision": 20,
+  "updatedAt": "2026-12-12T14:00:14.873Z",
   "playthroughId": "current",
   "places": [
     {
@@ -2148,6 +2148,21 @@
       ],
       "equipment": [
         "Бочка с грилем (2 места)"
+      ]
+    },
+    {
+      "id": "bleak-inlet-kitchen",
+      "region": "Бледная бухта",
+      "name": "Рыбзавод. Кухня",
+      "equipment": [
+        "Бочка с грилем (2 места)"
+      ],
+      "containers": [
+        {
+          "id": "default",
+          "name": "Общие запасы",
+          "observations": []
+        }
       ]
     }
   ],
