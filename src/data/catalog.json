@@ -700,16 +700,6 @@
     "verified": false
   },
   {
-    "id": "water-bottle",
-    "name": "Питьевая вода (бутылка)",
-    "en": "Potable Water (bottle)",
-    "category": "Еда и вода",
-    "mass": 1,
-    "icon": "💧",
-    "step": 1,
-    "verified": false
-  },
-  {
     "id": "crowbar",
     "name": "Монтировка",
     "en": "Prybar",
