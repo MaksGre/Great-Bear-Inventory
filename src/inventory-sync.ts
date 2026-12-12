@@ -29,7 +29,7 @@ export function withEntryIds(doc:Inventory,reference?:Inventory):Inventory{
     return {...c,observations};
   })}})};
 }
-const fields=['itemId','quantity','massKg','condition','addedDay','lastInventoriedDay'] as const;
+const fields=['itemId','quantity','massKg','condition','addedDay','lastInventoriedDay','observedCharacteristics'] as const;
 function mergeObservation(base:Observation|undefined,left:Observation|undefined,right:Observation|undefined,conflicts:string[],id:string):Observation|undefined{
   if(!base){if(left&&right){if(!same(left,right))conflicts.push(id);const combined={...right,...left};if(combined.addedDay==null)combined.addedDay=right.addedDay;if(combined.lastInventoriedDay==null&&same(left.condition,right.condition))combined.lastInventoriedDay=right.lastInventoriedDay;return combined;}return left||right;}
   if(!left){if(right&&!same(right,base))conflicts.push(id);return undefined;} // user deleted it
