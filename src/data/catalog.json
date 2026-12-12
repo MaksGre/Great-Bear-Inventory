@@ -1780,5 +1780,33 @@
     "category": "Одежда",
     "step": 1,
     "verified": true
+  },
+  {
+    "id": "broth",
+    "name": "Скудный бульон",
+    "en": "Prepper's Broth",
+    "category": "Еда и вода",
+    "mass": 0.8,
+    "icon": "🥣",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Полезный бульон. Острый на вкус.",
+      "en": "A nourishing broth with a spicy taste."
+    }
+  },
+  {
+    "id": "oats",
+    "name": "Овсяные хлопья «Речные»",
+    "en": "Running River Oats",
+    "category": "Еда и вода",
+    "mass": 0.8,
+    "icon": "🥣",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Сухие овсяные хлопья. Такие есть на каждой кухне.",
+      "en": "Dry rolled oats. A kitchen staple."
+    }
   }
 ]
