@@ -409,11 +409,6 @@
       "outdoorPercentPerDay": 0.4,
       "source": "https://thelongdark.fandom.com/wiki/Decay"
     },
-    "cooking-oil": {
-      "indoorPercentPerDay": 0,
-      "outdoorPercentPerDay": 0,
-      "source": "https://thelongdark.fandom.com/wiki/Decay"
-    },
     "flour": {
       "indoorPercentPerDay": 0.1,
       "outdoorPercentPerDay": 0.1,
@@ -483,6 +478,11 @@
       "indoorPercentPerDay": null,
       "outdoorPercentPerDay": null,
       "source": null
+    },
+    "animal-fat": {
+      "indoorPercentPerDay": 0,
+      "outdoorPercentPerDay": 0,
+      "source": "https://thelongdark.fandom.com/wiki/Decay"
     }
   },
   "baseDifficulty": "Stalker",
