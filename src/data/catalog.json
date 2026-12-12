@@ -721,7 +721,11 @@
     "icon": "🧰",
     "category": "Инструменты",
     "step": 1,
-    "verified": false
+    "verified": true,
+    "description": {
+      "ru": "Приспособление для открывания банок",
+      "en": "A tool for opening cans."
+    }
   },
   {
     "id": "firestriker",
@@ -1087,7 +1091,11 @@
     "mass": 0.5,
     "icon": "🦌",
     "step": 1,
-    "verified": true
+    "verified": true,
+    "description": {
+      "ru": "Недавно добытая шкура оленя. Пригодится для изготовления и починки после просушивания в помещении в течение 5 дней.",
+      "en": "Freshly harvested deer hide. Useful for crafting and repairs after curing indoors for 5 days."
+    }
   },
   {
     "id": "deer-hide-cured",
@@ -1671,6 +1679,20 @@
         "massMode": "fixed",
         "caloriesPerUnit": 295
       }
+    }
+  },
+  {
+    "id": "noisemaker",
+    "name": "Хлопушка",
+    "en": "Noisemaker",
+    "mass": 0.2,
+    "icon": "💥",
+    "category": "Инструменты",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Самодельная взрывчатка. Пригодится для отпугивания хищников, но может нанести травму, если взорвется слишком близко.",
+      "en": "An improvised explosive used to scare predators. Can cause injury if it explodes too close."
     }
   }
 ]
