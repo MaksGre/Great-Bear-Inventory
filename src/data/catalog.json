@@ -1734,5 +1734,51 @@
     "icon": "📦",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "sweatshirt",
+    "name": "Свитшот",
+    "en": "Sweatshirt",
+    "mass": 0.25,
+    "icon": "👕",
+    "description": {
+      "ru": "Свитер из плотного хлопка с круглой горловиной. Позволит не стучать зубами на ветре, но теплым его не назовешь.",
+      "en": "A heavy cotton crew-neck sweater. Takes the edge off the wind, but is not particularly warm."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "inner",
+        "waterproofPct": 10,
+        "protectionPct": 2,
+        "sprintPenaltyPct": 0
+      }
+    },
+    "category": "Одежда",
+    "step": 1,
+    "verified": true
+  },
+  {
+    "id": "jeans",
+    "name": "Джинсы",
+    "en": "Jeans",
+    "mass": 0.5,
+    "icon": "👖",
+    "description": {
+      "ru": "Джинсы как джинсы. Лучше, чем ничего.",
+      "en": "Just jeans. Better than nothing."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "legs",
+        "layer": "outer",
+        "waterproofPct": 0,
+        "protectionPct": 2,
+        "sprintPenaltyPct": 1
+      }
+    },
+    "category": "Одежда",
+    "step": 1,
+    "verified": true
   }
 ]
