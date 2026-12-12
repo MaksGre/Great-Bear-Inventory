@@ -237,7 +237,11 @@
     "mass": 0.1,
     "icon": "🧶",
     "step": 1,
-    "verified": false
+    "verified": true,
+    "description": {
+      "ru": "Высушенные кишки. Пригодятся для изготовления и починки.",
+      "en": "Cured gut. Useful for crafting and repairs."
+    }
   },
   {
     "id": "gut-raw",
@@ -938,7 +942,17 @@
     "icon": "📦",
     "step": 1,
     "verified": true,
-    "calories": 1000
+    "calories": 1000,
+    "description": {
+      "ru": "Приготовленное мясо оленя",
+      "en": "Cooked deer meat."
+    },
+    "characteristics": {
+      "food": {
+        "massMode": "variable",
+        "caloriesPerKg": 1000
+      }
+    }
   },
   {
     "id": "down-bedroll",
@@ -998,7 +1012,17 @@
     "mass": 1,
     "icon": "🥩",
     "step": 1,
-    "verified": true
+    "verified": true,
+    "description": {
+      "ru": "Приготовленное мясо волка.",
+      "en": "Cooked wolf meat."
+    },
+    "characteristics": {
+      "food": {
+        "massMode": "variable",
+        "caloriesPerKg": 875
+      }
+    }
   },
   {
     "id": "work-boots",
@@ -1043,7 +1067,17 @@
     "mass": 0.1,
     "icon": "🍫",
     "step": 1,
-    "verified": true
+    "verified": true,
+    "description": {
+      "ru": "Шоколад и орехи!",
+      "en": "Chocolate and nuts!"
+    },
+    "characteristics": {
+      "food": {
+        "massMode": "fixed",
+        "caloriesPerUnit": 250
+      }
+    }
   },
   {
     "id": "deer-hide-raw",
@@ -1063,7 +1097,11 @@
     "mass": 0.5,
     "icon": "🦌",
     "step": 1,
-    "verified": false
+    "verified": true,
+    "description": {
+      "ru": "Шкура оленя. Пригодится для изготовления и починки.",
+      "en": "Deer hide. Useful for crafting and repairs."
+    }
   },
   {
     "id": "energy-bar",
@@ -1115,7 +1153,11 @@
     "mass": 0.2,
     "icon": "🪵",
     "step": 1,
-    "verified": true
+    "verified": true,
+    "description": {
+      "ru": "Высушенная молодая березка. Пригодится для изготовления и починки.",
+      "en": "A cured birch sapling. Useful for crafting and repairs."
+    }
   },
   {
     "id": "rabbit-hide-cured",
@@ -1125,7 +1167,11 @@
     "mass": 0.1,
     "icon": "🐇",
     "step": 1,
-    "verified": true
+    "verified": true,
+    "description": {
+      "ru": "Шкура кролика. Может пригодиться для изготовления и починки.",
+      "en": "Rabbit pelt. Useful for crafting and repairs."
+    }
   },
   {
     "id": "beef-jerky",
@@ -1206,7 +1252,11 @@
     "mass": 0.75,
     "icon": "🐺",
     "step": 1,
-    "verified": false
+    "verified": true,
+    "description": {
+      "ru": "Недавно добытый волчий мех. Теплый, да и выглядит прекрасно. Пригодится для изготовления и починки.",
+      "en": "Recently harvested wolf fur. Warm and looks great. Useful for crafting and repairs."
+    }
   },
   {
     "id": "balaclava",
@@ -1284,8 +1334,15 @@
     "characteristics": {
       "clothing": {
         "slot": "torso",
-        "layer": "outer"
+        "layer": "outer",
+        "waterproofPct": 40,
+        "protectionPct": 8,
+        "sprintPenaltyPct": 5
       }
+    },
+    "description": {
+      "ru": "Зимний вариант традиционного военного плаща. Никаких суперсовременных материалов, но прочности ей не занимать. Защитит от нападок окружающей фауны.",
+      "en": "A winter version of a traditional military coat. No advanced materials, but very durable and protective against wildlife."
     }
   },
   {
@@ -1370,6 +1427,250 @@
     "description": {
       "ru": "Взрывчатое вещество. Ценный ингредиент для изготовления патронов. Также сгодится в качестве горючего.",
       "en": "Explosive substance. A valuable ingredient for crafting ammunition. Can also be used as fuel."
+    }
+  },
+  {
+    "id": "holiday-sweater",
+    "name": "Праздничный свитер",
+    "en": "Holiday Sweater",
+    "category": "Одежда",
+    "mass": 0.3,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Теплый уютный свитер, как раз для зимних праздников.",
+      "en": "A warm cozy sweater, just right for the winter holidays."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "inner",
+        "waterproofPct": 15,
+        "protectionPct": 3,
+        "sprintPenaltyPct": 0
+      }
+    }
+  },
+  {
+    "id": "fisherman-sweater",
+    "name": "Рыбацкий свитер",
+    "en": "Fisherman's Sweater",
+    "category": "Одежда",
+    "mass": 0.5,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Плотный шерстяной свитер грубой вязки, любимая одежда северных рыбаков. С высоким горлом и обычно очень теплый. Но и тяжелый.",
+      "en": "A thick, coarse-knit wool sweater favored by northern fishermen. High-necked and usually very warm, but heavy."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "inner",
+        "waterproofPct": 40,
+        "protectionPct": 5,
+        "sprintPenaltyPct": 1
+      }
+    }
+  },
+  {
+    "id": "hiking-boots",
+    "name": "Походные ботинки",
+    "en": "Hiking Boots",
+    "category": "Одежда",
+    "mass": 1,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Туристический ботинок из грубой кожи. Создан специально для дальних переходов по каменистой почве. Верх из кожи, толстая резиновая подошва.",
+      "en": "Rugged leather hiking boots designed for long journeys over rocky terrain. Leather uppers and thick rubber soles."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "feet",
+        "layer": "outer",
+        "waterproofPct": 30,
+        "protectionPct": 5,
+        "sprintPenaltyPct": 3
+      }
+    }
+  },
+  {
+    "id": "basic-parka",
+    "name": "Обычная парка",
+    "en": "Basic Parka",
+    "category": "Одежда",
+    "mass": 1.25,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Простая зимняя куртка из современных материалов. Хорошее соотношение веса и теплоты.",
+      "en": "A simple winter jacket made of modern materials. Good warmth-to-weight ratio."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "outer",
+        "waterproofPct": 30,
+        "protectionPct": 3,
+        "sprintPenaltyPct": 4
+      }
+    }
+  },
+  {
+    "id": "down-vest",
+    "name": "Жилет-пуховик",
+    "en": "Down Vest",
+    "category": "Одежда",
+    "mass": 0.5,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Пуховая подкладка согреет тело, но руки останутся открыты.",
+      "en": "Down insulation keeps your torso warm, but leaves your arms exposed."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "outer",
+        "waterproofPct": 10,
+        "protectionPct": 1,
+        "sprintPenaltyPct": 0
+      }
+    }
+  },
+  {
+    "id": "old-fashioned-parka",
+    "name": "Старомодная парка",
+    "en": "Old Fashioned Parka",
+    "category": "Одежда",
+    "mass": 2,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Громоздкая парка из давно забытых материалов. Вы жертвуете легкостью, взамен получая тепло и износостойкость.",
+      "en": "A bulky parka made of long-forgotten materials. Trades lightness for warmth and durability."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "torso",
+        "layer": "outer",
+        "waterproofPct": 20,
+        "protectionPct": 5,
+        "sprintPenaltyPct": 7
+      }
+    }
+  },
+  {
+    "id": "cotton-hat",
+    "name": "Шапка из хлопка",
+    "en": "Cotton Toque",
+    "category": "Одежда",
+    "mass": 0.1,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Шапка из хлопка простой вязки. Не шерсть, конечно, но лучше, чем ничего.",
+      "en": "A simple knitted cotton hat. Not wool, but better than nothing."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "head",
+        "layer": "inner",
+        "waterproofPct": 10,
+        "protectionPct": 1,
+        "sprintPenaltyPct": 0
+      }
+    }
+  },
+  {
+    "id": "thermal-underwear",
+    "name": "Термобельё",
+    "en": "Thermal Underwear",
+    "category": "Одежда",
+    "mass": 0.25,
+    "icon": "🧥",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Эластичное белье из хлопка, можно надеть под обычные штаны.",
+      "en": "Stretchy cotton underwear that can be worn under regular pants."
+    },
+    "characteristics": {
+      "clothing": {
+        "slot": "legs",
+        "layer": "inner",
+        "waterproofPct": 20,
+        "protectionPct": 0,
+        "sprintPenaltyPct": 0
+      }
+    }
+  },
+  {
+    "id": "carrot",
+    "name": "Морковь",
+    "en": "Carrot",
+    "category": "Еда и вода",
+    "mass": 0.1,
+    "icon": "🍴",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Корнеплод, пригодный для множества рецептов.",
+      "en": "A root vegetable useful in many recipes."
+    },
+    "characteristics": {
+      "food": {
+        "massMode": "fixed",
+        "caloriesPerUnit": 175
+      }
+    }
+  },
+  {
+    "id": "canned-ham",
+    "name": "Консервированная ветчина",
+    "en": "Canned Ham",
+    "category": "Еда и вода",
+    "mass": 0.4,
+    "icon": "🍴",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Полностью готовая к употреблению пища. Вкус на любителя, зато безопасная и компактная.",
+      "en": "Ready-to-eat food. An acquired taste, but safe and compact."
+    },
+    "characteristics": {
+      "food": {
+        "massMode": "fixed",
+        "caloriesPerUnit": 550
+      }
+    }
+  },
+  {
+    "id": "canned-corn",
+    "name": "Консервированная кукуруза",
+    "en": "Canned Corn",
+    "category": "Еда и вода",
+    "mass": 0.3,
+    "icon": "🍴",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Сладкая, хрустящая кукуруза в банке. Лакомство в зимнюю пору.",
+      "en": "Sweet, crunchy canned corn. A winter treat."
+    },
+    "characteristics": {
+      "food": {
+        "massMode": "fixed",
+        "caloriesPerUnit": 295
+      }
     }
   }
 ]
