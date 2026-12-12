@@ -33,7 +33,7 @@ function mergeObservation(base:Observation|undefined,left:Observation|undefined,
   if(!base){if(left&&right){if(!same(left,right))conflicts.push(id);const combined={...right,...left};if(combined.addedDay==null)combined.addedDay=right.addedDay;if(combined.lastInventoriedDay==null&&same(left.condition,right.condition))combined.lastInventoriedDay=right.lastInventoriedDay;return combined;}return left||right;}
   if(!left){if(right&&!same(right,base))conflicts.push(id);return undefined;} // user deleted it
   if(!right){if(!same(left,base)){conflicts.push(id+':upstream-deleted');return left;}return undefined;} // accept published deletion unless user changed it
-  const result={...right,entryId:id} as Observation;
+  const result={...right,entryId:right.entryId} as Observation;
   for(const key of fields){
     const was=(base as unknown as Record<string,unknown>)[key];
     const l=(left as unknown as Record<string,unknown>)[key];
