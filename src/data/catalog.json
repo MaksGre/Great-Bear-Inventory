@@ -1152,5 +1152,25 @@
     "icon": "🪵",
     "step": 1,
     "verified": false
+  },
+  {
+    "id": "maple-sapling-green",
+    "name": "Свежий молодой клён",
+    "en": "Green Maple Sapling",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
+  },
+  {
+    "id": "maple-sapling-cured",
+    "name": "Сухой молодой клён",
+    "en": "Cured Maple Sapling",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "🪵",
+    "step": 1,
+    "verified": false
   }
 ]
