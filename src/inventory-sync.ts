@@ -11,9 +11,10 @@ const unit=(o:Observation)=>o.massKg===null?null:Math.round(o.massKg/o.quantity*
 const resemblance=(a:Observation,b:Observation)=>a.itemId===b.itemId&&(a.condition??null)===(b.condition??null)&&unit(a)===unit(b);
 export function withEntryIds(doc:Inventory,reference?:Inventory):Inventory{
   return {...doc,places:doc.places.map(p=>{const refP=reference?.places.find(z=>z.id===p.id);return {...p,containers:p.containers.map(c=>{
-    const ref=refP?.containers.find(z=>z.id===c.id)?.observations||[];
+    const ref=(refP?.containers.find(z=>z.id===c.id)?.observations||[]).map(o=>o.itemId==='cooking-oil'?{...o,itemId:'animal-fat'}:o);
     const used=new Set<string>();
-    const observations=c.observations.map((o,i)=>{
+    const observations=c.observations.map((raw,i)=>{
+      const o=raw.itemId==='cooking-oil'?{...raw,itemId:'animal-fat'}:raw;
       if(o.entryId){used.add(o.entryId);return o;}
       let match:Observation|undefined=ref[i];
       if(!(match&&match.itemId===o.itemId&&!used.has(match.entryId||autoId(p.id,c.id,i)))){
