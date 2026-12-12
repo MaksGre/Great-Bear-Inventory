@@ -354,11 +354,6 @@
       "outdoorPercentPerDay": null,
       "source": null
     },
-    "water-bottle": {
-      "indoorPercentPerDay": null,
-      "outdoorPercentPerDay": null,
-      "source": null
-    },
     "crowbar": {
       "indoorPercentPerDay": 0,
       "outdoorPercentPerDay": 0,
