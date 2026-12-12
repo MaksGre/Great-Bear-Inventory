@@ -1707,13 +1707,13 @@
   },
   {
     "id": "cooking-oil",
-    "name": "Растительное масло",
+    "name": "Масло для жарки",
     "en": "Cooking Oil",
     "mass": 0.75,
     "category": "Еда и вода",
     "icon": "📦",
     "step": 1,
-    "verified": false
+    "verified": true
   },
   {
     "id": "improvised-hatchet",
