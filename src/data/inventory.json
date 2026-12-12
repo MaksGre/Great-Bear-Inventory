@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 16,
-  "updatedAt": "2026-12-12T12:22:48.235Z",
+  "revision": 17,
+  "updatedAt": "2026-12-12T12:31:46.629Z",
   "playthroughId": "current",
   "places": [
     {
@@ -1756,7 +1756,10 @@
               "massKg": 0.1,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-1/0004"
+              "entryId": "bleak-workshop/locker-1/0004",
+              "observedCharacteristics": {
+                "calories": 600
+              }
             },
             {
               "itemId": "herbal-tea",
@@ -1810,7 +1813,10 @@
               "massKg": 0.15,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-1/0010"
+              "entryId": "bleak-workshop/locker-1/0010",
+              "observedCharacteristics": {
+                "calories": 313
+              }
             },
             {
               "itemId": "rainbow-trout-cooked",
@@ -1819,7 +1825,10 @@
               "massKg": 1.45,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-1/0011"
+              "entryId": "bleak-workshop/locker-1/0011",
+              "observedCharacteristics": {
+                "calories": 694
+              }
             }
           ]
         },
@@ -1836,7 +1845,16 @@
               "massKg": 0.25,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-2/0001"
+              "entryId": "bleak-workshop/locker-2/0001",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 1.1,
+                  "windproofC": 0.8,
+                  "waterproofPct": 30,
+                  "protectionPct": 3,
+                  "sprintPenaltyPct": 0
+                }
+              }
             },
             {
               "itemId": "pilot-jacket",
@@ -1845,7 +1863,16 @@
               "massKg": 2.5,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-2/0002"
+              "entryId": "bleak-workshop/locker-2/0002",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 2.2,
+                  "windproofC": 3.6,
+                  "waterproofPct": 50,
+                  "protectionPct": 10,
+                  "sprintPenaltyPct": 5
+                }
+              }
             },
             {
               "itemId": "work-boots",
@@ -1854,7 +1881,16 @@
               "massKg": 1.5,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-2/0003"
+              "entryId": "bleak-workshop/locker-2/0003",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.8,
+                  "windproofC": 0.4,
+                  "waterproofPct": 5,
+                  "protectionPct": 7,
+                  "sprintPenaltyPct": 10
+                }
+              }
             },
             {
               "itemId": "work-gloves",
@@ -1863,7 +1899,16 @@
               "massKg": 0.25,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-2/0004"
+              "entryId": "bleak-workshop/locker-2/0004",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.6,
+                  "windproofC": 0.3,
+                  "waterproofPct": 0,
+                  "protectionPct": 4,
+                  "sprintPenaltyPct": 2
+                }
+              }
             },
             {
               "itemId": "wool-longjohns",
@@ -1872,7 +1917,16 @@
               "massKg": 0.5,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-2/0005"
+              "entryId": "bleak-workshop/locker-2/0005",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 1,
+                  "windproofC": 0,
+                  "waterproofPct": 35,
+                  "protectionPct": 1,
+                  "sprintPenaltyPct": 0
+                }
+              }
             },
             {
               "itemId": "military-coat",
@@ -1881,7 +1935,16 @@
               "massKg": 2,
               "addedDay": 133,
               "lastInventoriedDay": 133,
-              "entryId": "bleak-workshop/locker-2/0006"
+              "entryId": "bleak-workshop/locker-2/0006",
+              "observedCharacteristics": {
+                "clothing": {
+                  "warmthC": 0.4,
+                  "windproofC": 0.4,
+                  "waterproofPct": 40,
+                  "protectionPct": 8,
+                  "sprintPenaltyPct": 5
+                }
+              }
             }
           ]
         },
