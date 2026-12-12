@@ -92,3 +92,14 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 [data-condition=unknown]{color:inherit}
 .slot-condition[data-condition=poor]{color:#e9a363}
 .slot-condition[data-condition=fair]{color:#e6d37b}
+
+/* Explicit single-column item dialog: prevent implicit grid tracks. */
+.detail-backdrop .detail-panel{display:flex;flex-direction:column;align-items:stretch;gap:4px;width:min(820px,100%);min-width:0}
+.detail-backdrop .detail-panel>button:first-child{order:0;align-self:flex-end}
+.detail-backdrop .detail-panel>h2{order:1;text-align:center}
+.detail-backdrop .detail-panel>.detail-icon{order:2;align-self:center}
+.detail-backdrop .detail-panel>.item-description{order:3;text-align:left;width:100%;box-sizing:border-box}
+.detail-backdrop .detail-panel>.detail-current{order:4}
+.detail-backdrop .detail-panel>.item-base{order:5}
+.detail-backdrop .detail-panel>.detail-actions{order:6}
+.detail-backdrop .detail-panel>*{min-width:0;flex-shrink:0}
