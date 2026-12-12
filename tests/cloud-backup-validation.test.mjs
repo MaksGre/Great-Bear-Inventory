@@ -10,3 +10,9 @@ test('duplicate entry rejected',()=>assert.throws(()=>validateCloudData(data([ro
 test('malformed inventory JSON rejected',()=>assert.throws(()=>validateCloudData({'gbi-inventory-v2':'{'})));
 test('secret keys rejected',()=>assert.throws(()=>validateCloudData({'gbi-token':'secret'})));
 test('invalid game day rejected',()=>assert.throws(()=>validateCloudData({'gbi-current-day-test':'-1'})));
+
+test('existing December 10 backup remains compatible',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const backup=JSON.parse(await readFile(new URL('../backups/2026-12-10T04-49-53-272Z-5ec81978-2700-427e-ba0e-318e205cc8bc.json',import.meta.url),'utf8'));
+ assert.doesNotThrow(()=>validateCloudData(backup.data));
+});
