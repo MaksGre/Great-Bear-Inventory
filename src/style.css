@@ -143,3 +143,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .detail-backdrop .detail-panel .detail-group p{margin:4px 0;line-height:1.35}
 .detail-backdrop .detail-panel .detail-group h3{margin:4px 0 8px}
 }
+
+.inventory-shell.scene-workshop{--scene:url("/Great-Bear-Inventory/backgrounds/workshop.webp"),url("/Great-Bear-Inventory/backgrounds/island-default.webp");background-image:linear-gradient(rgba(12,19,24,.20),rgba(12,19,24,.40)),var(--scene)}
