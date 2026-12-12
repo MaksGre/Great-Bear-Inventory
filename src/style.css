@@ -124,3 +124,5 @@ main.location-default h1,main.location-default .eyebrow,main.location-default fo
 .sandbox-header-stack{display:flex;flex-direction:column;align-items:flex-start;gap:4px;flex:0 0 190px;width:190px;min-width:0}.sandbox-header-stack .cloud-status-fixed{flex:none;width:100%;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.2;min-height:2.4em;font-size:11px}.sandbox-header-stack>button{max-width:100%}
 
 .inventory-search-toolbar{justify-content:flex-start;gap:8px;margin-bottom:10px}.inventory-search-toolbar .view-switch{margin-left:0}@media(max-width:520px){.inventory-search-toolbar .view-switch{margin-left:0}}
+
+.sandbox-cards{display:grid;gap:12px}.sandbox-card{display:grid;gap:6px;border:1px solid #61737e;border-radius:8px;padding:12px}.sandbox-card-title,.sandbox-card-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sandbox-card-title small{margin-left:auto;color:#a9d6ad}.sandbox-card-actions{margin-top:6px}.sandbox-edit{display:grid;gap:8px}.sandbox-edit label{display:grid;gap:4px}.sandbox-edit input,.sandbox-edit select{width:100%;box-sizing:border-box}.sandbox-header-stack>small{font-size:11px}
