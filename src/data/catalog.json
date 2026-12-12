@@ -831,8 +831,18 @@
   },
   {
     "id": "salt",
-    "name": "Соль",
-    "en": "Salt",
+    "name": "Соль (банка)",
+    "en": "Salt (Jar)",
+    "mass": 0.25,
+    "step": 1,
+    "category": "Еда и вода",
+    "icon": "🧂",
+    "verified": false
+  },
+  {
+    "id": "salt-bag",
+    "name": "Соль (пакет)",
+    "en": "Salt (Bag)",
     "mass": 0.25,
     "step": 1,
     "category": "Еда и вода",
