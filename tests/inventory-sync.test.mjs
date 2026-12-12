@@ -41,3 +41,14 @@ test('legacy migration does not conflict with independent edits',()=>{
   assert.deepEqual(rows(result.inventory),[{...row,quantity:3}]);
   assert.deepEqual(result.conflicts,[]);
 });
+
+test('repeated synchronization preserves full storage entry ID',()=>{
+  const original=doc([{...row,entryId:'p/c/0001'}]);
+  let local=original;
+  for(let i=2;i<=5;i++){
+    const result=mergePublished(original,local,doc(rows(original),i));
+    assert.deepEqual(rows(result.inventory),rows(original));
+    assert.deepEqual(result.conflicts,[]);
+    local=result.inventory;
+  }
+});
