@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 13,
-  "updatedAt": "2026-12-12T06:19:37.757Z",
+  "revision": 14,
+  "updatedAt": "2026-12-12T06:21:20.063Z",
   "playthroughId": "current",
   "places": [
     {
@@ -474,7 +474,7 @@
           "name": "На шкафчике",
           "observations": [
             {
-              "itemId": "water-bottle",
+              "itemId": "water",
               "quantity": 5,
               "massKg": null,
               "addedDay": null,
@@ -497,7 +497,7 @@
           "name": "На полу",
           "observations": [
             {
-              "itemId": "water-bottle",
+              "itemId": "water",
               "quantity": 7,
               "massKg": null,
               "addedDay": null,
