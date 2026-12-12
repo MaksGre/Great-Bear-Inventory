@@ -1051,6 +1051,16 @@
     "verified": true
   },
   {
+    "id": "deer-hide-cured",
+    "name": "Высушенная оленья шкура",
+    "en": "Cured Deer Hide",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "🦌",
+    "step": 1,
+    "verified": false
+  },
+  {
     "id": "energy-bar",
     "name": "Энергетический батончик",
     "en": "Energy Bar",
