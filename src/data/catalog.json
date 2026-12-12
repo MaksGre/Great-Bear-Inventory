@@ -1357,5 +1357,19 @@
     "icon": "🔌",
     "step": 1,
     "verified": true
+  },
+  {
+    "id": "gunpowder",
+    "name": "Банка с порохом",
+    "en": "Gunpowder",
+    "category": "Материалы",
+    "mass": 0.5,
+    "icon": "📦",
+    "step": 1,
+    "verified": true,
+    "description": {
+      "ru": "Взрывчатое вещество. Ценный ингредиент для изготовления патронов. Также сгодится в качестве горючего.",
+      "en": "Explosive substance. A valuable ingredient for crafting ammunition. Can also be used as fuel."
+    }
   }
 ]
