@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 23,
-  "updatedAt": "2026-12-12T14:38:05.588Z",
+  "revision": 24,
+  "updatedAt": "2026-12-12T14:57:24.821Z",
   "playthroughId": "current",
   "places": [
     {
@@ -3154,8 +3154,8 @@
               "quantity": 1,
               "massKg": 0.25,
               "condition": 53,
-              "addedDay": null,
-              "lastInventoriedDay": null,
+              "addedDay": 134,
+              "lastInventoriedDay": 134,
               "entryId": "bleak-inlet-kitchen/default/sweatshirt",
               "observedCharacteristics": {
                 "clothing": {
@@ -3172,8 +3172,8 @@
               "quantity": 1,
               "massKg": 0.5,
               "condition": 83,
-              "addedDay": null,
-              "lastInventoriedDay": null,
+              "addedDay": 134,
+              "lastInventoriedDay": 134,
               "entryId": "bleak-inlet-kitchen/default/jeans",
               "observedCharacteristics": {
                 "clothing": {
