@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "revision": 18,
-  "updatedAt": "2026-12-12T12:38:38.878Z",
+  "revision": 19,
+  "updatedAt": "2026-12-12T13:58:30.436Z",
   "playthroughId": "current",
   "places": [
     {
@@ -1714,7 +1714,7 @@
     {
       "id": "bleak-workshop",
       "region": "Бледная бухта",
-      "name": "Мастерская",
+      "name": "Рыбзавод. Мастерская",
       "containers": [
         {
           "id": "locker-1",
